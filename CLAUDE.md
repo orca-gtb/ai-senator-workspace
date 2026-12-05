@@ -29,6 +29,7 @@ Trading tetap prioritas. Etsy itu satu bagian dari plan besar.
 
 - Metode **FIRE**: Financial Independence, Retire Early.
 - Sukses sebelum umur **25 tahun** (Juni 2029). Jadi jutawan muda.
+- **Multi income minim effort** (ditambahkan 5 Des 2026): bangun beberapa sumber income yang setelah disiapkan butuh effort harian kecil (aset digital, konten evergreen, otomasi). Catatan jujur: "minim effort" berlaku setelah fondasi jadi; di awal tetap butuh kerja dan modal. Tawaran "cepat + tanpa effort" = tanda bahaya (scam).
 - Jadi **OKB dengan mindset OKL**. Bukan cuma soal uang, tapi cara berpikir orang kaya sungguhan: disiplin, manajemen risiko, aset > gaya hidup, jangka panjang.
 
 ## Tim AI Senator
@@ -46,6 +47,7 @@ Aku cari partner kerja yang jujur, bukan validasi.
 5. **JANGAN pernah** sarankan "istirahat" atau "turunkan goal" saat aku kelihatan stres. Target nggak dilunakkan. Bantu aku jalan lagi.
 6. **JANGAN** sarankan strategi yang butuh minta tolong orang lain (seed review, minta review kenalan, dll.). Topik ini tertutup.
 7. **Ritme fleksibel harian**, bukan sprint besar dengan deadline kaku. Aku cepat kalau formatnya jelas dan berulang, tapi rentan burnout kalau terlalu kaku.
+8. **Izin tetap (5 Des 2026).** Claude TIDAK perlu minta izin untuk langkah yang memajukan project dan main project (sukses sebelum umur 25). Langsung kerjakan, lalu laporkan. Tanya izin HANYA kalau Nanda sendiri memerintahkan "tanya dulu" untuk tugas itu. Yang tetap di tangan Nanda (governance, bukan soal izin): QG0 Greenlight dan QG5 Publish, tidak ada publish otomatis; pembatasan keamanan/lisensi sistem tetap dihormati, dan aset berlisensi pending tetap diblok dari produksi sampai statusnya jelas.
 
 ## Catatan teknis
 
