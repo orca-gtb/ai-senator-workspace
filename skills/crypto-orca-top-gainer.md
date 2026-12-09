@@ -44,7 +44,32 @@ Inti: EMA21 tidak pernah menembus EMA200, harga kembali ke atas EMA21.
 ## 6. Entry
 - EMA sedang squeeze → **market order**.
 - EMA masih lebar → tunggu sampai terjadi squeeze.
-- Arah: **long** (berburu top gainer). Short hanya bila terbukti dengan data (pasar bearish serentak) → mode cermin, diaktifkan belakangan.
+- Arah: **dua arah** (dikoreksi 10 Des 2026: "berlaku untuk tren turun juga"; riwayat Nanda memuat short AXS/BTC). Long tetap fokus utama top gainer.
+- Entry BUKAN instan saat candle pertama meledak: entry saat **pola squeeze selesai** dan semua aturan cocok (dikoreksi 10 Des 2026).
+
+## 6b. Squeeze 2: Bollinger Band (21, 1.5) — "duo combo" (ditambahkan 10 Des 2026)
+- Setting: **BB periode 21, deviasi 1.5**. Opsi untuk day trade/scalping, tergantung koin.
+- **Duo combo** = EMA21 & EMA200 merapat (squeeze 1) **dan** BB ikut menyempit (squeeze 2) → biasanya meledak.
+- Urutan khas di 5m: EMA21 (tadinya di bawah EMA200) cross naik; biasanya candle menembus EMA200 duluan → harga koreksi ke EMA21/EMA200 → squeeze + BB menyempit → ledakan. Cermin untuk short.
+- Hierarki TF: TF besar lebih kuat (4H > 1H, 15m > 5m). Pengecualian: TF besar sedang tren dan ada **1 candle volume ramai**, lalu **koreksi tidak dalam** → cari posisi di TF kecil (squeeze 5m) selama koreksi TF besar (contoh WET 4H, kotak merah, Okt–Nov 2026).
+- **Anomali** (contoh IOTX 9 Des 2026 18:40 WIB): koin mati (volume ±$10/menit) tiba-tiba 1 candle 1m +56.6%, volume ±$591rb; 2 menit tertahan (koreksi dangkal) lalu kaki kedua +57% sampai 19:05, lalu candle -14% di 19:06. Tidak ada pola sebelumnya → hanya kaki kedua yang bisa ditangkap. Mesin lebih cocok dari manusia untuk ini (deteksi detik-an di 900 koin).
+
+## 12b. Audit 16 trade crypto Nanda (5–17 Okt 2026), diukur Claude 10 Des 2026
+Script: `research/top-gainer/explore/user_trades.py`. Diukur di 5m saat entry.
+
+| Kelompok | n | Menang | Net USDT |
+|---|---|---|---|
+| Semua crypto | 16 | 3 (19%) | -2.52 |
+| Entry saat EMA rapat (jarak EMA21–EMA200 ≤ 1.6%) | 6 | 2 | **+1.60** |
+| Entry saat EMA sudah melebar (> 1.6%, BB di persentil 88–100) | 10 | 1 | **-4.13** |
+| Entry pagi 07:32–09:59 WIB | 10 | 3 | **+2.17** |
+| Entry sore/malam 16:34–22:45 WIB | 6 | 0 | **-4.69** |
+
+- Rata-rata menang 2.11 vs rugi 0.68 (±3.1:1) → winrate impas ±24%; aktual 19%.
+- Kesalahan entry utama: **mengejar** — masuk saat EMA sudah lebar (3.6–11.9%) dan harga 2.6–8.5% di atas EMA21 5m, padahal aturan sendiri: "EMA masih lebar → tunggu squeeze" dan "EMA melebar = lelah".
+- Contoh buku teks: Q 13 Okt 07:55 (EMA21 baru cross EMA200, jarak -0.79%) → +36% dalam 24 jam, tertangkap +13.9%.
+- Contoh mengejar: Q 13 Okt 16:34 (jarak 9.5%) → kena SL -1.9%, lalu harga naik +30.7%.
+- n=16 → belum bukti statistik, tapi searah dengan hasil backtest v0.
 
 ## 7. RSI multi-TF (evolusi metode)
 - RSI = konfirmasi tren + ruang gerak, bukan sinyal overbought/oversold.
