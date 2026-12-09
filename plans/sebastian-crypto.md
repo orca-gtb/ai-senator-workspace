@@ -1,6 +1,6 @@
 # Rencana: Sebastian Crypto (Agent Investor + Trader)
 
-> Status: **DRAF, menunggu persetujuan Nanda.**
+> Status: **DISETUJUI dengan penyesuaian (lihat bagian 8).** Draf awal 9 Des 2026.
 > Mulai: setelah proyek YouTube World History selesai.
 > Ritme: bertahap, satu fase selesai baru lanjut. Tanpa deadline kaku.
 
@@ -126,3 +126,22 @@ Tipe: trend / reversal / breakout / range
 3. Ambang lolos Fase 1: pakai usulan di atas atau diubah?
 4. DCA investor dimulai paralel Fase 2, atau tunggu Fase 4?
 5. Metode pertama yang mau diuji.
+
+## 8. Keputusan Nanda (9 Des 2026)
+
+| # | Keputusan | Dampak ke rencana |
+|---|---|---|
+| 1 | Sebastian **memberi saran entry + penjelasan**, Nanda yang eksekusi | Fase 3 = eksekusi MANUAL atas sinyal Sebastian. Auto-eksekusi baru dibahas setelah Fase 3 terbukti |
+| 2 | Exchange: **Bitget** (crypto + futures saham [STOCK]/USDT) | Data & eksekusi satu tempat. Pair saham dipantau terutama jelang/selama sesi AS |
+| 3 | Ambang lolos diserahkan ke Claude, menyesuaikan metode | Ditetapkan di file skill SEBELUM backtest, tidak diubah sesudahnya |
+| 4 | DCA ditunda sampai **Fase 4** (modal sudah tumbuh) | Fokus awal 100% ke metode trading |
+| 5 | Metode pertama: **Fabio Valentini** | Lihat catatan risiko di bawah |
+
+### Catatan risiko metode Fabio Valentini (perlu dikonfirmasi dari transkrip)
+- Dari yang diketahui umum, gayanya berbasis **order flow / volume profile / auction market theory** dan cenderung **scalping/intraday cepat** (aslinya di futures indeks AS). Detail persis harus dari transkrip, bukan asumsi.
+- Order flow butuh data per-transaksi (delta, CVD, absorpsi, order book). **Cron per menit di Vercel tidak cukup** untuk eksekusi scalping. Opsi:
+  a) Sebastian jadi **asisten konteks**: level volume profile (POC/VAH/VAL), sesi, bias; Nanda eksekusi dengan chart sendiri → bisa di infrastruktur sekarang.
+  b) Mesin order flow real-time (websocket Bitget) di server terpisah → biaya & kompleksitas, keputusan nanti.
+  Usulan: mulai (a), ukur nilainya, baru pertimbangkan (b).
+- Futures saham [STOCK]/USDT di Bitget: likuiditas & volume profile kemungkinan bermakna terutama saat sesi AS buka (21:30/20:30 WIB tergantung DST). Di luar sesi bisa tipis → level kurang valid. Ini diuji, bukan diasumsikan.
+- Scalping sensitif fee: ambang backtest untuk metode ini lebih ketat soal biaya (contoh: ≥300 trade, profit factor ≥1.2 SETELAH fee taker + slippage).
