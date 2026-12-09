@@ -54,10 +54,17 @@ Inti: EMA21 tidak pernah menembus EMA200, harga kembali ke atas EMA21.
 - Pola perbandingan RSI TF besar vs kecil juga dipakai untuk menebak: top gainer hanya hari ini, atau akan jadi lagi dalam waktu dekat.
 - Tambahan dari Sebastian (diuji, bukan langsung dipakai): volume relatif, OI, funding, taker buy/sell.
 
-## 8. Stop loss & ukuran posisi
-- SL awal: **swing low terdekat di 5m** atau di bawah EMA200, plus ruang napas.
-- Ukuran: risiko $ tetap per trade (rata-rata ±$1, atau ±$0.5–0.6 sesuai modal). **Leverage hanya alat menyesuaikan ukuran** agar jarak SL = risiko $ yang ditentukan.
-- Aturan Sebastian (tambahan keamanan): jarak SL wajib jauh di dalam jarak likuidasi (contoh: likuidasi ≥ 2× jarak SL). Leverage ekstrem (contoh 100x) ditolak bila tidak memenuhi.
+## 8. Stop loss & ukuran posisi (DIKOREKSI 9 Des 2026)
+- SL awal: swing low terdekat 5m atau di bawah EMA200, plus ruang napas.
+- **Leverage = alat pengatur risiko, BUKAN pembesar modal.** Margin per trade tetap (±$3), risiko di SL tetap (±$1 pada tier modal ini). Leverage dipilih supaya kerugian di SL = risiko yang ditentukan.
+- Rumus: `leverage = risiko$ / (margin$ × jarak_SL%)`. Contoh: margin $3, risiko $1, SL 0.33% → leverage ±100x. SL 1.67% → ±20x.
+- Konsekuensi otomatis: margin $3 vs risiko $1 → likuidasi kira-kira 3× lebih jauh dari SL. **Struktur ini sudah melindungi dari likuidasi** selama margin ≈ 3× risiko.
+- Batas yang dijaga Sebastian: (a) margin ≥ ±2.5× risiko (contoh pelanggaran: BTC short 100x margin ±$1.40, risiko $1.29, kena SL di -91.94% ROE, nyaris likuidasi), (b) fee dihitung dalam risiko (lihat bawah).
+- **Temuan dari data:** fee taker pulang-pergi (±0.12% dari nilai posisi) ikut masuk ke kerugian SL. Makin sempit SL / makin besar leverage, makin besar porsi fee:
+  - AAPL 100x: harga -0.245% → rugi harga ±$0.68 + fee ±$0.33 = $1.01 (fee ±1/3 kerugian)
+  - BTC 100x: harga +0.80% → rugi ±$1.12 + fee ±$0.17 = $1.29
+  → Sebastian menghitung leverage memakai `jarak_SL% + 0.12%`, supaya total rugi tetap $1 termasuk fee.
+- Rekam disiplin SL (15 trade rugi, 9 Des 2026): rata-rata **$0.97**; 13/15 ≤ $1.10. Pengecualian: SOXL $2.11 (tier modal lebih tinggi, sudah diturunkan lagi) dan BTC $1.29.
 
 ## 9. SL+ (trailing)
 - Mulai digeser saat profit ±50% ROE (modal kecil; makin besar modal, ambang % makin kecil).
