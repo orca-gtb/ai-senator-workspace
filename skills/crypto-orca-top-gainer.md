@@ -33,6 +33,13 @@ Tujuan bot: Sebastian memakai metode ini dengan transaksi lebih banyak; jurnalny
 - Peta besar: **4H**. Cari kandidat dari **15m**, lalu cocokkan ke bawah.
 - TF utama: 1H → 15m → 5m. **1m** hanya untuk melihat detail gerak tik.
 
+## 4b. Membaca tren & rezim (dijawab Nanda 10 Des 2026)
+- Urutan cek: **4H → 1H → 15m**, digabung. Tren dibaca di TF besar; TF kecil dipakai untuk menangkap momentum pertama yang didukung pola chart.
+- Struktur pasar: HH/HL (naik) vs LH/LL (turun), **ditafsirkan berdasarkan posisi harga terhadap EMA21 dan EMA200 (utama EMA200)**.
+- BTC sideways: tidak otomatis skip. Tergantung ada/tidak token yang rally dan masih memenuhi kriteria kandidat top gainer.
+- Status data: v1 membuktikan hasil ikut rezim BTC (RESULTS_v1.md). v2 menguji filter BTC 4H vs EMA200 (PREREG_v2.md).
+  Aturan Nanda di atas (keselarasan EMA200 koin di 4H/1H/15m + struktur) = kandidat v3, wajib diuji di periode baru.
+
 ## 5. EMA Squeeze (pola inti, istilah Nanda)
 Setup: tren naik, EMA21 di atas EMA200, harga di atas EMA21 (bias naik). Harga koreksi menembus ke bawah EMA21 dan mendekati EMA200. Dua kondisi yang sama-sama disebut **squeeze**:
 1. Harga menembus EMA200 TAPI **EMA21 tidak ikut menembus EMA200** → harga biasanya kembali ke atas.
