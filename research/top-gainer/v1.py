@@ -143,7 +143,7 @@ def sim(tag, combos=None):
         for G, P, V, A, R in combos:
             for i in entries(d, c["T"], side, G, P, V, A, R):
                 if i not in memo: memo[i] = exit_sim(d, i, side)
-                if memo[i]: out.append({"grp": grp, "sym": c["sym"], "T": c["T"], "day": c["day"], "G": G, "P": P, "V": V, "A": A, "R": R, **memo[i]}); break
+                if memo[i]: out.append({"grp": grp, "sym": c["sym"], "T": c["T"], "day": c["day"], "G": G, "P": P, "V": V, "A": A, "RS": R, **memo[i]}); break
         return out
     rows = []
     with ThreadPoolExecutor(8) as ex:
