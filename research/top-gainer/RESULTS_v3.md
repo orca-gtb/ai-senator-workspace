@@ -54,3 +54,17 @@ Dampak (modul SHORT T1+S0+X1, gerbang BTC bear):
 LONG v3 bersih: −0.603 (n 59). Long in-sample (BTC bull, S1) bersih: +0.343 (n 155) vs +0.82 untuk entry bocor (n 43).
 Kesimpulan: edge short tetap ada di 2 dari 4 periode secara kuat, datar di 1, negatif di 1 → **rentan rezim**, bukan edge stabil.
 Status tetap: GAGAL tipis; layak paper trading forward, bukan uang sungguhan.
+
+## ADENDUM 2 (10 Des 2026): universe tercampur RWA
+Bitget punya 926 kontrak USDT-M; **462 adalah RWA** (`isRwa=YES`: saham AS/Korea, ETF, emas/perak). Riset v0–v3 memakai semuanya.
+Metode Orca = **crypto** top gainer, jadi RWA bukan bagian metode. Pemisahan (short T1 S0 X1, bersih lookahead, BTC bear):
+
+| Periode | Crypto | RWA |
+|---|---|---|
+| Feb–Apr (v3) | **+0.352** (n 422), PF 1.75, maxDD 22.6 | −1.085 (n 3) |
+| Apr–Jul | +0.036 (n 445), maxDD 78.8 | −0.029 (n 8) |
+| Sep–Des | **+0.343** (n 286), PF 1.63, maxDD 47.0 | +0.060 (n 101) |
+| Jul–Sep | −0.159 (n 54) | +0.038 (n 14) |
+
+Keputusan: engine live hanya pair crypto (orca-journal DECISIONS D28). Catatan jujur: diputuskan setelah melihat data;
+bukti yang sah adalah paper forward. Pola rezim tidak berubah: kuat 2 periode, datar 1, negatif 1.
