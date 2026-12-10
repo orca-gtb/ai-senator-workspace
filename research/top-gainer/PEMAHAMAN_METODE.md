@@ -81,3 +81,15 @@ saat ini diterjemahkan ke mesin. ⚠️ = ada selisih antara ucapan Nanda dan ve
 3. B6 pemantauan ulang kandidat di hari berikutnya belum ada.
 4. F2 konfigurasi RSI "jackpot" belum diuji persis.
 5. G3/G5 trailing dan tanda lelah versi mesin lebih kasar dari versi Nanda.
+
+## J. Koreksi Nanda (10 Des 2026) — MENGGANTIKAN poin terkait di atas
+| No | Koreksi |
+|---|---|
+| A3 | Bukan dua arah sekaligus. **Dominan long** (top gainer hunter). Short hanya saat market crash/bearish musiman, ikut alur. Hedge dua arah tidak untuk modal kecil. |
+| B2 | Kandidat **bukan dari daftar top gainer 06:00**. Dari daftar pasar, urut **24h%** dari tertinggi sampai ±**−3%**. Lalu cek konteks 1 hari & 7 hari: sedang turun dalam, atau habis rally lalu pagi ini koreksi. Kenaikan 1–5% dalam 10–30 menit biasanya diikuti koreksi; dalamnya koreksi tergantung kapitalisasi. Yang dilihat bukan % koreksinya, tapi **respon harga ke EMA dan BB**. |
+| B6 | Uji: setelah jadi top gainer, apakah koin naik lagi di hari-hari minggu yang sama. |
+| B7 | Bukan soal "3 whale". Intinya **aliran uang (cashflow)** ke token → perlu engine pelacak aliran uang live 24/7. |
+| C5 | BTC sideways boleh, **selama rule metode utama terpenuhi**. |
+| E1 | **Jangan tunggu candle meledak.** Saat squeeze ada tanda akumulasi lalu muncul **1 candle hijau pendek–sedang dengan volume besar** → entry di situ. (Versi mesin v1/v2 SALAH: menunggu close di atas BB atas = candle ledakan.) |
+| G5 | **Cross EMA = musuh metode ini.** Cross hanya penanda MULAI pemantauan: cross terjadi setelah tren panjang, dan kalau cross terjadi **sekali** (tidak bolak-balik), squeeze sesudahnya mengandung "emas". Exit berbasis cross (v1/v2) SALAH. |
+| Profil | Rugi selalu kecil & tetap; profit dibiarkan lari, minimal 1:1, bisa ratusan persen. |

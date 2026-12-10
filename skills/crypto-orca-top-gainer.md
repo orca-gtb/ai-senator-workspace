@@ -136,3 +136,11 @@ Ringkasan: 4/9 menang (44%), total +17.86 USDT, rata-rata menang 6.15 vs rugi 1.
 - Kandidat dipilih memakai data **sampai 06:50 WIB saja** (as-of), BUKAN daftar top gainer akhir hari (lookahead bias).
 - Fee taker + slippage dimasukkan; koin baru listing & volume sangat kecil dicatat terpisah.
 - Ambang lolos ditetapkan sebelum melihat hasil.
+
+## 14. Koreksi besar Nanda (10 Des 2026) — berlaku di atas poin lama
+- **Arah:** dominan long. Short hanya saat market crash/bearish musiman (ikut alur), bukan dua arah sekaligus.
+- **Kandidat:** daftar pasar diurut 24h% dari tertinggi sampai ±−3% (bukan daftar top gainer). Cek konteks 1D & 7D (turun dalam / habis rally lalu koreksi pagi). Nilai respon harga ke EMA & BB, bukan % koreksi.
+- **Pemicu entry:** saat squeeze, setelah tanda akumulasi, **1 candle hijau pendek–sedang + volume besar** → entry. Jangan tunggu candle ledakan.
+- **Cross EMA:** hanya untuk mulai memantau. Cross sekali setelah tren panjang → squeeze sesudahnya = "emas". Cross TIDAK dipakai untuk exit/sinyal.
+- **Aliran uang:** butuh engine pelacak cashflow token 24/7 (volume, OI, taker buy/sell, funding).
+- BTC sideways tetap boleh selama rule utama terpenuhi.
