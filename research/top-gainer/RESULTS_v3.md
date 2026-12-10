@@ -37,3 +37,20 @@ Selalu mengalahkan kontrol acak. Satu-satunya komponen yang positif di periode u
 ## Keputusan berikut (diusulkan)
 1. Modul SHORT-bear → **paper trading forward** (tanpa uang), karena hampir lolos dan BTC saat ini (Des 2026) bear.
 2. Modul LONG → tidak ada sinyal. Uji ulang hanya setelah kandidat versi 24h% dibangun (butuh data 5m kontinu).
+
+## ADENDUM (10 Des 2026): cacat lookahead ditemukan & dikoreksi
+Sejak v0, jendela entry dimulai saat bar kandidat (23:00 UTC = 06:00 WIB) **dibuka**, padahal syarat kandidat (gerak ≥2% di bar itu)
+baru pasti saat bar **tutup** (07:00 WIB). Entry di dalam jam itu memakai informasi masa depan. Perbaikan: entry hanya bila close bar
+pemicu > T + 1 jam (`diag_core.entries(t0h=1)`, dan engine live `orca-journal/lib/hunter/engine.ts`).
+
+Dampak (modul SHORT T1+S0+X1, gerbang BTC bear):
+| Periode | Semua entry (lama) | Entry bocor (di jam kandidat) | **Bersih (setelah koreksi)** |
+|---|---|---|---|
+| Feb–Apr (uji v3) | +0.366 (n 455) | +0.709 (n 30) | **+0.342 (n 425), PF 1.72, maxDD 23.7** → tetap 5/6, gagal di maxDD |
+| Apr–Jul | +0.156 (n 547) | +0.739 (n 94) | **+0.035 (n 453)**, maxDD 79.9 |
+| Sep–Des | +0.329 (n 426) | +0.928 (n 39) | **+0.269 (n 387)** |
+| Jul–Sep (kantong bear) | −0.089 (n 71) | +0.572 (n 3) | **−0.118 (n 68)** |
+
+LONG v3 bersih: −0.603 (n 59). Long in-sample (BTC bull, S1) bersih: +0.343 (n 155) vs +0.82 untuk entry bocor (n 43).
+Kesimpulan: edge short tetap ada di 2 dari 4 periode secara kuat, datar di 1, negatif di 1 → **rentan rezim**, bukan edge stabil.
+Status tetap: GAGAL tipis; layak paper trading forward, bukan uang sungguhan.

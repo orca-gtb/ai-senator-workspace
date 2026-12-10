@@ -16,9 +16,11 @@ from regime import regime_at, btc4h
 G, P, V = 0.015, 40, 2.0
 LONGTREND, FRESH = 120, 288   # tren sebelum cross >= 10 jam (5m); cross <= 24 jam sebelum entry, tanpa cross ulang
 
-def entries(d, T, side, trig, setup):
+def entries(d, T, side, trig, setup, t0h=1):
+    """t0h=1: entry hanya setelah bar kandidat (23:00 UTC) SELESAI. Versi lama (t0h=0, dipakai v0-v3 & diag_core.pkl)
+    membolehkan entry di dalam jam kandidat = lookahead (syarat gerak >=2% baru pasti saat bar tutup). Lihat RESULTS_v3.md."""
     t, o, h, l, c, e21, e200 = d["t"], d["o"], d["h"], d["l"], d["c"], d["e21"], d["e200"]
-    close_t = t + M5; win = (close_t > T) & (close_t <= T + 17 * H)
+    close_t = t + M5; win = (close_t > T + t0h * H) & (close_t <= T + 17 * H)
     bbr_prev = np.r_[np.nan, d["bbr"][:-1]]
     a = d["atr"]; body = np.abs(c - o)
     if side > 0:
