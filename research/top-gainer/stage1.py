@@ -4,7 +4,8 @@ from concurrent.futures import ThreadPoolExecutor
 from bitget import symbols, cached, DATA
 H = 3_600_000
 TAG = sys.argv[1] if len(sys.argv) > 1 else ""
-if TAG: END = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "meta.json")))["end"] - 75 * 86_400_000  # periode segar: sebelum jendela v0
+BLOK = {"fresh": 1, "oos": 2}  # fresh = 75 hari sebelum v0; oos (uji v2) = 75 hari sebelum fresh
+if TAG: END = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "meta.json")))["end"] - BLOK[TAG] * 75 * 86_400_000
 else: END = (int(time.time() * 1000) // 86_400_000) * 86_400_000  # 00:00 UTC hari ini
 START = END - 110 * 86_400_000
 syms = symbols(); json.dump({"end": END, "start": START, "symbols": syms}, open(os.path.join(DATA, f"meta{'_' + TAG if TAG else ''}.json"), "w"))
