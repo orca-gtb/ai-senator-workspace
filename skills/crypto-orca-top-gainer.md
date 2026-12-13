@@ -144,3 +144,15 @@ Ringkasan: 4/9 menang (44%), total +17.86 USDT, rata-rata menang 6.15 vs rugi 1.
 - **Cross EMA:** hanya untuk mulai memantau. Cross sekali setelah tren panjang → squeeze sesudahnya = "emas". Cross TIDAK dipakai untuk exit/sinyal.
 - **Aliran uang:** butuh engine pelacak cashflow token 24/7 (volume, OI, taker buy/sell, funding).
 - BTC sideways tetap boleh selama rule utama terpenuhi.
+
+## 15. Tanda akumulasi (dibaca Claude dari 7 chart Nanda, dikonfirmasi Nanda 13 Des 2026: "Sudah benar")
+Contoh: BTCUSDT 1m 9 Des (12.04–14.40, 17.12–19.40, 20.52–22.44 WIB) = squeeze pecah ke atas;
+WETUSDT 4H/1H/15m 23 Okt–8 Nov = squeeze gagal lalu pecah ke bawah. Masih hipotesis sampai lolos uji (PREREG_v5).
+- A1 Range sempit: harga bolak-balik di EMA21 dekat EMA200, BB(21,1.5) sangat sempit.
+- A2 Volume mengering selama range, lalu satu lonjakan di candle pemicu.
+- A3 Satu sapuan ke EMA200 tanpa EMA21 ikut tembus, tepat sebelum naik (squeeze tipe 1, §5).
+- A4 Kemiringan EMA200 searah trade (naik untuk long). EMA200 datar/turun = squeeze cenderung pecah ke bawah.
+- A5 TF besar searah (1H, 4H).
+- A6 Likuiditas cukup (WET: perputaran 24j $3.09M, OI $177K = tipis).
+- A7 Jam: BTC naik ±13.50, ±19.00, ±21.40 WIB (dekat buka sesi AS 21.30) → bandingkan dengan 3 jendela scan.
+- A8 Sumbu raksasa 1 candle lalu koreksi dalam = bukan setup (pengecualian §6b hanya bila koreksi dangkal).
