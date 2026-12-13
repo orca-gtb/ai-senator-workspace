@@ -2,6 +2,7 @@
 Butuh cache data/ (v1.py fetch <tag> + stage1.py <tag>) dan akses api.bitget.com untuk rwa.json/BTC.
   python3 v5_long.py secondary     # v3 + oos + fresh (sudah pernah dipakai), plus ablasi & jam
   python3 v5_long.py test          # vonis utama di blok v4, SEKALI
+  python3 v5_long.py desc          # deskriptif: kelompok 24h% & 7D (B2), tidak mengubah vonis
 Kandidat: v1_cands_<tag>.json (daftar lama). Bila Tahap 2 menghasilkan v2b_cands_<tag>.json, file itu dipakai (kandidat utama B2).
 """
 import os, sys, json, numpy as np, pandas as pd
@@ -99,7 +100,8 @@ def run(tag, exits):
                 if not first: continue
                 for ex in exits:
                     r = first if ex == "X1" else exit_v(d, i, 1, *VARIANTS[ex])
-                    out.append({"per": tag, "kand": kind, "grp": grp, "set": name, "exit": ex, "sym": c["sym"], "T": c["T"], **r})
+                    out.append({"per": tag, "kand": kind, "grp": grp, "set": name, "exit": ex, "sym": c["sym"], "T": c["T"],
+                                "ch24": c.get("ch24"), "ch7d": c.get("ch7d"), **r})
                 break
         return out
     with ThreadPoolExecutor(8) as ex: rows = sum(ex.map(one, jobs), [])
@@ -138,5 +140,15 @@ if __name__ == "__main__":
         out = os.path.join(DATA, "v5_test.json")
         if os.path.exists(out): sys.exit("v5_test.json sudah ada: uji utama hanya boleh dijalankan SEKALI.")
         df = run("v4", ex); res = [verdict(df, e) for e in ex]
+    elif cmd == "desc":
+        # Deskriptif saja (PREREG_v5b_B2: kelompok 24h% & 7D). Hitung ulang deterministik; vonis tidak berubah.
+        out = os.path.join(DATA, "v5_desc.json"); res = {}
+        def b24(x): return "?" if x is None or x != x else ("-3..0%" if x < 0 else "0..+5%" if x < .05 else "+5..+15%" if x < .15 else ">=+15%")
+        def b7(x): return "?" if x is None or x != x else ("turun dalam" if x <= -.15 else "habis rally" if x >= .15 else "netral")
+        for name, tags in [("sekunder", ["v3", "oos", "fresh"]), ("v4", ["v4"])]:
+            df = pd.concat([run(t, ["X1"]) for t in tags]); t = df[(df.grp == "long") & (df.set == "SEMUA")].copy()
+            t["g24"] = t.ch24.map(b24); t["g7"] = t.ch7d.map(b7)
+            res[name] = {"cek_sama_dengan_vonis": summ(t), "per_24h": {k: summ(g) for k, g in t.groupby("g24")},
+                         "per_7d": {k: summ(g) for k, g in t.groupby("g7")}}
     else: sys.exit(__doc__)
     print(json.dumps(res, indent=1, default=str)); json.dump(res, open(out, "w"), indent=1, default=str)

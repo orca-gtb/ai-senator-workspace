@@ -1,0 +1,366 @@
+[
+ {
+  "exit": "X1",
+  "vonis": "GAGAL",
+  "strategi": {
+   "n": 175,
+   "win": 28.6,
+   "exp": -0.243,
+   "total": -42.5,
+   "PF": 0.68,
+   "maxDD": 43.6,
+   "tanpa_top3": -63.3,
+   "best": 8.3,
+   "avg_win": 1.78
+  },
+  "kontrol": {
+   "n": 163,
+   "win": 28.2,
+   "exp": -0.21,
+   "total": -34.3,
+   "PF": 0.72,
+   "maxDD": 36.0,
+   "tanpa_top3": -55.1,
+   "best": 8.3,
+   "avg_win": 1.91
+  },
+  "cek": {
+   "n>=60": true,
+   "exp>0.10R": "False",
+   "PF>=1.2": "False",
+   "maxDD<=20R": "False",
+   "tanpa_top3>0": "False",
+   "> kontrol": "False",
+   "avg_win>=2R": false
+  },
+  "per_jendela": {
+   "06-09": {
+    "n": 26,
+    "win": 19.2,
+    "exp": -0.531,
+    "total": -13.8,
+    "PF": 0.35,
+    "maxDD": 16.8,
+    "tanpa_top3": -20.6,
+    "best": 3.3,
+    "avg_win": 1.48
+   },
+   "13-14": {
+    "n": 7,
+    "win": 28.6,
+    "exp": -0.521,
+    "total": -3.6,
+    "PF": 0.34,
+    "maxDD": 3.6,
+    "tanpa_top3": -4.5,
+    "best": 1.0,
+    "avg_win": 0.95
+   },
+   "17-19.30": {
+    "n": 25,
+    "win": 36.0,
+    "exp": 0.036,
+    "total": 0.9,
+    "PF": 1.06,
+    "maxDD": 5.4,
+    "tanpa_top3": -10.9,
+    "best": 5.2,
+    "avg_win": 1.85
+   },
+   "21-23": {
+    "n": 17,
+    "win": 5.9,
+    "exp": -0.821,
+    "total": -14.0,
+    "PF": 0.2,
+    "maxDD": 16.3,
+    "tanpa_top3": -15.3,
+    "best": 3.4,
+    "avg_win": 3.42
+   },
+   "lainnya": {
+    "n": 100,
+    "win": 33.0,
+    "exp": -0.12,
+    "total": -12.0,
+    "PF": 0.83,
+    "maxDD": 23.7,
+    "tanpa_top3": -32.8,
+    "best": 8.3,
+    "avg_win": 1.81
+   }
+  },
+  "ablasi": {
+   "SEMUA": {
+    "n": 175,
+    "win": 28.6,
+    "exp": -0.243,
+    "total": -42.5,
+    "PF": 0.68,
+    "maxDD": 43.6,
+    "tanpa_top3": -63.3,
+    "best": 8.3,
+    "avg_win": 1.78
+   },
+   "tanpa_A1": {
+    "n": 226,
+    "win": 29.2,
+    "exp": -0.253,
+    "total": -57.2,
+    "PF": 0.66,
+    "maxDD": 57.2,
+    "tanpa_top3": -78.0,
+    "best": 8.3,
+    "avg_win": 1.7
+   },
+   "tanpa_A2": {
+    "n": 616,
+    "win": 30.5,
+    "exp": -0.196,
+    "total": -120.9,
+    "PF": 0.73,
+    "maxDD": 141.0,
+    "tanpa_top3": -146.3,
+    "best": 10.8,
+    "avg_win": 1.7
+   },
+   "tanpa_A3": {
+    "n": 290,
+    "win": 30.7,
+    "exp": -0.213,
+    "total": -61.7,
+    "PF": 0.71,
+    "maxDD": 65.4,
+    "tanpa_top3": -82.5,
+    "best": 8.3,
+    "avg_win": 1.68
+   },
+   "tanpa_A4": {
+    "n": 183,
+    "win": 29.0,
+    "exp": -0.209,
+    "total": -38.3,
+    "PF": 0.72,
+    "maxDD": 39.4,
+    "tanpa_top3": -59.4,
+    "best": 8.3,
+    "avg_win": 1.86
+   },
+   "tanpa_A5": {
+    "n": 238,
+    "win": 29.0,
+    "exp": -0.263,
+    "total": -62.5,
+    "PF": 0.65,
+    "maxDD": 66.7,
+    "tanpa_top3": -84.4,
+    "best": 8.3,
+    "avg_win": 1.66
+   },
+   "tanpa_A6": {
+    "n": 1361,
+    "win": 30.9,
+    "exp": -0.183,
+    "total": -249.6,
+    "PF": 0.75,
+    "maxDD": 249.6,
+    "tanpa_top3": -291.7,
+    "best": 18.3,
+    "avg_win": 1.77
+   },
+   "tanpa_A8": {
+    "n": 177,
+    "win": 28.2,
+    "exp": -0.247,
+    "total": -43.7,
+    "PF": 0.67,
+    "maxDD": 44.8,
+    "tanpa_top3": -64.5,
+    "best": 8.3,
+    "avg_win": 1.78
+   }
+  }
+ },
+ {
+  "exit": "X2",
+  "vonis": "GAGAL",
+  "strategi": {
+   "n": 175,
+   "win": 25.1,
+   "exp": -0.228,
+   "total": -39.8,
+   "PF": 0.72,
+   "maxDD": 42.2,
+   "tanpa_top3": -61.5,
+   "best": 8.3,
+   "avg_win": 2.27
+  },
+  "kontrol": {
+   "n": 163,
+   "win": 25.2,
+   "exp": -0.201,
+   "total": -32.7,
+   "PF": 0.75,
+   "maxDD": 35.1,
+   "tanpa_top3": -54.5,
+   "best": 8.3,
+   "avg_win": 2.38
+  },
+  "cek": {
+   "n>=60": true,
+   "exp>0.10R": "False",
+   "PF>=1.2": "False",
+   "maxDD<=20R": "False",
+   "tanpa_top3>0": "False",
+   "> kontrol": "False",
+   "avg_win>=2R": true
+  },
+  "per_jendela": {
+   "06-09": {
+    "n": 26,
+    "win": 15.4,
+    "exp": -0.534,
+    "total": -13.9,
+    "PF": 0.38,
+    "maxDD": 17.9,
+    "tanpa_top3": -22.0,
+    "best": 3.3,
+    "avg_win": 2.1
+   },
+   "13-14": {
+    "n": 7,
+    "win": 14.3,
+    "exp": -0.812,
+    "total": -5.7,
+    "PF": 0.14,
+    "maxDD": 5.7,
+    "tanpa_top3": -4.5,
+    "best": 0.9,
+    "avg_win": 0.94
+   },
+   "17-19.30": {
+    "n": 25,
+    "win": 36.0,
+    "exp": 0.035,
+    "total": 0.9,
+    "PF": 1.05,
+    "maxDD": 5.4,
+    "tanpa_top3": -10.9,
+    "best": 5.2,
+    "avg_win": 1.91
+   },
+   "21-23": {
+    "n": 17,
+    "win": 5.9,
+    "exp": -0.821,
+    "total": -14.0,
+    "PF": 0.2,
+    "maxDD": 16.3,
+    "tanpa_top3": -15.3,
+    "best": 3.4,
+    "avg_win": 3.42
+   },
+   "lainnya": {
+    "n": 100,
+    "win": 29.0,
+    "exp": -0.072,
+    "total": -7.2,
+    "PF": 0.91,
+    "maxDD": 21.7,
+    "tanpa_top3": -28.9,
+    "best": 8.3,
+    "avg_win": 2.41
+   }
+  },
+  "ablasi": {
+   "SEMUA": {
+    "n": 175,
+    "win": 25.1,
+    "exp": -0.228,
+    "total": -39.8,
+    "PF": 0.72,
+    "maxDD": 42.2,
+    "tanpa_top3": -61.5,
+    "best": 8.3,
+    "avg_win": 2.27
+   },
+   "tanpa_A1": {
+    "n": 226,
+    "win": 26.5,
+    "exp": -0.232,
+    "total": -52.4,
+    "PF": 0.7,
+    "maxDD": 53.6,
+    "tanpa_top3": -74.1,
+    "best": 8.3,
+    "avg_win": 2.07
+   },
+   "tanpa_A2": {
+    "n": 616,
+    "win": 28.6,
+    "exp": -0.131,
+    "total": -80.8,
+    "PF": 0.83,
+    "maxDD": 110.8,
+    "tanpa_top3": -111.1,
+    "best": 10.8,
+    "avg_win": 2.19
+   },
+   "tanpa_A3": {
+    "n": 290,
+    "win": 25.9,
+    "exp": -0.233,
+    "total": -67.6,
+    "PF": 0.7,
+    "maxDD": 68.9,
+    "tanpa_top3": -89.3,
+    "best": 8.3,
+    "avg_win": 2.14
+   },
+   "tanpa_A4": {
+    "n": 183,
+    "win": 25.7,
+    "exp": -0.195,
+    "total": -35.7,
+    "PF": 0.75,
+    "maxDD": 38.1,
+    "tanpa_top3": -57.4,
+    "best": 8.3,
+    "avg_win": 2.33
+   },
+   "tanpa_A5": {
+    "n": 238,
+    "win": 24.8,
+    "exp": -0.262,
+    "total": -62.3,
+    "PF": 0.67,
+    "maxDD": 66.5,
+    "tanpa_top3": -84.2,
+    "best": 8.3,
+    "avg_win": 2.16
+   },
+   "tanpa_A6": {
+    "n": 1361,
+    "win": 28.8,
+    "exp": -0.151,
+    "total": -205.2,
+    "PF": 0.8,
+    "maxDD": 205.4,
+    "tanpa_top3": -247.3,
+    "best": 18.3,
+    "avg_win": 2.13
+   },
+   "tanpa_A8": {
+    "n": 177,
+    "win": 24.9,
+    "exp": -0.237,
+    "total": -41.9,
+    "PF": 0.7,
+    "maxDD": 44.3,
+    "tanpa_top3": -63.6,
+    "best": 8.3,
+    "avg_win": 2.27
+   }
+  }
+ }
+]
