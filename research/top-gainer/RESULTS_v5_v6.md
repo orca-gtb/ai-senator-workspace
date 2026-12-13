@@ -18,8 +18,13 @@ File angka: `hasil/v6_report.json`, `hasil/v6_test.json`, `hasil/v5_secondary.js
 | v5: long A1–A8, kandidat B2, exit X1 | **GAGAL** | exp −0,196 (n 39), PF 0,73, rata-rata menang 1,91R |
 | v5: long A1–A8, exit X2 (sekunder) | **GAGAL** | exp −0,237 (n 39) |
 
-Dua-duanya gagal di data baru dan juga gagal di data lama (v6: 3 dari 4 periode lama; v5: gabungan v3+oos+fresh).
+Dua-duanya gagal di data baru dan juga sudah lemah di data lama:
+- v6: varian ALL tidak lolos ambang di satu pun dari 4 periode lama, dan lebih buruk dari W0 di 3 dari 4.
+- v5: gabungan v3 + oos + fresh juga GAGAL dan kalah dari kontrol acak.
+
 Ini bukan kasus "lolos di in-sample, jatuh di out-of-sample". Idenya memang tidak menambah edge dalam bentuk aturan ini.
+Periode jendela trade tidak tumpang-tindih: v4 Nov 2025–Feb 2026, v3 Feb–Apr, oos Apr–Jul, fresh Jul–Sep, disc Sep–Des 2026
+(masing-masing 75 hari trade setelah 35 hari pemanasan).
 
 ## v6 — 3 jendela WIB (short)
 
@@ -34,6 +39,9 @@ apakah hasil per hari naik?
 | ALL = semua jendela | 1627 | 33,7 | −0,193 | 0,72 | 336,7 | −314,5 | −4,19 |
 | Tambahan (ALL tanpa W0) | 1357 | 33,2 | −0,194 | 0,73 | 286,1 | −262,6 | −3,50 |
 | Kontrol acak (semua jendela) | 1928 | 36,0 | −0,033 | 0,95 | 286,0 | −63,2 | −0,84 |
+
+"Tambahan" = trade ALL yang (simbol, jam masuk)-nya tidak ada di W0, sesuai PREREG_v6. Dari 346 trade W0, 270 juga muncul
+di ALL. Sisa 76 hilang karena simbolnya sudah terisi trade dari jendela sebelumnya (dedupe), jadi 1627 − 270 = 1357.
 
 Cek PREREG_v6: n ≥ 60 ✅ · exp > +0,10 ❌ · PF ≥ 1,2 ❌ · maxDD ≤ 20R ❌ · tanpa top-3 > 0 ❌ · > kontrol ❌ ·
 tambahan exp > +0,10 ❌ · tambahan PF ≥ 1,2 ❌ · tambahan n ≥ 30 ✅ · R/hari ALL > W0 ❌.
@@ -148,7 +156,26 @@ Statusnya hipotesis baru, bukan edge.
 
 ### Kelompok 24h% dan 7D (deskriptif, sesuai adendum B2, X1)
 
-(diisi dari `hasil/v5_desc.json`)
+Dihitung ulang dengan `python3 v5_long.py desc`. Totalnya identik dengan vonis (sekunder n 175, exp −0,243;
+v4 n 39, exp −0,196), jadi perhitungan deterministik dan vonis tidak berubah.
+
+| Kelompok 24h% | Sekunder exp (n) | v4 exp (n) |
+|---|---|---|
+| −3..0% | −0,044 (30) | −0,762 (7) |
+| 0..+5% | −0,385 (97) | −0,116 (23) |
+| +5..+15% | −0,153 (39) | −0,010 (8) |
+| ≥ +15% | +0,240 (9) | +0,425 (1) |
+
+| Kelompok 7D | Sekunder exp (n) | v4 exp (n) |
+|---|---|---|
+| netral (−15..+15%) | −0,317 (135) | −0,254 (31) |
+| habis rally (≥ +15%) | +0,007 (40) | +0,026 (8) |
+| turun dalam (≤ −15%) | — (0) | — (0) |
+
+- Tidak ada trade di kelompok "turun dalam". Ini masuk akal: syarat squeeze (EMA21 > EMA200) hampir mustahil terpenuhi
+  setelah turun ≥15% seminggu.
+- "Habis rally" 7D dan 24h% ≥ +15% sedikit lebih baik di dua blok, tapi n kecil (9 dan 1 untuk 24h ≥ +15%) dan exp
+  hanya sekitar nol. Ini hipotesis, bukan edge. Koin yang lagi kuat lebih cocok di-long daripada koin yang datar.
 
 ## Kesimpulan untuk Sebastian
 
@@ -160,3 +187,14 @@ Statusnya hipotesis baru, bukan edge.
 4. Pola yang konsisten dari semua uji: aturan mekanis yang ditulis dari penjelasan + gambar belum menangkap keputusan
    diskresioner Nanda. Sumber data yang paling jujur berikutnya adalah trade nyata Nanda sendiri (jam masuk, koin, alasan),
    dicatat berdampingan dengan alert Hunter di hari yang sama. Dari situ bisa dicari bedanya.
+
+## Ringkas untuk jurnal
+
+```
+13 Des 2026 — Uji sekali di blok v4 (29 Nov 2025 – 12 Feb 2026)
+v6 3 jendela WIB : GAGAL  ALL exp -0,193 (n 1627) | 06:00 saja exp -0,271 (n 346)
+v5 long A1-A8    : GAGAL  X1 exp -0,196 (n 39)    | data lama exp -0,243 (n 175)
+Keputusan        : Hunter tetap short 06:00 saja, mode paper. Modul long tidak dipasang.
+Jangan           : pilih jam 18 karena positif di v4 (oos -0,135, fresh -0,412) = overfitting.
+Berikutnya       : catat trade nyata (jam, koin, alasan) di samping alert Hunter hari yang sama.
+```
