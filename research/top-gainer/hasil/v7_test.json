@@ -1,0 +1,73 @@
+{
+ "vonis": "GAGAL",
+ "cek": {
+  "n>=60": true,
+  "exp>0.10": "False",
+  "PF>=1.2": "False",
+  "maxDD<=20": "False",
+  "tanpa_top3>0": "False",
+  "exp>basis_cap2": "False"
+ },
+ "hasil": {
+  "B3 cap2 (PRIMER)": {
+   "n": 85,
+   "win": 31.8,
+   "exp": -0.332,
+   "total": -28.2,
+   "PF": 0.54,
+   "maxDD": 28.2,
+   "tanpa_top3": -38.9,
+   "best": 4.6,
+   "avg_win": 1.23,
+   "R_per_hari": -0.38
+  },
+  "basis cap2": {
+   "n": 146,
+   "win": 37.0,
+   "exp": -0.044,
+   "total": -6.4,
+   "PF": 0.93,
+   "maxDD": 20.6,
+   "tanpa_top3": -22.9,
+   "best": 7.2,
+   "avg_win": 1.67,
+   "R_per_hari": -0.09
+  },
+  "B3+W8 cap2": {
+   "n": 28,
+   "win": 28.6,
+   "exp": -0.359,
+   "total": -10.1,
+   "PF": 0.53,
+   "maxDD": 10.5,
+   "tanpa_top3": -16.9,
+   "best": 2.9,
+   "avg_win": 1.4,
+   "R_per_hari": -0.13
+  },
+  "B3 tanpa batas": {
+   "n": 257,
+   "win": 32.7,
+   "exp": -0.404,
+   "total": -103.9,
+   "PF": 0.43,
+   "maxDD": 107.9,
+   "tanpa_top3": -117.7,
+   "best": 5.1,
+   "avg_win": 0.94,
+   "R_per_hari": -1.39
+  },
+  "basis tanpa batas": {
+   "n": 346,
+   "win": 34.4,
+   "exp": -0.271,
+   "total": -93.8,
+   "PF": 0.61,
+   "maxDD": 107.9,
+   "tanpa_top3": -110.8,
+   "best": 7.2,
+   "avg_win": 1.23,
+   "R_per_hari": -1.25
+  }
+ }
+}
