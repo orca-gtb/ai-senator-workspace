@@ -27,13 +27,20 @@ def cands(tag):
     if os.path.exists(p2): return json.load(open(p2)), "B2"
     return json.load(open(os.path.join(DATA, f"v1_cands_{tag}.json"))), "lama"
 
-def h1_context(sym, tag, t):
-    """EMA21/EMA200 1H dan perputaran 24 jam pada bar 1H terakhir yang SUDAH selesai saat tiap close 5m."""
+from functools import lru_cache
+
+@lru_cache(maxsize=1024)
+def _h1(sym, tag):
     m = meta(tag); p = os.path.join(DATA, f"{sym}_1H_{m['start']}_{m['end']}.pkl")
     if not os.path.exists(p): return None
     h1 = pd.read_pickle(p).reset_index(drop=True)
-    e21, e200 = ema(h1.c.to_numpy(), 21), ema(h1.c.to_numpy(), 200)
-    turn = h1.q.rolling(24).sum().to_numpy()
+    return h1, ema(h1.c.to_numpy(), 21), ema(h1.c.to_numpy(), 200), h1.q.rolling(24).sum().to_numpy()
+
+def h1_context(sym, tag, t):
+    """EMA21/EMA200 1H dan perputaran 24 jam pada bar 1H terakhir yang SUDAH selesai saat tiap close 5m."""
+    x = _h1(sym, tag)
+    if x is None: return None
+    h1, e21, e200, turn = x
     k = np.searchsorted(h1.t.to_numpy(), t + M5 - H, side="right") - 1   # bar 1H yang close <= close 5m
     ok = k >= 200
     kk = np.clip(k, 0, None)
@@ -65,13 +72,20 @@ def run(tag, exits):
     jobs = [j for j in jobs if j[1]["sym"] not in rwa]
     def one(job):
         grp, c = job
-        try: d = prep(c["sym"], c["T"])
-        except Exception: return []
-        if d is None: return []
-        d["atr"] = atr(d["h"], d["l"], d["c"])
-        m5 = pd.read_pickle(os.path.join(DATA, f"{c['sym']}_5m_{c['T'] - 34 * H}_{c['T'] + 90 * H}.pkl"))  # file yang sama dgn prep()
-        d["q"] = m5.q.to_numpy(dtype=float)
-        if len(d["q"]) != len(d["c"]): return []
+        if kind == "B2":   # 5m kontinu (m5store), jendela [T-34j, T+90j) sama dengan berkas lama; lihat PREREG_v5b_B2.md
+            import m5store
+            from v6_windows import prep5
+            w = m5store.window(c["sym"], tag, c["T"])
+            if w is None or len(w) < 500: return []
+            d = prep5(w); d["q"] = w.q.to_numpy(dtype=float)
+        else:
+            try: d = prep(c["sym"], c["T"])
+            except Exception: return []
+            if d is None: return []
+            d["atr"] = atr(d["h"], d["l"], d["c"])
+            m5 = pd.read_pickle(os.path.join(DATA, f"{c['sym']}_5m_{c['T'] - 34 * H}_{c['T'] + 90 * H}.pkl"))  # file yang sama dgn prep()
+            d["q"] = m5.q.to_numpy(dtype=float)
+            if len(d["q"]) != len(d["c"]): return []
         ctx = h1_context(c["sym"], tag, d["t"])
         if ctx is None: return []
         base, A = masks(d, c["T"], ctx); out = []
