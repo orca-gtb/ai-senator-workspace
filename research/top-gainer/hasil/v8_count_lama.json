@@ -1,0 +1,37 @@
+{
+ "v3": {
+  "kand": {
+   "none": 1500
+  },
+  "kontrol": {
+   "none": 1499,
+   "sinyal": 1
+  }
+ },
+ "oos": {
+  "kand": {
+   "none": 1500
+  },
+  "kontrol": {
+   "none": 1498,
+   "sinyal": 2
+  }
+ },
+ "fresh": {
+  "kand": {
+   "none": 1500
+  },
+  "kontrol": {
+   "none": 1499,
+   "sinyal": 1
+  }
+ },
+ "disc": {
+  "kand": {
+   "none": 1487
+  },
+  "kontrol": {
+   "none": 1487
+  }
+ }
+}

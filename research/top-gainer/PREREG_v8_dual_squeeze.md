@@ -76,4 +76,37 @@ Dua hal ini bisa jadi v8b setelah v8 selesai, dengan pra-registrasi sendiri dan 
    top gainer 24h, squeeze di 15m + 1H (bukan 5m), gerbang 4H, RSI 55–60 multi-TF, pantau 48 jam.
 
 ## Estimasi n dari blok lama (jumlah sinyal saja, tanpa R)
-(diisi dari `hasil/v8_count_lama.json`)
+Dihitung 14 Des 2026 di blok lama v3, oos, fresh, disc. Yang dihitung hanya apakah sinyal muncul; tidak ada exit
+dan tidak ada R yang dihitung. Skrip funnel dan varian ada di catatan sesi; angka mentah di `hasil/v8_count_lama.json`.
+
+**Aturan sesuai draf (V0): 0 sinyal dari 6.000 hari-kandidat** (4 blok × 1.500). Kontrol acak: 4 sinyal.
+
+Penyebab (sampel 500 kandidat fresh, kumulatif):
+
+| Syarat | Kandidat yang lolos minimal 1 bar dalam 48 jam |
+|---|---|
+| 15m EMA21 > EMA200, jarak ≤ 1,5% | 414 |
+| + BB 15m persentil ≤ 40 | 315 |
+| + RSI 15m 55–60 | 203 |
+| + pemicu 15m | 32 |
+| + 1H EMA21 > EMA200, jarak ≤ 1,5% | **1** |
+
+Top gainer yang baru naik puluhan persen hampir selalu punya EMA21 1H jauh di atas EMA200. Squeeze 1H dan squeeze 15m
+praktis tidak pernah terjadi bersamaan dalam 48 jam. RSI 55–60 di tiga TF sekaligus memotong sisanya.
+
+Varian (sampel 1/2 kandidat fresh + disc, 1.494 kandidat; estimasi sinyal per blok 75 hari, SEBELUM dedupe):
+
+| Varian | Sinyal | Estimasi n per blok |
+|---|---|---|
+| V0 sesuai draf (1H jarak ≤ 1,5%, RSI 55–60) | 0 | 0 |
+| V1 1H tanpa syarat jarak, RSI 55–60 | 4 | 4 |
+| V2 1H jarak ≤ 3%, RSI 55–60 | 0 | 0 |
+| **V3 1H tanpa syarat jarak, RSI 50–65** | **86** | **±86** |
+| V4 V1 + pantau 72 jam | 5 | 5 |
+| V5 1H jarak ≤ 3%, RSI 50–65 | 18 | 18 |
+
+Hanya V3 yang bisa mencapai n ≥ 30 (H1). H2 (di atas EMA200 harian) akan memotong lagi, jadi H2 kemungkinan
+BELUM CUKUP DATA di varian mana pun kecuali V3.
+
+**Keputusan Nanda dibutuhkan sebelum blok v8 diunduh:** pakai V3, atau tetap V0 (hampir pasti BELUM CUKUP DATA),
+atau definisi lain. Pemilihan berdasarkan jumlah sinyal saja (bukan hasil) tidak melanggar pra-registrasi.
