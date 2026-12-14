@@ -1,6 +1,7 @@
 # Pra-registrasi v8: Dual Squeeze LONG (metode long Nanda) di semua koin
 
-Status: **ANGKA DIKUNCI, MENUNGGU YES NANDA.** Uji di blok v8 belum dijalankan dan belum ada data blok v8 yang dilihat.
+Status: **DIKUNCI 14 Des 2026, varian V3 dipilih Nanda ("Pakai V3").** Dikunci SEBELUM data blok v8 diunduh.
+Perubahan dari draf awal hanya tiga baris di tabel aturan (ditandai V3); alasannya di bagian estimasi n di bawah.
 Kalau Nanda mengubah angka, file ini diubah SEBELUM unduhan blok v8, lalu dikunci ulang lewat commit baru.
 Setelah uji jalan, tidak ada angka yang boleh berubah. Skrip: `v8_dual_squeeze.py`.
 
@@ -8,7 +9,7 @@ Sumber: ringkasan draf dari sesi Nanda tanggal 14 Des 2026. File drafnya tidak t
 PEMAHAMAN_METODE.md (D3–D5, E1, F2).
 
 ## Hipotesis
-- **H1**: long Dual Squeeze pada kandidat top gainer 24h punya expectancy > 0 DAN mengalahkan kontrol koin acak.
+- **H1**: long Dual Squeeze (varian V3) pada kandidat top gainer 24h punya expectancy > 0 DAN mengalahkan kontrol koin acak.
 - **H2**: sama dengan H1, tapi hanya trade saat harga di atas EMA200 harian.
 
 ## Aturan (semua dari bar yang SUDAH selesai saat close bar 15m pemicu; tanpa lookahead)
@@ -18,9 +19,9 @@ PEMAHAMAN_METODE.md (D3–D5, E1, F2).
 | Universe | Semua Bitget USDT perpetual crypto (bukan RWA), data 1H ≥ 900 bar, umur ≥ 35 hari | — |
 | Kandidat | Snapshot 07:00 WIB (close bar 1H 06:00 WIB). 24h% = close(T)/close(T−24j) − 1 | **20 teratas**, 24h% > 0 |
 | Jendela pantau | Hari itu + hari berikutnya ("pantau ulang hari berikutnya") | **48 jam** dari 07:00 WIB |
-| 4H | EMA21 > EMA200 dan RSI14 di rentang | RSI **55–60** |
-| 1H | EMA21 > EMA200, jarak (EMA21−EMA200)/harga ≤ batas, RSI14 di rentang | jarak **≤ 1,5%**, RSI **55–60** |
-| 15m (bar sebelum pemicu) | EMA21 > EMA200, jarak ≤ batas, lebar BB(21, 1.5) persentil ≤ P dari 96 bar (24 jam), RSI14 di rentang | jarak **≤ 1,5%**, P **40**, RSI **55–60** |
+| 4H | EMA21 > EMA200 dan RSI14 di rentang | RSI **50–65** (V3) |
+| 1H | EMA21 > EMA200, RSI14 di rentang (V3: tanpa syarat jarak) | RSI **50–65** |
+| 15m (bar sebelum pemicu) | EMA21 > EMA200, jarak ≤ batas, lebar BB(21, 1.5) persentil ≤ P dari 96 bar (24 jam), RSI14 di rentang | jarak **≤ 1,5%**, P **40**, RSI **50–65** (V3) |
 | Pemicu 15m (E1 Nanda) | Candle hijau, close > EMA21, badan 0,2–1,0 × ATR14, volume ≥ X × rata-rata 20 bar sebelumnya | X **2,0** |
 | SL awal | min(EMA200 15m, low terendah 12 bar 15m) − 0,2%; jarak SL 0,3–8% (di luar itu: lewati) | — |
 | Exit | X1 di data 5m: SL+ aktif di +1,5R, trailing pivot 3, maks 72 jam, tanpa TP | sama dengan semua uji |
@@ -28,8 +29,8 @@ PEMAHAMAN_METODE.md (D3–D5, E1, F2).
 | Posisi | Satu trade per kandidat (pemicu pertama). Satu posisi aktif per simbol | — |
 | H2 | Close candle 1D Bitget terakhir yang selesai > EMA200 1D. Koin dengan riwayat 1D < 200 hari: dikeluarkan dari H2 dan dilaporkan jumlahnya | — |
 
-Catatan RSI 15m: diukur di bar SEBELUM pemicu. Candle pemicu dengan volume besar biasanya mendorong RSI 15m ke atas 60;
-kalau diukur di bar pemicu, aturan hampir tidak pernah terpenuhi. Ini sesuai F2: RSI 55–60 saat squeeze, lalu mulai naik.
+Catatan RSI 15m: diukur di bar SEBELUM pemicu. Candle pemicu dengan volume besar biasanya mendorong RSI 15m ke atas batas;
+kalau diukur di bar pemicu, aturan hampir tidak pernah terpenuhi. Ini sesuai F2: RSI di rentang saat squeeze, lalu mulai naik.
 
 Tidak ada gerbang BTC (C5 Nanda: BTC sideways tidak otomatis skip). Regime BTC dilaporkan deskriptif.
 
@@ -70,10 +71,10 @@ Dua hal ini bisa jadi v8b setelah v8 selesai, dengan pra-registrasi sendiri dan 
    sekarang tidak ada di data (API publik Bitget tidak memberi candle kontrak yang sudah dihapus). Koin yang delisting
    sering pump lalu dump, jadi bias ini cenderung membuat hasil long terlihat LEBIH BAIK. Kontrol acak kena bias yang
    sama, jadi perbandingan kandidat vs kontrol lebih adil daripada angka exp mentah.
-2. RSI 55–60 di 3 TF sekaligus sangat ketat → n bisa kecil. Estimasi n dari blok lama (jumlah sinyal saja, tanpa
+2. RSI 55–60 (draf awal) di 3 TF sekaligus terbukti terlalu ketat (0 sinyal); V3 memakai 50–65. Estimasi n dari blok lama (jumlah sinyal saja, tanpa
    exit/R) ada di bagian berikut, dihitung SEBELUM angka dikunci final oleh Nanda.
 3. Long squeeze 5m BB(21, 1.5) sudah gagal di v0–v3 (−0,31R) dan long A1–A8 gagal di v5. v8 berbeda: kandidat
-   top gainer 24h, squeeze di 15m + 1H (bukan 5m), gerbang 4H, RSI 55–60 multi-TF, pantau 48 jam.
+   top gainer 24h, squeeze di 15m (bukan 5m), tren 1H + 4H, RSI 50–65 multi-TF, pantau 48 jam.
 
 ## Estimasi n dari blok lama (jumlah sinyal saja, tanpa R)
 Dihitung 14 Des 2026 di blok lama v3, oos, fresh, disc. Yang dihitung hanya apakah sinyal muncul; tidak ada exit
@@ -108,5 +109,5 @@ Varian (sampel 1/2 kandidat fresh + disc, 1.494 kandidat; estimasi sinyal per bl
 Hanya V3 yang bisa mencapai n ≥ 30 (H1). H2 (di atas EMA200 harian) akan memotong lagi, jadi H2 kemungkinan
 BELUM CUKUP DATA di varian mana pun kecuali V3.
 
-**Keputusan Nanda dibutuhkan sebelum blok v8 diunduh:** pakai V3, atau tetap V0 (hampir pasti BELUM CUKUP DATA),
-atau definisi lain. Pemilihan berdasarkan jumlah sinyal saja (bukan hasil) tidak melanggar pra-registrasi.
+**Keputusan Nanda (14 Des 2026, 08:41 UTC): "Pakai V3".** Dipilih berdasarkan jumlah sinyal saja (bukan hasil R),
+jadi tidak melanggar pra-registrasi. Ambang lain tidak berubah.

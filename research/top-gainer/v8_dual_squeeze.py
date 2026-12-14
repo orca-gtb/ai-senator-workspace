@@ -18,9 +18,9 @@ H, D, M5, M15 = 3_600_000, 86_400_000, 300_000, 900_000
 # ---- ambang (dikunci di PREREG_v8_dual_squeeze.md; JANGAN diubah setelah melihat hasil blok v8) ----
 TOP_N = 20            # kandidat = 20 koin 24h% tertinggi (24h% > 0) pada 07:00 WIB
 MON_H = 48            # dipantau hari itu + hari berikutnya
-GAP = 0.015           # jarak (EMA21 - EMA200) / harga <= 1.5% di 1H dan 15m
+GAP = 0.015           # jarak (EMA21 - EMA200) / harga <= 1.5% di 15m (V3: 1H tanpa syarat jarak)
 BB_P, BB_N = 40, 96   # persentil lebar BB(21, 1.5) 15m <= 40 dari 96 bar (24 jam) sebelumnya
-RSI_LO, RSI_HI = 55.0, 60.0
+RSI_LO, RSI_HI = 50.0, 65.0   # V3 (pilihan Nanda 14 Des 2026); draf awal 55-60 = 0 sinyal di blok lama
 VOL_X = 2.0           # pemicu: volume >= 2x rata-rata 20 bar 15m sebelumnya
 SWING = 12            # swing low = low terendah 12 bar 15m (3 jam) terakhir
 TRAIL_AT, PIVOT, MAXH = 1.5, 3, 72   # exit X1 di data 5m
@@ -127,7 +127,7 @@ def signal(sym, tag, T):
         body = abs(c[i] - o[i])
         if not (c[i] > o[i] and c[i] > e21[i] and 0.2 * a15[i] <= body <= 1.0 * a15[i] and vr[i] >= VOL_X): continue
         k = last_closed(th, H, close_t[i])
-        if k < 200 or not (h_e21[k] > h_e200[k] and (h_e21[k] - h_e200[k]) / ch[k] <= GAP and RSI_LO <= h_rsi[k] <= RSI_HI): continue
+        if k < 200 or not (h_e21[k] > h_e200[k] and RSI_LO <= h_rsi[k] <= RSI_HI): continue   # V3: tanpa syarat jarak 1H
         k4 = last_closed(t4, 4 * H, close_t[i])
         if k4 < 200 or not (f_e21[k4] > f_e200[k4] and RSI_LO <= f_rsi[k4] <= RSI_HI): continue
         sl = min(l[i - SWING + 1:i + 1].min(), e200[i]) * 0.998
