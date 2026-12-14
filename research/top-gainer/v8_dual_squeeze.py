@@ -2,7 +2,7 @@
 
   python3 v8_dual_squeeze.py count <tag> [<tag> ...]  # HANYA hitung sinyal di blok lama (tanpa R) untuk estimasi n
   python3 v8_dual_squeeze.py fetch                    # unduh blok uji v8 (±15 Sep - 24 Nov 2025): 1H, 1D, 5m per kandidat
-  python3 v8_dual_squeeze.py test                     # vonis H1 & H2 di blok v8, SEKALI (butuh yes Nanda)
+  python3 v8_dual_squeeze.py test                     # vonis H1 & H2 di blok v8, SEKALI (dijalankan 14 Des 2026, lihat RESULTS_v8.md)
 
 Semua TF dihitung dari bar yang SUDAH selesai saat close bar 15m pemicu (tanpa lookahead).
 """
