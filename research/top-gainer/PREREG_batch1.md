@@ -1,6 +1,6 @@
 # Pra-registrasi Sebastian Lab — Batch 1
 
-STATUS: DRAF — belum dikunci (menunggu uji sampel Discovery). Validation, Holdout, dan Holdout-Bersih belum dibuka.
+STATUS: DIKUNCI — 2026-12-15, sebelum Validation, Holdout, dan Holdout-Bersih dibuka. Uji sampel Discovery (SOL, DOGE, WIF; cek invarian saja, bukan performa) lolos sebelum penguncian.
 
 Ambang, aturan seleksi, dan definisi di bawah tidak boleh diubah setelah hasil terlihat.
 - Kode: `lab_data.py`, `lab_engine.py`, `lab_select.py` (commit yang sama dengan berkas ini).
