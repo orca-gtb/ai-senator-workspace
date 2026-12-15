@@ -8,8 +8,8 @@ Kontrol: koin acak dari koin eligible non-kandidat, jumlah per hari sama, aturan
 
 | Arm | Hasil Holdout | Hasil Holdout-Bersih | Label akhir |
 |---|---|---|---|
-| ARM1 LONG (Top Gainer Hunter) | 0/5 finalis PASS, semua exp negatif | __BERSIH_LONG__ | __LABEL_LONG__ |
-| ARM2 SHORT (modul short normal) | 0/5 finalis PASS (terbaik gagal maxDD 25,2 dan konsentrasi bulan 76%) | __BERSIH_SHORT__ | __LABEL_SHORT__ |
+| ARM1 LONG (Top Gainer Hunter) | 0/5 finalis PASS, semua exp negatif | 0/5 PASS, semua exp negatif (−0,09 s/d −0,24) | **GAGAL** |
+| ARM2 SHORT (modul short normal) | 0/5 finalis PASS (terbaik gagal maxDD 25,2 dan konsentrasi bulan 76%) | 0/5 PASS, terbaik +0,109 (B2) / +0,037 (finalis Holdout) | **GAGAL** |
 
 Ambang PASS (semua wajib): n ≥ 60, exp ≥ +0,15R setelah fee, PF ≥ 1,3, unggul dari kontrol ≥ 0,20R/trade, maxDD ≤ 25R, ≤ 40% R dari satu bulan.
 
@@ -22,7 +22,7 @@ Ambang PASS (semua wajib): n ≥ 60, exp ≥ +0,15R setelah fee, PF ≥ 1,3, ung
 | Discovery | `fb2def0` | `hasil/lab_b1_{long,short}_disc*.csv` |
 | Validation (sekali) | `7583ec2` | `hasil/lab_b1_{long,short}_val.json` (dijalankan di HEAD `fb2def0`) |
 | Holdout (sekali) | `1471234` | `hasil/lab_b1_{long,short}_hold.json` (dijalankan di HEAD `7583ec2`) |
-| Holdout-Bersih (sekali) | __COMMIT_BERSIH__ | `hasil/lab_b1_{long,short}_bersih.json` |
+| Holdout-Bersih (sekali) | `ab4214c` (dijalankan di HEAD `9bbae43`) | `hasil/lab_b1_{long,short}_bersih.json` |
 
 ## Periode
 
@@ -101,7 +101,16 @@ Semua gagal di exp, PF, selisih kontrol, maxDD, dan konsentrasi bulan (total neg
 
 ### Holdout-Bersih (1 Feb – 31 Agu 2025)
 
-__TABEL_BERSIH_LONG__
+| Versi | n | Win% | Exp | PF | maxDD | Exp kontrol | Selisih vs kontrol | PASS |
+|---|---|---|---|---|---|---|---|---|
+| K0A0B0C0D0 (baseline) | 4107 | 29,8 | −0,164 | 0,77 | 690,7 | −0,220 | +0,056 | tidak |
+| K2A0B1C0D0 | 2038 | 29,1 | −0,093 | 0,87 | 233,8 | −0,211 | +0,118 | tidak |
+| K2A0B0C0D0 | 2038 | 29,0 | −0,096 | 0,87 | 231,9 | −0,211 | +0,115 | tidak |
+| K0A0B1C3D1 | 1354 | 19,1 | −0,185 | 0,69 | 271,8 | −0,143 | −0,042 | tidak |
+| K0A0B0C3D1 | 1354 | 18,8 | −0,187 | 0,68 | 274,9 | −0,143 | −0,044 | tidak |
+| K1A0B1C1D0 | 457 | 26,9 | −0,244 | 0,65 | 135,4 | −0,180 | −0,064 | tidak |
+
+Semua gagal di 5 dari 6 syarat (hanya n yang terpenuhi). K2 (top 10 bar 1H 06:00) konsisten sedikit di atas kontrol (+0,04 di Holdout, +0,12 di Bersih), tapi tetap rugi setelah fee.
 
 ---
 
@@ -189,10 +198,27 @@ Tanpa Juni 2026: n 348, exp +0,14, PF 1,33, maxDD 26,2. Edge-nya bergantung pada
 
 ### Holdout-Bersih (1 Feb – 31 Agu 2025)
 
-__TABEL_BERSIH_SHORT__
+| Versi | n | Win% | Exp | PF | maxDD | Exp kontrol | Selisih vs kontrol | PASS |
+|---|---|---|---|---|---|---|---|---|
+| A0B0C0D0E0 (baseline) | 335 | 39,7 | −0,038 | 0,94 | 74,7 | +0,089 | −0,127 | tidak |
+| A0B0C0D1E1 | 105 | 59,0 | +0,037 | 1,08 | 15,4 | +0,006 | +0,031 | tidak |
+| A0B1C0D1E1 | 105 | 59,0 | +0,036 | 1,08 | 15,5 | +0,005 | +0,031 | tidak |
+| A0B0C1D1E1 | 102 | 58,8 | −0,003 | 0,99 | 15,4 | −0,023 | +0,020 | tidak |
+| A0B1C1D1E1 | 102 | 58,8 | −0,004 | 0,99 | 15,5 | −0,024 | +0,020 | tidak |
+| A0B2C2D1E1 | 88 | 48,9 | +0,109 | 1,20 | 15,2 | +0,146 | −0,037 | tidak |
+
+Finalis terbaik Holdout (A0B0C0D1E1, +0,446) turun ke +0,037 di data yang belum pernah disentuh. Lolos n dan maxDD, gagal exp, PF, kontrol, dan konsentrasi bulan.
 
 ---
 
 ## Bacaan jujur
 
-__BACAAN__
+1. **ARM1 LONG (Top Gainer Hunter) tidak punya edge sebagai sistem mekanis.** Lima blok data (Discovery, Validation, Holdout, Holdout-Bersih) memberi exp baseline −0,09 sampai −0,16R per trade setelah fee. Ini konsisten dengan v5 (−0,196) dan v8 (−0,370). Memilih top gainer memang lebih baik dari koin acak di sebagian periode, tapi tidak cukup untuk menutup fee dan SL. Kalau metode ini menghasilkan uang di tangan Nanda, sumbernya ada di keputusan manual yang tidak tertangkap aturan K/A/B/C/D di sini, bukan di aturan itu sendiri.
+2. **ARM2 SHORT punya dua pola yang muncul berulang tapi belum lolos:** jendela pagi saja (E1, 07.00–13.00 WIB) dan BE di +1R (D1). Finalis E1+D1 positif di Discovery, Validation, dan Holdout, tapi di Holdout 76% R datang dari Juni 2026, dan di Holdout-Bersih tinggal +0,04R. Bacaan paling jujur: short ini mengikuti rezim crash, bukan edge yang stabil.
+3. **B2 (SL di swing high 1H)** adalah contoh klasik overfit rezim: +1,1R di Discovery, kalah dari kontrol di Validation, Holdout, dan Bersih.
+4. **Ruang versi lebih kecil dari yang terlihat.** B1 = B0 (long dan short), C1 = C0 (short). 216 versi per arm efektifnya jauh lebih sedikit, jadi risiko multiple testing sebenarnya lebih rendah dari angka 432, tapi tetap ada.
+5. **Label akhir: GAGAL untuk kedua arm.** Tidak ada versi yang boleh dipromosikan ke produksi dari Batch 1.
+
+Usulan riset lanjutan (butuh pra-registrasi baru, bukan tuning ulang Batch 1):
+- Short E1+D1 sebagai hipotesis tunggal, diuji dengan pembagian rezim BTC eksplisit (misalnya hanya saat BTC 1D di bawah EMA50) supaya ketergantungan pada bulan crash bisa diukur langsung.
+- Untuk long: uji yang terpisah dari aturan mekanis, misalnya jurnal trade manual Nanda dibandingkan dengan kontrol koin acak di hari yang sama, untuk mencari di mana edge manualnya berasal.
