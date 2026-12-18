@@ -1,0 +1,158 @@
+{
+ "commit": "9bbae4374bec1eb63954f0022e637d7e058f77b7",
+ "periode": "bersih",
+ "finalis": [
+  "K1A0B1C1D0",
+  "K2A0B1C0D0",
+  "K2A0B0C0D0",
+  "K0A0B1C3D1",
+  "K0A0B0C3D1"
+ ],
+ "baseline": "K0A0B0C0D0",
+ "tabel": [
+  {
+   "versi": "K0A0B0C0D0",
+   "n": 4107,
+   "win": 29.8,
+   "exp": -0.164,
+   "total": -673.6,
+   "PF": 0.77,
+   "maxDD": 690.7,
+   "bulan_maks": null,
+   "ktrl_n": 20717,
+   "ktrl_exp": -0.22,
+   "selisih": 0.056,
+   "kandidat_hari": 4240,
+   "cek": {
+    "n>=60": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "beat_ktrl>=0.20": false,
+    "maxDD<=25": false,
+    "bulan<=40%": false
+   },
+   "PASS": false,
+   "peran": "baseline"
+  },
+  {
+   "versi": "K0A0B0C3D1",
+   "n": 1354,
+   "win": 18.8,
+   "exp": -0.187,
+   "total": -253.8,
+   "PF": 0.68,
+   "maxDD": 274.9,
+   "bulan_maks": null,
+   "ktrl_n": 5082,
+   "ktrl_exp": -0.143,
+   "selisih": -0.044,
+   "kandidat_hari": 4240,
+   "cek": {
+    "n>=60": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "beat_ktrl>=0.20": false,
+    "maxDD<=25": false,
+    "bulan<=40%": false
+   },
+   "PASS": false,
+   "peran": "finalis"
+  },
+  {
+   "versi": "K0A0B1C3D1",
+   "n": 1354,
+   "win": 19.1,
+   "exp": -0.185,
+   "total": -250.7,
+   "PF": 0.69,
+   "maxDD": 271.8,
+   "bulan_maks": null,
+   "ktrl_n": 5082,
+   "ktrl_exp": -0.143,
+   "selisih": -0.042,
+   "kandidat_hari": 4240,
+   "cek": {
+    "n>=60": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "beat_ktrl>=0.20": false,
+    "maxDD<=25": false,
+    "bulan<=40%": false
+   },
+   "PASS": false,
+   "peran": "finalis"
+  },
+  {
+   "versi": "K1A0B1C1D0",
+   "n": 457,
+   "win": 26.9,
+   "exp": -0.244,
+   "total": -111.5,
+   "PF": 0.65,
+   "maxDD": 135.4,
+   "bulan_maks": null,
+   "ktrl_n": 2356,
+   "ktrl_exp": -0.18,
+   "selisih": -0.064,
+   "kandidat_hari": 722,
+   "cek": {
+    "n>=60": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "beat_ktrl>=0.20": false,
+    "maxDD<=25": false,
+    "bulan<=40%": false
+   },
+   "PASS": false,
+   "peran": "finalis"
+  },
+  {
+   "versi": "K2A0B0C0D0",
+   "n": 2038,
+   "win": 29.0,
+   "exp": -0.096,
+   "total": -195.6,
+   "PF": 0.87,
+   "maxDD": 231.9,
+   "bulan_maks": null,
+   "ktrl_n": 10385,
+   "ktrl_exp": -0.211,
+   "selisih": 0.115,
+   "kandidat_hari": 2120,
+   "cek": {
+    "n>=60": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "beat_ktrl>=0.20": false,
+    "maxDD<=25": false,
+    "bulan<=40%": false
+   },
+   "PASS": false,
+   "peran": "finalis"
+  },
+  {
+   "versi": "K2A0B1C0D0",
+   "n": 2038,
+   "win": 29.1,
+   "exp": -0.093,
+   "total": -190.5,
+   "PF": 0.87,
+   "maxDD": 233.8,
+   "bulan_maks": null,
+   "ktrl_n": 10385,
+   "ktrl_exp": -0.211,
+   "selisih": 0.118,
+   "kandidat_hari": 2120,
+   "cek": {
+    "n>=60": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "beat_ktrl>=0.20": false,
+    "maxDD<=25": false,
+    "bulan<=40%": false
+   },
+   "PASS": false,
+   "peran": "finalis"
+  }
+ ]
+}

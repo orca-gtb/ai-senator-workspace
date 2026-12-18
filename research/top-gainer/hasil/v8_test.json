@@ -1,0 +1,146 @@
+{
+ "status_kandidat": {
+  "kand": {
+   "none": 1309,
+   "sinyal": 55
+  },
+  "kontrol": {
+   "none": 1342,
+   "sinyal": 22
+  }
+ },
+ "H1": {
+  "vonis": "GAGAL",
+  "strategi": {
+   "n": 53,
+   "win": 32.1,
+   "exp": -0.37,
+   "total": -19.6,
+   "PF": 0.48,
+   "maxDD": 20.8,
+   "tanpa_top3": -25.9,
+   "best": 2.4,
+   "avg_win": 1.04
+  },
+  "kontrol": {
+   "n": 21,
+   "win": 23.8,
+   "exp": -0.486,
+   "total": -10.2,
+   "PF": 0.39,
+   "maxDD": 12.6,
+   "tanpa_top3": -14.6,
+   "best": 1.7,
+   "avg_win": 1.33
+  },
+  "cek": {
+   "exp > 0": "False",
+   "exp > kontrol": "True",
+   "layak: exp > +0.10R": "False",
+   "layak: PF >= 1.2": "False",
+   "layak: tanpa top-3 > 0": "False",
+   "layak: maxDD <= 20R": "False",
+   "layak: n >= 60": false
+  }
+ },
+ "H2": {
+  "vonis": "BELUM CUKUP DATA",
+  "strategi": {
+   "n": 14,
+   "win": 35.7,
+   "exp": -0.183,
+   "total": -2.6,
+   "PF": 0.73,
+   "maxDD": 4.6,
+   "tanpa_top3": -8.0,
+   "best": 2.4,
+   "avg_win": 1.36
+  },
+  "kontrol": {
+   "n": 8,
+   "win": 50.0,
+   "exp": 0.124,
+   "total": 1.0,
+   "PF": 1.23,
+   "maxDD": 2.2,
+   "tanpa_top3": -3.2,
+   "best": 1.7,
+   "avg_win": 1.32
+  },
+  "cek": {}
+ },
+ "H2_tanpa_data_1D": {
+  "kand": 24,
+  "kontrol": 6
+ },
+ "per_bulan": {
+  "2025-09": {
+   "n": 16,
+   "win": 18.8,
+   "exp": -0.57,
+   "total": -9.1,
+   "PF": 0.32,
+   "maxDD": 9.1,
+   "tanpa_top3": -13.4,
+   "best": 2.0,
+   "avg_win": 1.44
+  },
+  "2025-10": {
+   "n": 24,
+   "win": 33.3,
+   "exp": -0.367,
+   "total": -8.8,
+   "PF": 0.47,
+   "maxDD": 9.9,
+   "tanpa_top3": -13.6,
+   "best": 2.4,
+   "avg_win": 0.97
+  },
+  "2025-11": {
+   "n": 13,
+   "win": 46.2,
+   "exp": -0.127,
+   "total": -1.7,
+   "PF": 0.77,
+   "maxDD": 5.1,
+   "tanpa_top3": -5.5,
+   "best": 1.5,
+   "avg_win": 0.95
+  }
+ },
+ "per_24h": {
+  "(0.0, 0.05]": {
+   "n": 19,
+   "win": 36.8,
+   "exp": -0.342,
+   "total": -6.5,
+   "PF": 0.48,
+   "maxDD": 9.3,
+   "tanpa_top3": -10.3,
+   "best": 1.5,
+   "avg_win": 0.85
+  },
+  "(0.05, 0.15]": {
+   "n": 30,
+   "win": 33.3,
+   "exp": -0.299,
+   "total": -9.0,
+   "PF": 0.57,
+   "maxDD": 11.4,
+   "tanpa_top3": -15.3,
+   "best": 2.4,
+   "avg_win": 1.18
+  },
+  "(0.15, 0.3]": {
+   "n": 4,
+   "win": 0.0,
+   "exp": -1.036,
+   "total": -4.1,
+   "PF": 0.0,
+   "maxDD": 4.1,
+   "tanpa_top3": -1.1,
+   "best": -1.0,
+   "avg_win": 0.0
+  }
+ }
+}

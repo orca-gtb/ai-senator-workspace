@@ -1,0 +1,62 @@
+{
+ "pilihan": "X2",
+ "vonis": "GAGAL",
+ "strategi": {
+  "n": 346,
+  "win": 27.5,
+  "exp": -0.346,
+  "total": -119.8,
+  "PF": 0.55,
+  "maxDD": 123.8,
+  "tanpa_top3": -136.8,
+  "best": 7.2,
+  "avg_win": 1.54,
+  "R_per_hari": -1.6
+ },
+ "X1": {
+  "n": 346,
+  "win": 34.4,
+  "exp": -0.271,
+  "total": -93.8,
+  "PF": 0.61,
+  "maxDD": 107.9,
+  "tanpa_top3": -110.8,
+  "best": 7.2,
+  "avg_win": 1.23,
+  "R_per_hari": -1.25
+ },
+ "kontrol": {
+  "n": 417,
+  "win": 37.2,
+  "exp": 0.225,
+  "total": 93.9,
+  "PF": 1.33,
+  "maxDD": 52.6,
+  "tanpa_top3": 37.0,
+  "best": 28.5,
+  "avg_win": 2.43,
+  "R_per_hari": 1.25
+ },
+ "cek": {
+  "n>=60": true,
+  "exp>0.10R": "False",
+  "PF>=1.2": "False",
+  "maxDD<=20R": "False",
+  "tanpa_top3>0": "False",
+  "> kontrol": "False",
+  "exp>=X1": "False",
+  "avg_win>=2R": false
+ },
+ "batas2": {
+  "n": 139,
+  "win": 33.1,
+  "exp": -0.107,
+  "total": -14.8,
+  "PF": 0.85,
+  "maxDD": 24.7,
+  "tanpa_top3": -31.3,
+  "best": 7.2,
+  "avg_win": 1.81,
+  "R_per_hari": -0.2
+ }
+}
