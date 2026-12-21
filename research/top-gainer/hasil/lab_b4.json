@@ -1,0 +1,211 @@
+{
+ "commit": "7b040dd05dd29585077a7abf0f0eb59136bd82a6",
+ "journal_commit": "6100a47cd84d5ad479d256c5ba89df4b1c84473a",
+ "backtest": {
+  "trade": 2475,
+  "error": 0,
+  "salinan_X1_cocok_engine": 0.0,
+  "cocok_batch3": 0.0,
+  "exp_x1": 0.1029,
+  "exp_hyb": 0.1404,
+  "perbaikan_per_trade": 0.0375,
+  "total_x1": 254.7,
+  "total_hyb": 347.4,
+  "perbaikan_total": 92.7,
+  "hari_maks": "2025-10-30",
+  "hari_maks_porsi": 0.237,
+  "top5_hari": {
+   "2025-10-30": 21.99,
+   "2025-11-21": 18.92,
+   "2026-02-02": 16.98,
+   "2026-06-06": 15.59,
+   "2025-11-17": 6.47
+  },
+  "lantai_aktif": {
+   "trade": 360,
+   "R_x1": 994.8,
+   "R_hyb": 1087.5,
+   "lebih_baik": 178,
+   "lebih_buruk": 63
+  },
+  "lantai_tidak_aktif": {
+   "trade": 2115,
+   "selisih_abs_maks": 0.0
+  },
+  "mfe_lt3_selisih_abs_maks": 0.0,
+  "per_bulan": [
+   {
+    "b": "2025-02",
+    "trade": 115,
+    "x1": -50.9,
+    "hyb": -46.1
+   },
+   {
+    "b": "2025-03",
+    "trade": 100,
+    "x1": 21.6,
+    "hyb": 20.7
+   },
+   {
+    "b": "2025-04",
+    "trade": 45,
+    "x1": -18.3,
+    "hyb": -18.3
+   },
+   {
+    "b": "2025-06",
+    "trade": 33,
+    "x1": 44.3,
+    "hyb": 47.2
+   },
+   {
+    "b": "2025-08",
+    "trade": 42,
+    "x1": -9.4,
+    "hyb": -2.3
+   },
+   {
+    "b": "2025-09",
+    "trade": 25,
+    "x1": -12.6,
+    "hyb": -12.6
+   },
+   {
+    "b": "2025-10",
+    "trade": 156,
+    "x1": 110.3,
+    "hyb": 133.1
+   },
+   {
+    "b": "2025-11",
+    "trade": 431,
+    "x1": 78.4,
+    "hyb": 97.2
+   },
+   {
+    "b": "2025-12",
+    "trade": 110,
+    "x1": -9.4,
+    "hyb": -9.0
+   },
+   {
+    "b": "2026-01",
+    "trade": 56,
+    "x1": 17.9,
+    "hyb": 17.1
+   },
+   {
+    "b": "2026-02",
+    "trade": 366,
+    "x1": -38.4,
+    "hyb": -16.3
+   },
+   {
+    "b": "2026-03",
+    "trade": 237,
+    "x1": 77.4,
+    "hyb": 81.3
+   },
+   {
+    "b": "2026-04",
+    "trade": 18,
+    "x1": 3.1,
+    "hyb": 3.1
+   },
+   {
+    "b": "2026-05",
+    "trade": 204,
+    "x1": -48.8,
+    "hyb": -45.8
+   },
+   {
+    "b": "2026-06",
+    "trade": 237,
+    "x1": 118.0,
+    "hyb": 123.3
+   },
+   {
+    "b": "2026-07",
+    "trade": 75,
+    "x1": -12.4,
+    "hyb": -10.0
+   },
+   {
+    "b": "2026-08",
+    "trade": 28,
+    "x1": -3.4,
+    "hyb": -2.4
+   },
+   {
+    "b": "2026-10",
+    "trade": 64,
+    "x1": -28.8,
+    "hyb": -30.2
+   },
+   {
+    "b": "2026-11",
+    "trade": 133,
+    "x1": 16.0,
+    "hyb": 17.4
+   }
+  ]
+ },
+ "paper": {
+  "trade": 141,
+  "ok": 141,
+  "total_jurnal": -54.66,
+  "total_x1": -53.87,
+  "total_hyb": -50.26,
+  "selaras_x1_vs_jurnal_median": 0.0,
+  "lantai_aktif": [
+   {
+    "tanggal": "2026-12-18",
+    "simbol": "XPINUSDT",
+    "mfe_bersih": 7.15,
+    "R_jurnal": 2.665,
+    "R_x1": 2.665,
+    "R_hyb": 3.737
+   },
+   {
+    "tanggal": "2026-12-18",
+    "simbol": "APRUSDT",
+    "mfe_bersih": 7.84,
+    "R_jurnal": 3.443,
+    "R_x1": 3.442,
+    "R_hyb": 5.977
+   },
+   {
+    "tanggal": "2026-12-18",
+    "simbol": "HUSDT",
+    "mfe_bersih": 3.75,
+    "R_jurnal": 2.631,
+    "R_x1": 2.631,
+    "R_hyb": 2.631
+   },
+   {
+    "tanggal": "2026-12-18",
+    "simbol": "MINAUSDT",
+    "mfe_bersih": 3.22,
+    "R_jurnal": 2.43,
+    "R_x1": 2.433,
+    "R_hyb": 2.433
+   },
+   {
+    "tanggal": "2026-12-18",
+    "simbol": "XLMUSDT",
+    "mfe_bersih": 3.34,
+    "R_jurnal": 2.62,
+    "R_x1": 2.624,
+    "R_hyb": 2.624
+   }
+  ],
+  "lantai_tidak_aktif_selisih_abs_maks": 0.0
+ },
+ "cek": {
+  "bt_perbaikan>=+0.03R": true,
+  "bt_hari_maks<=40%": true,
+  "paper_total_hyb>=x1": true,
+  "mfe<3_identik": true
+ },
+ "LOLOS": true
+}
