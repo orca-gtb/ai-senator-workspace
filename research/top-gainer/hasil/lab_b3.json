@@ -1,0 +1,10303 @@
+{
+ "commit": "dc8be0a26f75cbd5cfd2f8d8b3e27b32de339c50",
+ "versi": [
+  {
+   "versi": "L-S6-ATR",
+   "arah_trade": "long",
+   "n": 6243,
+   "win": 41.3,
+   "exp": -0.174,
+   "total": -1087.3,
+   "PF": 0.71,
+   "maxDD": 1089.1,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 19708,
+   "ktrl_exp": -0.224,
+   "selisih": 0.05,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 433,
+     "exp": -0.171,
+     "total": -74.1
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 903,
+     "exp": -0.148,
+     "total": -133.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 764,
+     "exp": -0.176,
+     "total": -134.1
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 824,
+     "exp": -0.164,
+     "total": -135.5
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 862,
+     "exp": -0.223,
+     "total": -192.0
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 908,
+     "exp": -0.086,
+     "total": -77.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 1038,
+     "exp": -0.168,
+     "total": -174.4
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 511,
+     "exp": -0.325,
+     "total": -165.9
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 190,
+     "exp": -0.067,
+     "total": -12.7
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 243,
+     "exp": -0.253,
+     "total": -61.4
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 275,
+     "exp": 0.047,
+     "total": 12.8
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 341,
+     "exp": -0.1,
+     "total": -34.3
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 287,
+     "exp": -0.39,
+     "total": -112.0
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 362,
+     "exp": -0.174,
+     "total": -63.1
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 259,
+     "exp": -0.165,
+     "total": -42.7
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 143,
+     "exp": -0.198,
+     "total": -28.3
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 285,
+     "exp": -0.085,
+     "total": -24.2
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 251,
+     "exp": -0.125,
+     "total": -31.3
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 288,
+     "exp": -0.278,
+     "total": -79.9
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 351,
+     "exp": -0.26,
+     "total": -91.2
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 214,
+     "exp": -0.146,
+     "total": -31.2
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 297,
+     "exp": -0.234,
+     "total": -69.6
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 363,
+     "exp": -0.005,
+     "total": -1.8
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 308,
+     "exp": -0.193,
+     "total": -59.5
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 237,
+     "exp": -0.07,
+     "total": -16.6
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 334,
+     "exp": -0.192,
+     "total": -64.2
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 339,
+     "exp": -0.211,
+     "total": -71.4
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 365,
+     "exp": -0.106,
+     "total": -38.8
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 300,
+     "exp": -0.307,
+     "total": -92.1
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 211,
+     "exp": -0.35,
+     "total": -73.9
+    }
+   ]
+  },
+  {
+   "versi": "L-S6-TP2R",
+   "arah_trade": "long",
+   "n": 5507,
+   "win": 28.2,
+   "exp": -0.211,
+   "total": -1160.2,
+   "PF": 0.72,
+   "maxDD": 1163.1,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 16948,
+   "ktrl_exp": -0.263,
+   "selisih": 0.052,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 370,
+     "exp": -0.158,
+     "total": -58.3
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 760,
+     "exp": -0.245,
+     "total": -186.1
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 652,
+     "exp": -0.259,
+     "total": -168.9
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 731,
+     "exp": -0.224,
+     "total": -163.6
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 781,
+     "exp": -0.254,
+     "total": -198.6
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 818,
+     "exp": -0.052,
+     "total": -42.2
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 914,
+     "exp": -0.125,
+     "total": -114.6
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 481,
+     "exp": -0.474,
+     "total": -227.8
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 178,
+     "exp": -0.062,
+     "total": -11.0
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 192,
+     "exp": -0.247,
+     "total": -47.3
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 235,
+     "exp": -0.036,
+     "total": -8.5
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 279,
+     "exp": -0.219,
+     "total": -61.1
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 246,
+     "exp": -0.474,
+     "total": -116.6
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 304,
+     "exp": -0.211,
+     "total": -64.1
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 217,
+     "exp": -0.3,
+     "total": -65.2
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 131,
+     "exp": -0.302,
+     "total": -39.6
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 251,
+     "exp": -0.238,
+     "total": -59.8
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 227,
+     "exp": -0.135,
+     "total": -30.6
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 253,
+     "exp": -0.289,
+     "total": -73.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 312,
+     "exp": -0.326,
+     "total": -101.9
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 202,
+     "exp": -0.198,
+     "total": -40.1
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 267,
+     "exp": -0.212,
+     "total": -56.7
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 327,
+     "exp": -0.065,
+     "total": -21.4
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 268,
+     "exp": -0.053,
+     "total": -14.3
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 223,
+     "exp": -0.029,
+     "total": -6.6
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 294,
+     "exp": -0.055,
+     "total": -16.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 297,
+     "exp": -0.168,
+     "total": -49.9
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 323,
+     "exp": -0.15,
+     "total": -48.4
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 282,
+     "exp": -0.488,
+     "total": -137.7
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 199,
+     "exp": -0.453,
+     "total": -90.1
+    }
+   ]
+  },
+  {
+   "versi": "L-S6-LOCK",
+   "arah_trade": "long",
+   "n": 5297,
+   "win": 28.1,
+   "exp": -0.21,
+   "total": -1110.5,
+   "PF": 0.73,
+   "maxDD": 1112.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 16026,
+   "ktrl_exp": -0.23,
+   "selisih": 0.02,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 358,
+     "exp": -0.178,
+     "total": -63.8
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 719,
+     "exp": -0.221,
+     "total": -158.6
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 630,
+     "exp": -0.214,
+     "total": -135.1
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 710,
+     "exp": -0.205,
+     "total": -145.7
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 759,
+     "exp": -0.289,
+     "total": -219.3
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 782,
+     "exp": -0.031,
+     "total": -24.4
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 870,
+     "exp": -0.135,
+     "total": -117.1
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 469,
+     "exp": -0.525,
+     "total": -246.4
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 170,
+     "exp": -0.085,
+     "total": -14.5
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 188,
+     "exp": -0.262,
+     "total": -49.3
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 222,
+     "exp": 0.007,
+     "total": 1.5
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 261,
+     "exp": -0.19,
+     "total": -49.5
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 236,
+     "exp": -0.469,
+     "total": -110.7
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 295,
+     "exp": -0.187,
+     "total": -55.2
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 212,
+     "exp": -0.242,
+     "total": -51.2
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 123,
+     "exp": -0.233,
+     "total": -28.6
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 244,
+     "exp": -0.149,
+     "total": -36.4
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 224,
+     "exp": -0.151,
+     "total": -33.9
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 242,
+     "exp": -0.312,
+     "total": -75.5
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 305,
+     "exp": -0.317,
+     "total": -96.8
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 198,
+     "exp": -0.297,
+     "total": -58.9
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 256,
+     "exp": -0.249,
+     "total": -63.7
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 308,
+     "exp": -0.054,
+     "total": -16.7
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 256,
+     "exp": -0.005,
+     "total": -1.3
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 218,
+     "exp": -0.029,
+     "total": -6.3
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 277,
+     "exp": -0.116,
+     "total": -32.0
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 286,
+     "exp": -0.094,
+     "total": -26.9
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 307,
+     "exp": -0.19,
+     "total": -58.2
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 272,
+     "exp": -0.561,
+     "total": -152.5
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 197,
+     "exp": -0.477,
+     "total": -93.9
+    }
+   ]
+  },
+  {
+   "versi": "L-S8-ATR",
+   "arah_trade": "long",
+   "n": 2097,
+   "win": 41.3,
+   "exp": -0.18,
+   "total": -377.8,
+   "PF": 0.71,
+   "maxDD": 382.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 3953,
+   "ktrl_exp": -0.183,
+   "selisih": 0.003,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 89,
+     "exp": -0.087,
+     "total": -7.7
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 412,
+     "exp": -0.216,
+     "total": -88.9
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 304,
+     "exp": -0.228,
+     "total": -69.3
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 152,
+     "exp": -0.116,
+     "total": -17.6
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 294,
+     "exp": -0.17,
+     "total": -49.9
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 322,
+     "exp": -0.195,
+     "total": -62.7
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 432,
+     "exp": -0.087,
+     "total": -37.6
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 92,
+     "exp": -0.479,
+     "total": -44.0
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 37,
+     "exp": -0.098,
+     "total": -3.6
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 52,
+     "exp": -0.079,
+     "total": -4.1
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 119,
+     "exp": -0.161,
+     "total": -19.1
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 210,
+     "exp": -0.25,
+     "total": -52.5
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 83,
+     "exp": -0.208,
+     "total": -17.3
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 179,
+     "exp": -0.345,
+     "total": -61.7
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 77,
+     "exp": -0.13,
+     "total": -10.0
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 48,
+     "exp": 0.05,
+     "total": 2.4
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 92,
+     "exp": -0.143,
+     "total": -13.1
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 30,
+     "exp": -0.112,
+     "total": -3.4
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 30,
+     "exp": -0.036,
+     "total": -1.1
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 170,
+     "exp": -0.219,
+     "total": -37.2
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 25,
+     "exp": -0.079,
+     "total": -2.0
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 99,
+     "exp": -0.108,
+     "total": -10.7
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 162,
+     "exp": -0.118,
+     "total": -19.1
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 128,
+     "exp": -0.242,
+     "total": -30.9
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 32,
+     "exp": -0.399,
+     "total": -12.8
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 99,
+     "exp": -0.195,
+     "total": -19.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 130,
+     "exp": 0.135,
+     "total": 17.5
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 203,
+     "exp": -0.176,
+     "total": -35.8
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 71,
+     "exp": -0.463,
+     "total": -32.9
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 21,
+     "exp": -0.532,
+     "total": -11.2
+    }
+   ]
+  },
+  {
+   "versi": "L-S8-TP2R",
+   "arah_trade": "long",
+   "n": 1998,
+   "win": 28.9,
+   "exp": -0.186,
+   "total": -372.0,
+   "PF": 0.75,
+   "maxDD": 383.7,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 3753,
+   "ktrl_exp": -0.207,
+   "selisih": 0.021,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 82,
+     "exp": -0.14,
+     "total": -11.5
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 383,
+     "exp": -0.181,
+     "total": -69.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 292,
+     "exp": -0.26,
+     "total": -75.9
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 151,
+     "exp": -0.054,
+     "total": -8.2
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 275,
+     "exp": -0.13,
+     "total": -35.7
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 314,
+     "exp": -0.208,
+     "total": -65.2
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 411,
+     "exp": -0.173,
+     "total": -71.2
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 90,
+     "exp": -0.387,
+     "total": -34.8
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 37,
+     "exp": 0.003,
+     "total": 0.1
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 45,
+     "exp": -0.258,
+     "total": -11.6
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 108,
+     "exp": -0.219,
+     "total": -23.7
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 193,
+     "exp": -0.205,
+     "total": -39.6
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 82,
+     "exp": -0.074,
+     "total": -6.0
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 174,
+     "exp": -0.272,
+     "total": -47.3
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 71,
+     "exp": -0.255,
+     "total": -18.1
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 47,
+     "exp": -0.224,
+     "total": -10.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 91,
+     "exp": -0.063,
+     "total": -5.7
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 30,
+     "exp": -0.043,
+     "total": -1.3
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 30,
+     "exp": -0.039,
+     "total": -1.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 159,
+     "exp": -0.177,
+     "total": -28.1
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 25,
+     "exp": 0.144,
+     "total": 3.6
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 91,
+     "exp": -0.123,
+     "total": -11.2
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 157,
+     "exp": -0.163,
+     "total": -25.6
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 125,
+     "exp": -0.169,
+     "total": -21.2
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 32,
+     "exp": -0.578,
+     "total": -18.5
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 94,
+     "exp": -0.119,
+     "total": -11.2
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 125,
+     "exp": -0.112,
+     "total": -14.0
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 192,
+     "exp": -0.239,
+     "total": -46.0
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 69,
+     "exp": -0.36,
+     "total": -24.8
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 21,
+     "exp": -0.476,
+     "total": -10.0
+    }
+   ]
+  },
+  {
+   "versi": "L-S8-LOCK",
+   "arah_trade": "long",
+   "n": 1958,
+   "win": 28.7,
+   "exp": -0.198,
+   "total": -387.4,
+   "PF": 0.74,
+   "maxDD": 389.3,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 1,
+   "porsi_kuartal_positif": 0.125,
+   "ktrl_n": 3652,
+   "ktrl_exp": -0.164,
+   "selisih": -0.034,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 82,
+     "exp": -0.304,
+     "total": -25.0
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 367,
+     "exp": -0.304,
+     "total": -111.7
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 285,
+     "exp": -0.211,
+     "total": -60.2
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 150,
+     "exp": 0.118,
+     "total": 17.7
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 270,
+     "exp": -0.168,
+     "total": -45.4
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 312,
+     "exp": -0.221,
+     "total": -69.0
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 403,
+     "exp": -0.143,
+     "total": -57.5
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 89,
+     "exp": -0.408,
+     "total": -36.3
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 37,
+     "exp": -0.22,
+     "total": -8.1
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 45,
+     "exp": -0.374,
+     "total": -16.8
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 102,
+     "exp": -0.393,
+     "total": -40.1
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 186,
+     "exp": -0.31,
+     "total": -57.7
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 79,
+     "exp": -0.176,
+     "total": -13.9
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 172,
+     "exp": -0.299,
+     "total": -51.5
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 67,
+     "exp": 0.012,
+     "total": 0.8
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 46,
+     "exp": -0.206,
+     "total": -9.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 90,
+     "exp": 0.138,
+     "total": 12.4
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 30,
+     "exp": 0.016,
+     "total": 0.5
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 30,
+     "exp": 0.161,
+     "total": 4.8
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 155,
+     "exp": -0.135,
+     "total": -21.0
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 25,
+     "exp": -0.139,
+     "total": -3.5
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 90,
+     "exp": -0.232,
+     "total": -20.9
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 155,
+     "exp": -0.151,
+     "total": -23.4
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 125,
+     "exp": -0.209,
+     "total": -26.2
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 32,
+     "exp": -0.609,
+     "total": -19.5
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 93,
+     "exp": -0.275,
+     "total": -25.6
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 125,
+     "exp": -0.083,
+     "total": -10.4
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 185,
+     "exp": -0.116,
+     "total": -21.4
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 68,
+     "exp": -0.402,
+     "total": -27.3
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 21,
+     "exp": -0.428,
+     "total": -9.0
+    }
+   ]
+  },
+  {
+   "versi": "S-S6-ATR",
+   "arah_trade": "short",
+   "n": 3568,
+   "win": 46.3,
+   "exp": -0.062,
+   "total": -221.8,
+   "PF": 0.89,
+   "maxDD": 271.5,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.25,
+   "ktrl_n": 13925,
+   "ktrl_exp": -0.104,
+   "selisih": 0.042,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 246,
+     "exp": 0.081,
+     "total": 20.0
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 302,
+     "exp": -0.104,
+     "total": -31.6
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 358,
+     "exp": -0.012,
+     "total": -4.4
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 566,
+     "exp": -0.121,
+     "total": -68.3
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 564,
+     "exp": -0.072,
+     "total": -40.9
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 634,
+     "exp": -0.115,
+     "total": -72.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 549,
+     "exp": -0.07,
+     "total": -38.6
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 349,
+     "exp": 0.042,
+     "total": 14.8
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 126,
+     "exp": 0.104,
+     "total": 13.1
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 120,
+     "exp": 0.057,
+     "total": 6.9
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 133,
+     "exp": -0.198,
+     "total": -26.4
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 108,
+     "exp": -0.044,
+     "total": -4.8
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 61,
+     "exp": -0.006,
+     "total": -0.4
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 143,
+     "exp": 0.109,
+     "total": 15.5
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 121,
+     "exp": -0.157,
+     "total": -19.0
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 94,
+     "exp": -0.01,
+     "total": -0.9
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 167,
+     "exp": -0.158,
+     "total": -26.3
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 222,
+     "exp": -0.173,
+     "total": -38.4
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 177,
+     "exp": -0.02,
+     "total": -3.5
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 182,
+     "exp": 0.027,
+     "total": 5.0
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 185,
+     "exp": -0.095,
+     "total": -17.6
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 197,
+     "exp": -0.143,
+     "total": -28.2
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 212,
+     "exp": -0.172,
+     "total": -36.5
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 194,
+     "exp": -0.074,
+     "total": -14.4
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 228,
+     "exp": -0.097,
+     "total": -22.1
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 202,
+     "exp": -0.078,
+     "total": -15.7
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 193,
+     "exp": -0.043,
+     "total": -8.3
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 154,
+     "exp": -0.095,
+     "total": -14.6
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 173,
+     "exp": 0.062,
+     "total": 10.7
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 176,
+     "exp": 0.023,
+     "total": 4.1
+    }
+   ]
+  },
+  {
+   "versi": "S-S6-TP2R",
+   "arah_trade": "short",
+   "n": 2852,
+   "win": 33.8,
+   "exp": -0.06,
+   "total": -171.4,
+   "PF": 0.91,
+   "maxDD": 256.5,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 4,
+   "porsi_kuartal_positif": 0.5,
+   "ktrl_n": 11714,
+   "ktrl_exp": -0.126,
+   "selisih": 0.066,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 217,
+     "exp": 0.081,
+     "total": 17.5
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 253,
+     "exp": 0.029,
+     "total": 7.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 288,
+     "exp": 0.059,
+     "total": 16.9
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 460,
+     "exp": -0.195,
+     "total": -89.9
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 444,
+     "exp": -0.144,
+     "total": -64.0
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 484,
+     "exp": -0.06,
+     "total": -28.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 424,
+     "exp": -0.132,
+     "total": -55.8
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 282,
+     "exp": 0.09,
+     "total": 25.3
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 109,
+     "exp": 0.083,
+     "total": 9.0
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 108,
+     "exp": 0.079,
+     "total": 8.5
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 106,
+     "exp": -0.189,
+     "total": -20.0
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 89,
+     "exp": 0.204,
+     "total": 18.2
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 58,
+     "exp": 0.158,
+     "total": 9.2
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 105,
+     "exp": 0.144,
+     "total": 15.1
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 112,
+     "exp": -0.008,
+     "total": -0.9
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 71,
+     "exp": 0.038,
+     "total": 2.7
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 139,
+     "exp": -0.259,
+     "total": -36.1
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 169,
+     "exp": -0.147,
+     "total": -24.8
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 152,
+     "exp": -0.191,
+     "total": -29.0
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 145,
+     "exp": -0.078,
+     "total": -11.3
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 143,
+     "exp": -0.276,
+     "total": -39.5
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 156,
+     "exp": -0.085,
+     "total": -13.3
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 164,
+     "exp": -0.116,
+     "total": -19.0
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 150,
+     "exp": -0.102,
+     "total": -15.2
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 170,
+     "exp": 0.031,
+     "total": 5.3
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 157,
+     "exp": -0.195,
+     "total": -30.6
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 140,
+     "exp": -0.023,
+     "total": -3.3
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 127,
+     "exp": -0.173,
+     "total": -21.9
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 139,
+     "exp": 0.031,
+     "total": 4.3
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 143,
+     "exp": 0.147,
+     "total": 21.0
+    }
+   ]
+  },
+  {
+   "versi": "S-S6-LOCK",
+   "arah_trade": "short",
+   "n": 2577,
+   "win": 34.3,
+   "exp": -0.021,
+   "total": -53.1,
+   "PF": 0.97,
+   "maxDD": 181.6,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 3,
+   "porsi_kuartal_positif": 0.375,
+   "ktrl_n": 10950,
+   "ktrl_exp": -0.078,
+   "selisih": 0.057,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 196,
+     "exp": 0.222,
+     "total": 43.6
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 238,
+     "exp": 0.069,
+     "total": 16.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 263,
+     "exp": -0.051,
+     "total": -13.5
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 414,
+     "exp": -0.084,
+     "total": -34.7
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 389,
+     "exp": -0.107,
+     "total": -41.7
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 446,
+     "exp": -0.07,
+     "total": -31.3
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 387,
+     "exp": -0.092,
+     "total": -35.4
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 244,
+     "exp": 0.178,
+     "total": 43.5
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 102,
+     "exp": 0.168,
+     "total": 17.1
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 94,
+     "exp": 0.281,
+     "total": 26.5
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 99,
+     "exp": -0.175,
+     "total": -17.3
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 83,
+     "exp": 0.343,
+     "total": 28.5
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 56,
+     "exp": 0.094,
+     "total": 5.2
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 94,
+     "exp": 0.102,
+     "total": 9.5
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 109,
+     "exp": -0.236,
+     "total": -25.7
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 60,
+     "exp": 0.044,
+     "total": 2.7
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 121,
+     "exp": -0.129,
+     "total": -15.6
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 155,
+     "exp": -0.068,
+     "total": -10.6
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 138,
+     "exp": -0.062,
+     "total": -8.5
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 127,
+     "exp": 0.081,
+     "total": 10.3
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 127,
+     "exp": -0.252,
+     "total": -32.0
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 135,
+     "exp": -0.148,
+     "total": -20.0
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 145,
+     "exp": -0.15,
+     "total": -21.8
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 146,
+     "exp": -0.172,
+     "total": -25.1
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 155,
+     "exp": 0.1,
+     "total": 15.6
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 144,
+     "exp": -0.021,
+     "total": -3.0
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 130,
+     "exp": -0.03,
+     "total": -3.9
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 113,
+     "exp": -0.252,
+     "total": -28.5
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 125,
+     "exp": 0.085,
+     "total": 10.7
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 119,
+     "exp": 0.276,
+     "total": 32.8
+    }
+   ]
+  },
+  {
+   "versi": "S-S8-ATR",
+   "arah_trade": "short",
+   "n": 2521,
+   "win": 45.5,
+   "exp": -0.081,
+   "total": -203.5,
+   "PF": 0.86,
+   "maxDD": 223.2,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 1,
+   "porsi_kuartal_positif": 0.125,
+   "ktrl_n": 3894,
+   "ktrl_exp": -0.058,
+   "selisih": -0.023,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 212,
+     "exp": -0.128,
+     "total": -27.2
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 152,
+     "exp": 0.002,
+     "total": 0.3
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 194,
+     "exp": -0.023,
+     "total": -4.4
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 490,
+     "exp": -0.122,
+     "total": -59.9
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 509,
+     "exp": -0.034,
+     "total": -17.3
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 395,
+     "exp": -0.089,
+     "total": -35.3
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 282,
+     "exp": -0.129,
+     "total": -36.3
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 287,
+     "exp": -0.081,
+     "total": -23.2
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 112,
+     "exp": -0.059,
+     "total": -6.6
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 100,
+     "exp": -0.205,
+     "total": -20.5
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 71,
+     "exp": 0.057,
+     "total": 4.0
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 44,
+     "exp": -0.13,
+     "total": -5.7
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 37,
+     "exp": 0.053,
+     "total": 2.0
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 43,
+     "exp": -0.138,
+     "total": -5.9
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 85,
+     "exp": 0.009,
+     "total": 0.8
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 66,
+     "exp": 0.011,
+     "total": 0.7
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 88,
+     "exp": -0.11,
+     "total": -9.7
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 242,
+     "exp": -0.157,
+     "total": -38.0
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 160,
+     "exp": -0.076,
+     "total": -12.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 105,
+     "exp": 0.082,
+     "total": 8.6
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 238,
+     "exp": -0.002,
+     "total": -0.5
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 166,
+     "exp": -0.153,
+     "total": -25.4
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 86,
+     "exp": -0.387,
+     "total": -33.3
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 102,
+     "exp": -0.227,
+     "total": -23.1
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 207,
+     "exp": 0.102,
+     "total": 21.1
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 116,
+     "exp": -0.04,
+     "total": -4.6
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 111,
+     "exp": -0.155,
+     "total": -17.2
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 55,
+     "exp": -0.264,
+     "total": -14.5
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 115,
+     "exp": -0.142,
+     "total": -16.4
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 172,
+     "exp": -0.04,
+     "total": -6.8
+    }
+   ]
+  },
+  {
+   "versi": "S-S8-TP2R",
+   "arah_trade": "short",
+   "n": 2104,
+   "win": 32.5,
+   "exp": -0.095,
+   "total": -199.6,
+   "PF": 0.86,
+   "maxDD": 216.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 1,
+   "porsi_kuartal_positif": 0.125,
+   "ktrl_n": 3539,
+   "ktrl_exp": -0.097,
+   "selisih": 0.002,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 194,
+     "exp": -0.146,
+     "total": -28.3
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 134,
+     "exp": 0.035,
+     "total": 4.7
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 173,
+     "exp": -0.01,
+     "total": -1.8
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 380,
+     "exp": -0.074,
+     "total": -28.1
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 408,
+     "exp": -0.163,
+     "total": -66.5
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 341,
+     "exp": -0.114,
+     "total": -38.8
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 237,
+     "exp": -0.07,
+     "total": -16.7
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 237,
+     "exp": -0.102,
+     "total": -24.2
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 106,
+     "exp": -0.113,
+     "total": -12.0
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 88,
+     "exp": -0.185,
+     "total": -16.3
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 66,
+     "exp": -0.072,
+     "total": -4.7
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 35,
+     "exp": 0.245,
+     "total": 8.6
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 33,
+     "exp": 0.026,
+     "total": 0.9
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 42,
+     "exp": 0.029,
+     "total": 1.2
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 76,
+     "exp": 0.043,
+     "total": 3.3
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 55,
+     "exp": -0.114,
+     "total": -6.3
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 77,
+     "exp": 0.039,
+     "total": 3.0
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 174,
+     "exp": -0.129,
+     "total": -22.5
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 129,
+     "exp": -0.067,
+     "total": -8.6
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 90,
+     "exp": -0.137,
+     "total": -12.3
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 178,
+     "exp": -0.113,
+     "total": -20.2
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 140,
+     "exp": -0.243,
+     "total": -34.0
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 82,
+     "exp": -0.307,
+     "total": -25.2
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 92,
+     "exp": -0.037,
+     "total": -3.4
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 167,
+     "exp": -0.061,
+     "total": -10.2
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 99,
+     "exp": 0.071,
+     "total": 7.1
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 88,
+     "exp": -0.169,
+     "total": -14.9
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 50,
+     "exp": -0.177,
+     "total": -8.8
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 93,
+     "exp": -0.13,
+     "total": -12.1
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 144,
+     "exp": -0.084,
+     "total": -12.2
+    }
+   ]
+  },
+  {
+   "versi": "S-S8-LOCK",
+   "arah_trade": "short",
+   "n": 1918,
+   "win": 33.0,
+   "exp": -0.058,
+   "total": -110.7,
+   "PF": 0.92,
+   "maxDD": 136.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.25,
+   "ktrl_n": 3341,
+   "ktrl_exp": -0.024,
+   "selisih": -0.034,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 171,
+     "exp": -0.077,
+     "total": -13.1
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 127,
+     "exp": 0.02,
+     "total": 2.6
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 152,
+     "exp": -0.032,
+     "total": -4.8
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 355,
+     "exp": 0.028,
+     "total": 9.9
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 372,
+     "exp": -0.118,
+     "total": -44.0
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 313,
+     "exp": -0.071,
+     "total": -22.4
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 225,
+     "exp": -0.158,
+     "total": -35.6
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 203,
+     "exp": -0.016,
+     "total": -3.3
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 92,
+     "exp": -0.112,
+     "total": -10.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 79,
+     "exp": -0.036,
+     "total": -2.8
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 60,
+     "exp": -0.09,
+     "total": -5.4
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 34,
+     "exp": 0.253,
+     "total": 8.6
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 33,
+     "exp": -0.019,
+     "total": -0.6
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 39,
+     "exp": -0.147,
+     "total": -5.7
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 63,
+     "exp": 0.03,
+     "total": 1.9
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 50,
+     "exp": -0.02,
+     "total": -1.0
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 72,
+     "exp": 0.018,
+     "total": 1.3
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 155,
+     "exp": 0.109,
+     "total": 16.8
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 128,
+     "exp": -0.064,
+     "total": -8.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 85,
+     "exp": 0.04,
+     "total": 3.4
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 152,
+     "exp": -0.112,
+     "total": -17.1
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 135,
+     "exp": -0.224,
+     "total": -30.3
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 77,
+     "exp": -0.298,
+     "total": -23.0
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 90,
+     "exp": -0.103,
+     "total": -9.3
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 146,
+     "exp": 0.068,
+     "total": 9.9
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 92,
+     "exp": -0.099,
+     "total": -9.1
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 86,
+     "exp": -0.163,
+     "total": -14.0
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 47,
+     "exp": -0.265,
+     "total": -12.5
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 86,
+     "exp": -0.05,
+     "total": -4.3
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 117,
+     "exp": 0.008,
+     "total": 1.0
+    }
+   ]
+  },
+  {
+   "versi": "LS-S6-ATR",
+   "arah_trade": "long",
+   "n": 3546,
+   "win": 40.6,
+   "exp": -0.178,
+   "total": -630.9,
+   "PF": 0.71,
+   "maxDD": 632.3,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 13637,
+   "ktrl_exp": -0.221,
+   "selisih": 0.043,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 77,
+     "exp": -0.272,
+     "total": -20.9
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 785,
+     "exp": -0.184,
+     "total": -144.1
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 606,
+     "exp": -0.148,
+     "total": -89.9
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 148,
+     "exp": -0.112,
+     "total": -16.6
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 349,
+     "exp": -0.299,
+     "total": -104.3
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 536,
+     "exp": -0.14,
+     "total": -75.0
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 820,
+     "exp": -0.149,
+     "total": -121.8
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 225,
+     "exp": -0.258,
+     "total": -58.1
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 33,
+     "exp": -0.211,
+     "total": -7.0
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 44,
+     "exp": -0.318,
+     "total": -14.0
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 182,
+     "exp": 0.035,
+     "total": 6.3
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 341,
+     "exp": -0.1,
+     "total": -34.3
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 262,
+     "exp": -0.443,
+     "total": -116.2
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 362,
+     "exp": -0.174,
+     "total": -63.1
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 146,
+     "exp": -0.084,
+     "total": -12.2
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 98,
+     "exp": -0.148,
+     "total": -14.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 144,
+     "exp": -0.103,
+     "total": -14.8
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 4,
+     "exp": -0.438,
+     "total": -1.8
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 238,
+     "exp": -0.294,
+     "total": -69.9
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 111,
+     "exp": -0.31,
+     "total": -34.4
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 312,
+     "exp": -0.058,
+     "total": -18.1
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 224,
+     "exp": -0.254,
+     "total": -56.9
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 189,
+     "exp": -0.085,
+     "total": -16.1
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 266,
+     "exp": -0.252,
+     "total": -67.0
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 365,
+     "exp": -0.106,
+     "total": -38.8
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 215,
+     "exp": -0.252,
+     "total": -54.2
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 10,
+     "exp": -0.395,
+     "total": -3.9
+    }
+   ]
+  },
+  {
+   "versi": "LS-S6-ATR",
+   "arah_trade": "short",
+   "n": 2141,
+   "win": 45.8,
+   "exp": -0.068,
+   "total": -145.0,
+   "PF": 0.88,
+   "maxDD": 182.8,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.25,
+   "ktrl_n": 10857,
+   "ktrl_exp": -0.095,
+   "selisih": 0.027,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 224,
+     "exp": 0.043,
+     "total": 9.7
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 92,
+     "exp": -0.194,
+     "total": -17.8
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 110,
+     "exp": -0.051,
+     "total": -5.6
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 507,
+     "exp": -0.11,
+     "total": -55.8
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 410,
+     "exp": -0.083,
+     "total": -34.2
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 352,
+     "exp": -0.133,
+     "total": -46.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 190,
+     "exp": -0.043,
+     "total": -8.2
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 256,
+     "exp": 0.054,
+     "total": 13.8
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 112,
+     "exp": 0.021,
+     "total": 2.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 112,
+     "exp": 0.066,
+     "total": 7.4
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 73,
+     "exp": -0.151,
+     "total": -11.0
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 19,
+     "exp": -0.357,
+     "total": -6.8
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 71,
+     "exp": -0.174,
+     "total": -12.4
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 39,
+     "exp": 0.173,
+     "total": 6.8
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 109,
+     "exp": -0.122,
+     "total": -13.3
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 222,
+     "exp": -0.173,
+     "total": -38.4
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 176,
+     "exp": -0.023,
+     "total": -4.1
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 86,
+     "exp": 0.196,
+     "total": 16.8
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 185,
+     "exp": -0.095,
+     "total": -17.6
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 139,
+     "exp": -0.24,
+     "total": -33.4
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 51,
+     "exp": -0.195,
+     "total": -10.0
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 73,
+     "exp": -0.204,
+     "total": -14.9
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 228,
+     "exp": -0.097,
+     "total": -22.1
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 120,
+     "exp": -0.056,
+     "total": -6.7
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 70,
+     "exp": -0.021,
+     "total": -1.5
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 85,
+     "exp": 0.076,
+     "total": 6.4
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 171,
+     "exp": 0.043,
+     "total": 7.4
+    }
+   ]
+  },
+  {
+   "versi": "LS-S6-TP2R",
+   "arah_trade": "long",
+   "n": 3047,
+   "win": 28.0,
+   "exp": -0.221,
+   "total": -672.5,
+   "PF": 0.71,
+   "maxDD": 677.5,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 11342,
+   "ktrl_exp": -0.254,
+   "selisih": 0.033,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 73,
+     "exp": -0.198,
+     "total": -14.4
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 651,
+     "exp": -0.265,
+     "total": -172.3
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 507,
+     "exp": -0.214,
+     "total": -108.2
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 130,
+     "exp": -0.316,
+     "total": -41.0
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 301,
+     "exp": -0.36,
+     "total": -108.4
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 469,
+     "exp": -0.082,
+     "total": -38.6
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 716,
+     "exp": -0.126,
+     "total": -90.1
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 200,
+     "exp": -0.497,
+     "total": -99.4
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 35,
+     "exp": -0.209,
+     "total": -7.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 38,
+     "exp": -0.187,
+     "total": -7.1
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 152,
+     "exp": 0.008,
+     "total": 1.2
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 279,
+     "exp": -0.219,
+     "total": -61.1
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 220,
+     "exp": -0.511,
+     "total": -112.4
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 304,
+     "exp": -0.211,
+     "total": -64.1
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 116,
+     "exp": -0.237,
+     "total": -27.5
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 87,
+     "exp": -0.191,
+     "total": -16.6
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 127,
+     "exp": -0.296,
+     "total": -37.6
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 3,
+     "exp": -1.124,
+     "total": -3.4
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 207,
+     "exp": -0.376,
+     "total": -77.9
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 94,
+     "exp": -0.325,
+     "total": -30.5
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 281,
+     "exp": -0.076,
+     "total": -21.4
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 188,
+     "exp": -0.091,
+     "total": -17.1
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 158,
+     "exp": 0.046,
+     "total": 7.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 235,
+     "exp": -0.208,
+     "total": -49.0
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 323,
+     "exp": -0.15,
+     "total": -48.4
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 190,
+     "exp": -0.515,
+     "total": -97.9
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 10,
+     "exp": -0.152,
+     "total": -1.5
+    }
+   ]
+  },
+  {
+   "versi": "LS-S6-TP2R",
+   "arah_trade": "short",
+   "n": 1720,
+   "win": 33.1,
+   "exp": -0.078,
+   "total": -134.4,
+   "PF": 0.89,
+   "maxDD": 177.2,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 3,
+   "porsi_kuartal_positif": 0.375,
+   "ktrl_n": 9005,
+   "ktrl_exp": -0.118,
+   "selisih": 0.04,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 195,
+     "exp": 0.053,
+     "total": 10.4
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 74,
+     "exp": -0.278,
+     "total": -20.5
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 100,
+     "exp": -0.047,
+     "total": -4.7
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 410,
+     "exp": -0.173,
+     "total": -70.9
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 315,
+     "exp": -0.171,
+     "total": -53.8
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 272,
+     "exp": 0.001,
+     "total": 0.3
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 143,
+     "exp": -0.12,
+     "total": -17.1
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 211,
+     "exp": 0.104,
+     "total": 22.0
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 98,
+     "exp": -0.038,
+     "total": -3.7
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 97,
+     "exp": 0.146,
+     "total": 14.1
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 56,
+     "exp": -0.275,
+     "total": -15.4
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 18,
+     "exp": -0.287,
+     "total": -5.2
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 67,
+     "exp": -0.172,
+     "total": -11.5
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 33,
+     "exp": 0.205,
+     "total": 6.8
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 90,
+     "exp": -0.201,
+     "total": -18.1
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 169,
+     "exp": -0.147,
+     "total": -24.8
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 151,
+     "exp": -0.185,
+     "total": -28.0
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 64,
+     "exp": -0.024,
+     "total": -1.5
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 143,
+     "exp": -0.276,
+     "total": -39.5
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 108,
+     "exp": -0.119,
+     "total": -12.8
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 38,
+     "exp": -0.063,
+     "total": -2.4
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 64,
+     "exp": -0.041,
+     "total": -2.6
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 170,
+     "exp": 0.031,
+     "total": 5.3
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 97,
+     "exp": -0.151,
+     "total": -14.7
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 46,
+     "exp": -0.054,
+     "total": -2.5
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 70,
+     "exp": -0.037,
+     "total": -2.6
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 141,
+     "exp": 0.174,
+     "total": 24.6
+    }
+   ]
+  },
+  {
+   "versi": "LS-S6-LOCK",
+   "arah_trade": "long",
+   "n": 2880,
+   "win": 27.7,
+   "exp": -0.207,
+   "total": -595.7,
+   "PF": 0.73,
+   "maxDD": 608.3,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 10627,
+   "ktrl_exp": -0.215,
+   "selisih": 0.008,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 63,
+     "exp": -0.248,
+     "total": -15.6
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 605,
+     "exp": -0.234,
+     "total": -141.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 487,
+     "exp": -0.21,
+     "total": -102.4
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 125,
+     "exp": -0.104,
+     "total": -13.1
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 291,
+     "exp": -0.355,
+     "total": -103.2
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 442,
+     "exp": -0.034,
+     "total": -15.0
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 677,
+     "exp": -0.134,
+     "total": -90.9
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 190,
+     "exp": -0.601,
+     "total": -114.1
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 33,
+     "exp": -0.157,
+     "total": -5.2
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 30,
+     "exp": -0.348,
+     "total": -10.4
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 135,
+     "exp": 0.117,
+     "total": 15.8
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 261,
+     "exp": -0.19,
+     "total": -49.5
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 209,
+     "exp": -0.516,
+     "total": -107.8
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 295,
+     "exp": -0.187,
+     "total": -55.2
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 115,
+     "exp": -0.283,
+     "total": -32.5
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 77,
+     "exp": -0.191,
+     "total": -14.7
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 123,
+     "exp": -0.088,
+     "total": -10.8
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 2,
+     "exp": -1.109,
+     "total": -2.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 201,
+     "exp": -0.349,
+     "total": -70.1
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 90,
+     "exp": -0.367,
+     "total": -33.1
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 261,
+     "exp": -0.042,
+     "total": -10.9
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 181,
+     "exp": -0.023,
+     "total": -4.1
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 151,
+     "exp": -0.017,
+     "total": -2.5
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 219,
+     "exp": -0.138,
+     "total": -30.1
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 307,
+     "exp": -0.19,
+     "total": -58.2
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 184,
+     "exp": -0.608,
+     "total": -111.8
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 6,
+     "exp": -0.393,
+     "total": -2.4
+    }
+   ]
+  },
+  {
+   "versi": "LS-S6-LOCK",
+   "arah_trade": "short",
+   "n": 1540,
+   "win": 34.0,
+   "exp": -0.019,
+   "total": -29.6,
+   "PF": 0.97,
+   "maxDD": 119.8,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 3,
+   "porsi_kuartal_positif": 0.375,
+   "ktrl_n": 8370,
+   "ktrl_exp": -0.062,
+   "selisih": 0.043,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 179,
+     "exp": 0.183,
+     "total": 32.7
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 72,
+     "exp": -0.266,
+     "total": -19.2
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 89,
+     "exp": -0.131,
+     "total": -11.7
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 366,
+     "exp": -0.091,
+     "total": -33.2
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 279,
+     "exp": -0.144,
+     "total": -40.2
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 251,
+     "exp": 0.047,
+     "total": 11.8
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 128,
+     "exp": -0.06,
+     "total": -7.7
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 176,
+     "exp": 0.216,
+     "total": 37.9
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 93,
+     "exp": 0.058,
+     "total": 5.4
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 86,
+     "exp": 0.318,
+     "total": 27.4
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 54,
+     "exp": -0.167,
+     "total": -9.0
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 18,
+     "exp": -0.565,
+     "total": -10.2
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 61,
+     "exp": -0.244,
+     "total": -14.9
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 28,
+     "exp": 0.113,
+     "total": 3.2
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 73,
+     "exp": -0.18,
+     "total": -13.1
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 155,
+     "exp": -0.068,
+     "total": -10.6
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 138,
+     "exp": -0.069,
+     "total": -9.5
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 56,
+     "exp": 0.076,
+     "total": 4.2
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 127,
+     "exp": -0.252,
+     "total": -32.0
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 96,
+     "exp": -0.13,
+     "total": -12.5
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 38,
+     "exp": -0.022,
+     "total": -0.9
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 58,
+     "exp": -0.05,
+     "total": -2.9
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 155,
+     "exp": 0.1,
+     "total": 15.6
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 90,
+     "exp": -0.122,
+     "total": -11.0
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 38,
+     "exp": 0.085,
+     "total": 3.2
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 58,
+     "exp": -0.04,
+     "total": -2.3
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 118,
+     "exp": 0.341,
+     "total": 40.3
+    }
+   ]
+  },
+  {
+   "versi": "LS-S8-ATR",
+   "arah_trade": "long",
+   "n": 1790,
+   "win": 40.8,
+   "exp": -0.19,
+   "total": -340.3,
+   "PF": 0.69,
+   "maxDD": 341.1,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 3815,
+   "ktrl_exp": -0.184,
+   "selisih": -0.006,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 39,
+     "exp": -0.265,
+     "total": -10.3
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 402,
+     "exp": -0.219,
+     "total": -88.2
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 293,
+     "exp": -0.221,
+     "total": -64.7
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 85,
+     "exp": -0.114,
+     "total": -9.7
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 225,
+     "exp": -0.202,
+     "total": -45.4
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 277,
+     "exp": -0.182,
+     "total": -50.3
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 405,
+     "exp": -0.094,
+     "total": -38.1
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 64,
+     "exp": -0.523,
+     "total": -33.5
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 14,
+     "exp": -0.165,
+     "total": -2.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 25,
+     "exp": -0.32,
+     "total": -8.0
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 113,
+     "exp": -0.172,
+     "total": -19.4
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 210,
+     "exp": -0.25,
+     "total": -52.5
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 79,
+     "exp": -0.206,
+     "total": -16.3
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 179,
+     "exp": -0.345,
+     "total": -61.7
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 67,
+     "exp": -0.097,
+     "total": -6.5
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 47,
+     "exp": 0.074,
+     "total": 3.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 85,
+     "exp": -0.114,
+     "total": -9.7
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 150,
+     "exp": -0.236,
+     "total": -35.4
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 75,
+     "exp": -0.133,
+     "total": -10.0
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 156,
+     "exp": -0.13,
+     "total": -20.3
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 121,
+     "exp": -0.248,
+     "total": -30.0
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 79,
+     "exp": -0.137,
+     "total": -10.8
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 123,
+     "exp": 0.069,
+     "total": 8.5
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 203,
+     "exp": -0.176,
+     "total": -35.8
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 64,
+     "exp": -0.523,
+     "total": -33.5
+    }
+   ]
+  },
+  {
+   "versi": "LS-S8-ATR",
+   "arah_trade": "short",
+   "n": 2054,
+   "win": 45.7,
+   "exp": -0.064,
+   "total": -131.2,
+   "PF": 0.89,
+   "maxDD": 152.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.25,
+   "ktrl_n": 3894,
+   "ktrl_exp": -0.058,
+   "selisih": -0.006,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 206,
+     "exp": -0.141,
+     "total": -29.0
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 76,
+     "exp": 0.131,
+     "total": 9.9
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 110,
+     "exp": 0.096,
+     "total": 10.6
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 482,
+     "exp": -0.118,
+     "total": -57.1
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 465,
+     "exp": -0.029,
+     "total": -13.7
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 307,
+     "exp": -0.02,
+     "total": -6.0
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 153,
+     "exp": -0.111,
+     "total": -17.0
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 255,
+     "exp": -0.113,
+     "total": -28.9
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 108,
+     "exp": -0.083,
+     "total": -9.0
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 98,
+     "exp": -0.205,
+     "total": -20.1
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 54,
+     "exp": 0.139,
+     "total": 7.5
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 22,
+     "exp": 0.112,
+     "total": 2.5
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 67,
+     "exp": 0.04,
+     "total": 2.7
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 43,
+     "exp": 0.184,
+     "total": 7.9
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 80,
+     "exp": -0.085,
+     "total": -6.8
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 242,
+     "exp": -0.157,
+     "total": -38.0
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 160,
+     "exp": -0.076,
+     "total": -12.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 77,
+     "exp": 0.148,
+     "total": 11.4
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 238,
+     "exp": -0.002,
+     "total": -0.5
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 150,
+     "exp": -0.164,
+     "total": -24.6
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 36,
+     "exp": -0.386,
+     "total": -13.9
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 64,
+     "exp": -0.206,
+     "total": -13.2
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 207,
+     "exp": 0.102,
+     "total": 21.1
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 86,
+     "exp": -0.074,
+     "total": -6.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 67,
+     "exp": -0.159,
+     "total": -10.7
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 84,
+     "exp": -0.275,
+     "total": -23.1
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 171,
+     "exp": -0.034,
+     "total": -5.8
+    }
+   ]
+  },
+  {
+   "versi": "LS-S8-TP2R",
+   "arah_trade": "long",
+   "n": 1686,
+   "win": 28.6,
+   "exp": -0.194,
+   "total": -327.7,
+   "PF": 0.74,
+   "maxDD": 330.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0,
+   "ktrl_n": 3615,
+   "ktrl_exp": -0.213,
+   "selisih": 0.019,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 32,
+     "exp": -0.406,
+     "total": -13.0
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 371,
+     "exp": -0.169,
+     "total": -62.7
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 282,
+     "exp": -0.264,
+     "total": -74.4
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 84,
+     "exp": -0.016,
+     "total": -1.4
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 204,
+     "exp": -0.18,
+     "total": -36.7
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 269,
+     "exp": -0.179,
+     "total": -48.2
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 382,
+     "exp": -0.17,
+     "total": -64.9
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 62,
+     "exp": -0.429,
+     "total": -26.6
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 14,
+     "exp": 0.02,
+     "total": 0.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 18,
+     "exp": -0.737,
+     "total": -13.3
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 100,
+     "exp": -0.152,
+     "total": -15.2
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 193,
+     "exp": -0.205,
+     "total": -39.6
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 78,
+     "exp": -0.1,
+     "total": -7.8
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 174,
+     "exp": -0.272,
+     "total": -47.3
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 62,
+     "exp": -0.284,
+     "total": -17.6
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 46,
+     "exp": -0.206,
+     "total": -9.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 84,
+     "exp": -0.016,
+     "total": -1.4
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 138,
+     "exp": -0.198,
+     "total": -27.3
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 66,
+     "exp": -0.143,
+     "total": -9.5
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 151,
+     "exp": -0.187,
+     "total": -28.3
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 118,
+     "exp": -0.168,
+     "total": -19.9
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 74,
+     "exp": -0.071,
+     "total": -5.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 116,
+     "exp": -0.118,
+     "total": -13.6
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 192,
+     "exp": -0.239,
+     "total": -46.0
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 62,
+     "exp": -0.429,
+     "total": -26.6
+    }
+   ]
+  },
+  {
+   "versi": "LS-S8-TP2R",
+   "arah_trade": "short",
+   "n": 1683,
+   "win": 31.8,
+   "exp": -0.111,
+   "total": -186.6,
+   "PF": 0.84,
+   "maxDD": 202.2,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 1,
+   "porsi_kuartal_positif": 0.125,
+   "ktrl_n": 3539,
+   "ktrl_exp": -0.097,
+   "selisih": -0.014,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 188,
+     "exp": -0.182,
+     "total": -34.1
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 69,
+     "exp": -0.06,
+     "total": -4.1
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 97,
+     "exp": 0.026,
+     "total": 2.6
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 372,
+     "exp": -0.067,
+     "total": -24.9
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 365,
+     "exp": -0.154,
+     "total": -56.2
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 261,
+     "exp": -0.103,
+     "total": -26.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 123,
+     "exp": -0.09,
+     "total": -11.1
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 208,
+     "exp": -0.152,
+     "total": -31.6
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 102,
+     "exp": -0.166,
+     "total": -16.9
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 86,
+     "exp": -0.201,
+     "total": -17.2
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 51,
+     "exp": -0.084,
+     "total": -4.3
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 18,
+     "exp": 0.007,
+     "total": 0.1
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 60,
+     "exp": 0.084,
+     "total": 5.0
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 37,
+     "exp": -0.066,
+     "total": -2.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 69,
+     "exp": 0.089,
+     "total": 6.1
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 174,
+     "exp": -0.129,
+     "total": -22.5
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 129,
+     "exp": -0.067,
+     "total": -8.6
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 63,
+     "exp": -0.059,
+     "total": -3.7
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 178,
+     "exp": -0.113,
+     "total": -20.2
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 124,
+     "exp": -0.261,
+     "total": -32.4
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 35,
+     "exp": -0.269,
+     "total": -9.4
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 59,
+     "exp": -0.123,
+     "total": -7.3
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 167,
+     "exp": -0.061,
+     "total": -10.2
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 71,
+     "exp": -0.031,
+     "total": -2.2
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 52,
+     "exp": -0.172,
+     "total": -9.0
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 65,
+     "exp": -0.316,
+     "total": -20.5
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 143,
+     "exp": -0.078,
+     "total": -11.1
+    }
+   ]
+  },
+  {
+   "versi": "LS-S8-LOCK",
+   "arah_trade": "long",
+   "n": 1642,
+   "win": 28.3,
+   "exp": -0.212,
+   "total": -348.1,
+   "PF": 0.72,
+   "maxDD": 353.0,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 1,
+   "porsi_kuartal_positif": 0.125,
+   "ktrl_n": 3514,
+   "ktrl_exp": -0.172,
+   "selisih": -0.04,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 32,
+     "exp": -0.689,
+     "total": -22.0
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 355,
+     "exp": -0.29,
+     "total": -103.0
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 275,
+     "exp": -0.21,
+     "total": -57.6
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 83,
+     "exp": 0.189,
+     "total": 15.7
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 198,
+     "exp": -0.208,
+     "total": -41.2
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 266,
+     "exp": -0.187,
+     "total": -49.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 372,
+     "exp": -0.159,
+     "total": -59.1
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 61,
+     "exp": -0.508,
+     "total": -31.0
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 14,
+     "exp": -0.483,
+     "total": -6.8
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 18,
+     "exp": -0.849,
+     "total": -15.3
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 94,
+     "exp": -0.336,
+     "total": -31.6
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 186,
+     "exp": -0.31,
+     "total": -57.7
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 75,
+     "exp": -0.183,
+     "total": -13.7
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 172,
+     "exp": -0.299,
+     "total": -51.5
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 58,
+     "exp": 0.039,
+     "total": 2.3
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 45,
+     "exp": -0.188,
+     "total": -8.5
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 83,
+     "exp": 0.189,
+     "total": 15.7
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 134,
+     "exp": -0.165,
+     "total": -22.1
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 64,
+     "exp": -0.299,
+     "total": -19.1
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 148,
+     "exp": -0.169,
+     "total": -25.0
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 118,
+     "exp": -0.211,
+     "total": -24.9
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 72,
+     "exp": -0.259,
+     "total": -18.6
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 115,
+     "exp": -0.165,
+     "total": -19.0
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 185,
+     "exp": -0.116,
+     "total": -21.4
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 61,
+     "exp": -0.508,
+     "total": -31.0
+    }
+   ]
+  },
+  {
+   "versi": "LS-S8-LOCK",
+   "arah_trade": "short",
+   "n": 1525,
+   "win": 32.0,
+   "exp": -0.063,
+   "total": -96.6,
+   "PF": 0.91,
+   "maxDD": 122.9,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.25,
+   "ktrl_n": 3341,
+   "ktrl_exp": -0.024,
+   "selisih": -0.039,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 170,
+     "exp": -0.125,
+     "total": -21.2
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 64,
+     "exp": -0.021,
+     "total": -1.3
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 83,
+     "exp": 0.056,
+     "total": 4.6
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 347,
+     "exp": 0.037,
+     "total": 13.0
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 329,
+     "exp": -0.111,
+     "total": -36.4
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 234,
+     "exp": -0.051,
+     "total": -11.9
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 116,
+     "exp": -0.193,
+     "total": -22.3
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 182,
+     "exp": -0.115,
+     "total": -21.0
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 93,
+     "exp": -0.187,
+     "total": -17.4
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 77,
+     "exp": -0.049,
+     "total": -3.8
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 46,
+     "exp": -0.108,
+     "total": -5.0
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 18,
+     "exp": 0.201,
+     "total": 3.6
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 47,
+     "exp": 0.141,
+     "total": 6.6
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 36,
+     "exp": -0.056,
+     "total": -2.0
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 64,
+     "exp": 0.069,
+     "total": 4.4
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 155,
+     "exp": 0.109,
+     "total": 16.8
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 128,
+     "exp": -0.064,
+     "total": -8.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 58,
+     "exp": 0.125,
+     "total": 7.2
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 152,
+     "exp": -0.112,
+     "total": -17.1
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 119,
+     "exp": -0.223,
+     "total": -26.5
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 31,
+     "exp": -0.296,
+     "total": -9.2
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 57,
+     "exp": -0.222,
+     "total": -12.7
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 146,
+     "exp": 0.068,
+     "total": 9.9
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 68,
+     "exp": -0.223,
+     "total": -15.2
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 48,
+     "exp": -0.149,
+     "total": -7.2
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 66,
+     "exp": -0.349,
+     "total": -23.0
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 116,
+     "exp": 0.018,
+     "total": 2.0
+    }
+   ]
+  }
+ ],
+ "walk_forward": {
+  "long": {
+   "pilihan": [
+    {
+     "kuartal": "2025Q2",
+     "versi": "L-S8-ATR",
+     "exp_lalu": -0.087,
+     "trade": 412,
+     "exp": -0.216,
+     "total": -88.9
+    },
+    {
+     "kuartal": "2025Q3",
+     "versi": "L-S6-ATR",
+     "exp_lalu": -0.155,
+     "trade": 764,
+     "exp": -0.176,
+     "total": -134.1
+    },
+    {
+     "kuartal": "2025Q4",
+     "versi": "L-S6-ATR",
+     "exp_lalu": -0.163,
+     "trade": 824,
+     "exp": -0.164,
+     "total": -135.5
+    },
+    {
+     "kuartal": "2026Q1",
+     "versi": "L-S6-ATR",
+     "exp_lalu": -0.163,
+     "trade": 862,
+     "exp": -0.223,
+     "total": -192.0
+    },
+    {
+     "kuartal": "2026Q2",
+     "versi": "L-S8-TP2R",
+     "exp_lalu": -0.17,
+     "trade": 314,
+     "exp": -0.208,
+     "total": -65.2
+    },
+    {
+     "kuartal": "2026Q3",
+     "versi": "L-S6-ATR",
+     "exp_lalu": -0.159,
+     "trade": 1038,
+     "exp": -0.168,
+     "total": -174.4
+    },
+    {
+     "kuartal": "2026Q4",
+     "versi": "L-S6-ATR",
+     "exp_lalu": -0.161,
+     "trade": 511,
+     "exp": -0.325,
+     "total": -165.9
+    }
+   ],
+   "n": 4725,
+   "win": 39.6,
+   "exp": -0.202,
+   "total": -956.0,
+   "PF": 0.68,
+   "maxDD": 959.1,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 7,
+   "kuartal_positif": 0,
+   "porsi_kuartal_positif": 0.0
+  },
+  "short": {
+   "pilihan": [
+    {
+     "kuartal": "2025Q2",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": 0.222,
+     "trade": 238,
+     "exp": 0.069,
+     "total": 16.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": 0.138,
+     "trade": 263,
+     "exp": -0.051,
+     "total": -13.5
+    },
+    {
+     "kuartal": "2025Q4",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": 0.067,
+     "trade": 414,
+     "exp": -0.084,
+     "total": -34.7
+    },
+    {
+     "kuartal": "2026Q1",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": 0.011,
+     "trade": 389,
+     "exp": -0.107,
+     "total": -41.7
+    },
+    {
+     "kuartal": "2026Q2",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": -0.02,
+     "trade": 446,
+     "exp": -0.07,
+     "total": -31.3
+    },
+    {
+     "kuartal": "2026Q3",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": -0.031,
+     "trade": 387,
+     "exp": -0.092,
+     "total": -35.4
+    },
+    {
+     "kuartal": "2026Q4",
+     "versi": "S-S6-LOCK",
+     "exp_lalu": -0.041,
+     "trade": 244,
+     "exp": 0.178,
+     "total": 43.5
+    }
+   ],
+   "n": 2381,
+   "win": 34.0,
+   "exp": -0.041,
+   "total": -96.7,
+   "PF": 0.94,
+   "maxDD": 181.6,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 7,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.286
+  }
+ },
+ "baseline": {
+  "A-long": {
+   "aturan": "demo #1 apa adanya (X1 v3, 72 jam)",
+   "n": 352,
+   "win": 41.2,
+   "exp": 0.096,
+   "total": 33.8,
+   "PF": 1.16,
+   "maxDD": 65.5,
+   "hari_maks": 2.839,
+   "bulan_maks": 2.946,
+   "kuartal_dihitung": 6,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.333,
+   "ktrl_n": 3013,
+   "ktrl_exp": -0.079,
+   "selisih": 0.175,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": true,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 3,
+     "exp": 0.716,
+     "total": 2.1
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 50,
+     "exp": -0.262,
+     "total": -13.1
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 50,
+     "exp": 0.119,
+     "total": 6.0
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 6,
+     "exp": -0.351,
+     "total": -2.1
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 30,
+     "exp": -0.342,
+     "total": -10.3
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 68,
+     "exp": -0.437,
+     "total": -29.7
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 129,
+     "exp": 0.727,
+     "total": 93.7
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 16,
+     "exp": -0.801,
+     "total": -12.8
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 2,
+     "exp": 0.631,
+     "total": 1.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 1,
+     "exp": 0.887,
+     "total": 0.9
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 9,
+     "exp": -0.523,
+     "total": -4.7
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 33,
+     "exp": -0.099,
+     "total": -3.3
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 8,
+     "exp": -0.639,
+     "total": -5.1
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 42,
+     "exp": 0.259,
+     "total": 10.9
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 4,
+     "exp": -0.176,
+     "total": -0.7
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 4,
+     "exp": -1.05,
+     "total": -4.2
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 6,
+     "exp": -0.351,
+     "total": -2.1
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 20,
+     "exp": -0.32,
+     "total": -6.4
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 10,
+     "exp": -0.386,
+     "total": -3.9
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 60,
+     "exp": -0.578,
+     "total": -34.7
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 8,
+     "exp": 0.616,
+     "total": 4.9
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 15,
+     "exp": -0.276,
+     "total": -4.1
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 18,
+     "exp": -0.103,
+     "total": -1.9
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 96,
+     "exp": 1.039,
+     "total": 99.7
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 16,
+     "exp": -0.801,
+     "total": -12.8
+    }
+   ],
+   "batas_3_posisi": {
+    "n": 241,
+    "win": 34.4,
+    "exp": -0.129,
+    "total": -31.0,
+    "PF": 0.8,
+    "maxDD": 39.5,
+    "hari_maks": null,
+    "bulan_maks": null,
+    "kuartal_dihitung": 6,
+    "kuartal_positif": 2,
+    "porsi_kuartal_positif": 0.333
+   }
+  },
+  "B-long": {
+   "aturan": "demo #1 + stepped lock (72 jam)",
+   "n": 352,
+   "win": 40.9,
+   "exp": 0.327,
+   "total": 115.0,
+   "PF": 1.53,
+   "maxDD": 56.6,
+   "hari_maks": 1.354,
+   "bulan_maks": 1.401,
+   "kuartal_dihitung": 6,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.333,
+   "ktrl_n": 3013,
+   "ktrl_exp": 0.2,
+   "selisih": 0.127,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": true,
+    "PF>=1.3": true,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 3,
+     "exp": 0.637,
+     "total": 1.9
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 50,
+     "exp": -0.109,
+     "total": -5.4
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 50,
+     "exp": 0.12,
+     "total": 6.0
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 6,
+     "exp": -0.535,
+     "total": -3.2
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 30,
+     "exp": -0.279,
+     "total": -8.4
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 68,
+     "exp": -0.35,
+     "total": -23.8
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 129,
+     "exp": 1.261,
+     "total": 162.7
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 16,
+     "exp": -0.925,
+     "total": -14.8
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 2,
+     "exp": 0.468,
+     "total": 0.9
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 1,
+     "exp": 0.974,
+     "total": 1.0
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 9,
+     "exp": -0.375,
+     "total": -3.4
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 33,
+     "exp": 0.07,
+     "total": 2.3
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 8,
+     "exp": -0.544,
+     "total": -4.4
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 42,
+     "exp": 0.222,
+     "total": 9.3
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 4,
+     "exp": 0.219,
+     "total": 0.9
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 4,
+     "exp": -1.05,
+     "total": -4.2
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 6,
+     "exp": -0.535,
+     "total": -3.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 20,
+     "exp": -0.344,
+     "total": -6.9
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 10,
+     "exp": -0.148,
+     "total": -1.5
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 60,
+     "exp": -0.39,
+     "total": -23.4
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 8,
+     "exp": -0.047,
+     "total": -0.4
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 15,
+     "exp": 0.022,
+     "total": 0.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 18,
+     "exp": 0.069,
+     "total": 1.2
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 96,
+     "exp": 1.678,
+     "total": 161.1
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 16,
+     "exp": -0.925,
+     "total": -14.8
+    }
+   ],
+   "batas_3_posisi": {
+    "n": 237,
+    "win": 35.0,
+    "exp": 0.001,
+    "total": 0.2,
+    "PF": 1.0,
+    "maxDD": 27.5,
+    "hari_maks": 71.787,
+    "bulan_maks": 88.094,
+    "kuartal_dihitung": 6,
+    "kuartal_positif": 2,
+    "porsi_kuartal_positif": 0.333
+   }
+  },
+  "MFE-long": {
+   "trade": 352,
+   "mfe_ge_2R": 111,
+   "mfe_rata_ge2": 3.37,
+   "R_A_rata_ge2": 1.85,
+   "R_B_rata_ge2": 2.19,
+   "kelompok": [
+    {
+     "kelompok_mfe": "<1R",
+     "trade": 170,
+     "mfe_rata": 0.289,
+     "R_A": -1.052,
+     "R_B": -1.052,
+     "total_A": -178.802,
+     "total_B": -178.802
+    },
+    {
+     "kelompok_mfe": "1-2R",
+     "trade": 71,
+     "mfe_rata": 1.56,
+     "R_A": 0.108,
+     "R_B": 0.72,
+     "total_A": 7.648,
+     "total_B": 51.103
+    },
+    {
+     "kelompok_mfe": "2-3R",
+     "trade": 58,
+     "mfe_rata": 2.375,
+     "R_A": 1.222,
+     "R_B": 1.552,
+     "total_A": 70.853,
+     "total_B": 90.035
+    },
+    {
+     "kelompok_mfe": ">=3R",
+     "trade": 53,
+     "mfe_rata": 4.462,
+     "R_A": 2.531,
+     "R_B": 2.88,
+     "total_A": 134.151,
+     "total_B": 152.639
+    }
+   ]
+  },
+  "A-short": {
+   "aturan": "demo #1 apa adanya (X1 v3, 72 jam)",
+   "n": 2475,
+   "win": 43.6,
+   "exp": 0.103,
+   "total": 254.7,
+   "PF": 1.17,
+   "maxDD": 132.7,
+   "hari_maks": 0.79,
+   "bulan_maks": 0.463,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 4,
+   "porsi_kuartal_positif": 0.5,
+   "ktrl_n": 10774,
+   "ktrl_exp": 0.068,
+   "selisih": 0.035,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 215,
+     "exp": -0.136,
+     "total": -29.3
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 78,
+     "exp": 0.334,
+     "total": 26.0
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 67,
+     "exp": -0.328,
+     "total": -22.0
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 697,
+     "exp": 0.257,
+     "total": 179.3
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 659,
+     "exp": 0.086,
+     "total": 57.0
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 459,
+     "exp": 0.157,
+     "total": 72.3
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 103,
+     "exp": -0.153,
+     "total": -15.7
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 197,
+     "exp": -0.065,
+     "total": -12.9
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 115,
+     "exp": -0.443,
+     "total": -50.9
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 100,
+     "exp": 0.216,
+     "total": 21.6
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 45,
+     "exp": -0.406,
+     "total": -18.3
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 33,
+     "exp": 1.343,
+     "total": 44.3
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 42,
+     "exp": -0.224,
+     "total": -9.4
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 25,
+     "exp": -0.503,
+     "total": -12.6
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 156,
+     "exp": 0.707,
+     "total": 110.3
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 431,
+     "exp": 0.182,
+     "total": 78.4
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 110,
+     "exp": -0.086,
+     "total": -9.4
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 56,
+     "exp": 0.32,
+     "total": 17.9
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 366,
+     "exp": -0.105,
+     "total": -38.4
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 237,
+     "exp": 0.327,
+     "total": 77.4
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 18,
+     "exp": 0.169,
+     "total": 3.1
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 204,
+     "exp": -0.239,
+     "total": -48.8
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 237,
+     "exp": 0.498,
+     "total": 118.0
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 75,
+     "exp": -0.165,
+     "total": -12.4
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 28,
+     "exp": -0.12,
+     "total": -3.4
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 64,
+     "exp": -0.45,
+     "total": -28.8
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 133,
+     "exp": 0.12,
+     "total": 16.0
+    }
+   ],
+   "batas_3_posisi": {
+    "n": 1012,
+    "win": 37.6,
+    "exp": -0.046,
+    "total": -46.3,
+    "PF": 0.93,
+    "maxDD": 73.1,
+    "hari_maks": null,
+    "bulan_maks": null,
+    "kuartal_dihitung": 8,
+    "kuartal_positif": 2,
+    "porsi_kuartal_positif": 0.25
+   }
+  },
+  "B-short": {
+   "aturan": "demo #1 + stepped lock (72 jam)",
+   "n": 2475,
+   "win": 38.5,
+   "exp": 0.11,
+   "total": 272.0,
+   "PF": 1.17,
+   "maxDD": 148.1,
+   "hari_maks": 0.869,
+   "bulan_maks": 0.601,
+   "kuartal_dihitung": 8,
+   "kuartal_positif": 5,
+   "porsi_kuartal_positif": 0.625,
+   "ktrl_n": 10774,
+   "ktrl_exp": 0.09,
+   "selisih": 0.02,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": true,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "kuartal": [
+    {
+     "kuartal": "2025Q1",
+     "trade": 215,
+     "exp": 0.073,
+     "total": 15.7
+    },
+    {
+     "kuartal": "2025Q2",
+     "trade": 78,
+     "exp": 0.268,
+     "total": 20.9
+    },
+    {
+     "kuartal": "2025Q3",
+     "trade": 67,
+     "exp": -0.288,
+     "total": -19.3
+    },
+    {
+     "kuartal": "2025Q4",
+     "trade": 697,
+     "exp": 0.379,
+     "total": 263.8
+    },
+    {
+     "kuartal": "2026Q1",
+     "trade": 659,
+     "exp": 0.029,
+     "total": 19.1
+    },
+    {
+     "kuartal": "2026Q2",
+     "trade": 459,
+     "exp": 0.018,
+     "total": 8.5
+    },
+    {
+     "kuartal": "2026Q3",
+     "trade": 103,
+     "exp": -0.215,
+     "total": -22.2
+    },
+    {
+     "kuartal": "2026Q4",
+     "trade": 197,
+     "exp": -0.074,
+     "total": -14.6
+    }
+   ],
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 115,
+     "exp": -0.249,
+     "total": -28.7
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 100,
+     "exp": 0.444,
+     "total": 44.4
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 45,
+     "exp": -0.513,
+     "total": -23.1
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 33,
+     "exp": 1.333,
+     "total": 44.0
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 42,
+     "exp": -0.148,
+     "total": -6.2
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 25,
+     "exp": -0.524,
+     "total": -13.1
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 156,
+     "exp": 1.048,
+     "total": 163.5
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 431,
+     "exp": 0.284,
+     "total": 122.2
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 110,
+     "exp": -0.199,
+     "total": -21.9
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 56,
+     "exp": 0.22,
+     "total": 12.3
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 366,
+     "exp": -0.075,
+     "total": -27.6
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 237,
+     "exp": 0.145,
+     "total": 34.4
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 18,
+     "exp": 0.185,
+     "total": 3.3
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 204,
+     "exp": -0.506,
+     "total": -103.2
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 237,
+     "exp": 0.457,
+     "total": 108.3
+    },
+    {
+     "bulan": "2026-07",
+     "trade": 75,
+     "exp": -0.257,
+     "total": -19.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 28,
+     "exp": -0.102,
+     "total": -2.9
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 64,
+     "exp": -0.507,
+     "total": -32.5
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 133,
+     "exp": 0.135,
+     "total": 17.9
+    }
+   ],
+   "batas_3_posisi": {
+    "n": 966,
+    "win": 32.9,
+    "exp": -0.089,
+    "total": -86.2,
+    "PF": 0.87,
+    "maxDD": 107.8,
+    "hari_maks": null,
+    "bulan_maks": null,
+    "kuartal_dihitung": 8,
+    "kuartal_positif": 2,
+    "porsi_kuartal_positif": 0.25
+   }
+  },
+  "MFE-short": {
+   "trade": 2475,
+   "mfe_ge_2R": 734,
+   "mfe_rata_ge2": 3.52,
+   "R_A_rata_ge2": 1.96,
+   "R_B_rata_ge2": 1.99,
+   "kelompok": [
+    {
+     "kelompok_mfe": "<1R",
+     "trade": 1153,
+     "mfe_rata": 0.282,
+     "R_A": -1.064,
+     "R_B": -1.064,
+     "total_A": -1226.37,
+     "total_B": -1226.37
+    },
+    {
+     "kelompok_mfe": "1-2R",
+     "trade": 588,
+     "mfe_rata": 1.539,
+     "R_A": 0.067,
+     "R_B": 0.062,
+     "total_A": 39.186,
+     "total_B": 36.398
+    },
+    {
+     "kelompok_mfe": "2-3R",
+     "trade": 374,
+     "mfe_rata": 2.441,
+     "R_A": 1.196,
+     "R_B": 1.19,
+     "total_A": 447.121,
+     "total_B": 445.161
+    },
+    {
+     "kelompok_mfe": ">=3R",
+     "trade": 360,
+     "mfe_rata": 4.636,
+     "R_A": 2.763,
+     "R_B": 2.824,
+     "total_A": 994.786,
+     "total_B": 1016.781
+    }
+   ]
+  }
+ },
+ "crash": {
+  "crash-ATR": {
+   "n": 240,
+   "win": 47.9,
+   "exp": -0.056,
+   "total": -13.4,
+   "PF": 0.89,
+   "maxDD": 26.2,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 7,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.286,
+   "ktrl_n": 1200,
+   "ktrl_exp": -0.027,
+   "selisih": -0.029,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "pemicu": 80,
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 39,
+     "exp": -0.367,
+     "total": -14.3
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 15,
+     "exp": -0.173,
+     "total": -2.6
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 15,
+     "exp": -0.072,
+     "total": -1.1
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 18,
+     "exp": -0.26,
+     "total": -4.7
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 12,
+     "exp": 0.64,
+     "total": 7.7
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 3,
+     "exp": 0.649,
+     "total": 1.9
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 9,
+     "exp": -0.278,
+     "total": -2.5
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 6,
+     "exp": -0.52,
+     "total": -3.1
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 12,
+     "exp": -0.029,
+     "total": -0.3
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 24,
+     "exp": 0.458,
+     "total": 11.0
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 18,
+     "exp": 0.431,
+     "total": 7.8
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 12,
+     "exp": -0.232,
+     "total": -2.8
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 9,
+     "exp": 0.09,
+     "total": 0.8
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 3,
+     "exp": -0.283,
+     "total": -0.8
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 3,
+     "exp": -0.4,
+     "total": -1.2
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 3,
+     "exp": -0.015,
+     "total": -0.0
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 9,
+     "exp": -0.254,
+     "total": -2.3
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 3,
+     "exp": -0.525,
+     "total": -1.6
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 6,
+     "exp": 0.477,
+     "total": 2.9
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 12,
+     "exp": -0.495,
+     "total": -5.9
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 9,
+     "exp": -0.239,
+     "total": -2.1
+    }
+   ],
+   "trade": [
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 1.187340062359644
+    },
+    {
+     "sym": "PENGUUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 0.7924590799085109
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 0.37280800657052704
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": -1.0222172405971264
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": -1.0328009561031912
+    },
+    {
+     "sym": "JUPUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": 0.8199884265459276
+    },
+    {
+     "sym": "AIXBTUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.0156601317384277
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.0219015673181338
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.013767152484538
+    },
+    {
+     "sym": "PNUTUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": 1.0758006854995634
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": -1.0274399221505741
+    },
+    {
+     "sym": "ADAUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": -1.0334145881952446
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.028871640775004
+    },
+    {
+     "sym": "SPELLUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": 0.7649194345755385
+    },
+    {
+     "sym": "RUNEUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.0532967826060202
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 1.1177835620246763
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 1.6808492936933068
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 1.0118627694434366
+    },
+    {
+     "sym": "1000BONKUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": -1.019490865698109
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": -1.0162059211557584
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": 0.7857688127391732
+    },
+    {
+     "sym": "MOCAUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0435117099459925
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0639550182400492
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0202249981321612
+    },
+    {
+     "sym": "LISTAUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0178875270349546
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0218406468067693
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": 0.7555896507713532
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0146412011778858
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0244674807046
+    },
+    {
+     "sym": "SUIUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0339072392332482
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.020022170426337
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.0212307045247255
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.0199395797987727
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.0205513563989452
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.021317835646779
+    },
+    {
+     "sym": "HBARUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.0300633076599817
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.40753992284111573
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": 0.6832718560045666
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": 0.6870267726835079
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 1.3525043740394491
+    },
+    {
+     "sym": "ENAUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 0.850173560846984
+    },
+    {
+     "sym": "XLMUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 1.9182081586495234
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -1.0172430607693177
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -0.4808072380269315
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -1.018588762450157
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": -1.0185588542893582
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": 0.6303107430172757
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": -1.0142840211560806
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": 0.6195286041192235
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": -1.0225607404033232
+    },
+    {
+     "sym": "REZUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": -1.0220509802686195
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": -1.0497776660889684
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": 0.728618735675955
+    },
+    {
+     "sym": "LAYERUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": -1.0445883880513787
+    },
+    {
+     "sym": "ZROUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": 0.861326820919099
+    },
+    {
+     "sym": "ENAUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": 1.101256708782024
+    },
+    {
+     "sym": "REZUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": -1.0227073593612552
+    },
+    {
+     "sym": "PIUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": -1.0174999436609253
+    },
+    {
+     "sym": "AUCTIONUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": 1.5419799253075253
+    },
+    {
+     "sym": "BROCCOLIUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": 0.9093576062924176
+    },
+    {
+     "sym": "PNUTUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": 1.961619606026707
+    },
+    {
+     "sym": "HBARUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": 0.8922532165652385
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": -1.022440862294339
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -1.0149101109468244
+    },
+    {
+     "sym": "API3USDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -0.18423902250107063
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -1.0145976563888768
+    },
+    {
+     "sym": "BIGTIMEUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.0156403841898918
+    },
+    {
+     "sym": "MAGICUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.037575494074374
+    },
+    {
+     "sym": "RENDERUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.0135989003939783
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 1.8920475276486286
+    },
+    {
+     "sym": "LAYERUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 2.123655585149994
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 0.5469889533760633
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.0428376919468052
+    },
+    {
+     "sym": "IOUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.01446104648661
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": 0.7488645487868852
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.0269044438141388
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.029892053453229
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.0281588842376048
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": -1.014975640863603
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": -1.0165138952281156
+    },
+    {
+     "sym": "CHILLGUYUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": 0.8750568745851384
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": -1.0240031303213881
+    },
+    {
+     "sym": "TRBUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": -1.0192702153143787
+    },
+    {
+     "sym": "DOGEUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": 0.849571144740201
+    },
+    {
+     "sym": "WCTUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -1.0421633299484527
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -1.034136586707502
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -0.42723240976961274
+    },
+    {
+     "sym": "MASKUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": -1.0264351023249967
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": -1.0135453619159491
+    },
+    {
+     "sym": "LPTUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": 0.8492908479668964
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 0.8002651787570437
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 1.208827628853272
+    },
+    {
+     "sym": "WLDUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 0.7161805467728921
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 0.871697077069756
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 1.026007296576512
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 0.905408870915068
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 0.7737171659926749
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 1.8563851493657728
+    },
+    {
+     "sym": "RVNUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 0.7109585725104686
+    },
+    {
+     "sym": "FLOKIUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": 2.1475800204348947
+    },
+    {
+     "sym": "CFXUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": -1.0146874315244716
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": 0.8133010427239578
+    },
+    {
+     "sym": "BNBUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": 0.07570596219517214
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": -1.026808355311669
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": -1.01880674756232
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": 0.8010313917345533
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": 0.8782391304217798
+    },
+    {
+     "sym": "LINKUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": -1.022676668048981
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": 0.8646365908382848
+    },
+    {
+     "sym": "SOONUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": -1.0355889396364817
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": -1.0140244416145525
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.0177364706254182
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.021834988502032
+    },
+    {
+     "sym": "MUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.0535050065698572
+    },
+    {
+     "sym": "SEIUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": -0.2927237402913008
+    },
+    {
+     "sym": "BNBUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": 1.2870198274208238
+    },
+    {
+     "sym": "DATAUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": -1.0241073108310141
+    },
+    {
+     "sym": "QUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": -1.1237624240483943
+    },
+    {
+     "sym": "NAORISUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": -1.1647988867624988
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": 0.821030936741337
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": -1.0138079358284346
+    },
+    {
+     "sym": "SQDUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": 0.6951779809174027
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": -1.0150468145550875
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": 0.5840114621485627
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": 0.6646528863008572
+    },
+    {
+     "sym": "WLFIUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": 0.5438339470304122
+    },
+    {
+     "sym": "ORDERUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": 0.848382722912345
+    },
+    {
+     "sym": "INUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": -1.0217863907634022
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": 0.8365538494646809
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 0.7823786688928679
+    },
+    {
+     "sym": "HUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 0.9425518950610352
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 1.7322285157341384
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": -1.0349362784915945
+    },
+    {
+     "sym": "ETHUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": 1.1120106064111732
+    },
+    {
+     "sym": "INUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": -1.0208169516485832
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": 0.7255266427386716
+    },
+    {
+     "sym": "WLFIUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": -1.027044589988039
+    },
+    {
+     "sym": "SAPIENUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": 0.8759041855407813
+    },
+    {
+     "sym": "HUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": 0.8814231491573812
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": -1.0272494770956038
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": 0.8060959118221839
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 1.090910423573549
+    },
+    {
+     "sym": "APTUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 0.7459460674493869
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 0.7799661203117895
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": 1.0074483859030225
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": 0.3234877289014555
+    },
+    {
+     "sym": "ARUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": 0.38193284804510974
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": 0.6483898769903325
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": -1.045244478745776
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": 2.477742858554589
+    },
+    {
+     "sym": "ZENUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": 0.841491264302405
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": 0.9968620270895767
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": -1.0150338055481372
+    },
+    {
+     "sym": "GIGGLEUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": 0.7383318117272859
+    },
+    {
+     "sym": "RESOLVUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": 1.0652959506522972
+    },
+    {
+     "sym": "LSKUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": -1.023368489398568
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": -1.0219620304368238
+    },
+    {
+     "sym": "PARTIUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": 1.0366123629691208
+    },
+    {
+     "sym": "DYMUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": 0.6612336917671265
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": 1.1036526920563274
+    },
+    {
+     "sym": "GRASSUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": -1.0290150764812867
+    },
+    {
+     "sym": "RESOLVUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": -1.0344512432012274
+    },
+    {
+     "sym": "MONUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 2.48262760711165
+    },
+    {
+     "sym": "SAPIENUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 0.779064371179055
+    },
+    {
+     "sym": "FOLKSUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 0.336275885159867
+    },
+    {
+     "sym": "LUNAUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": 1.6159423165820426
+    },
+    {
+     "sym": "DYMUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": 0.9586359379351335
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": 0.559343279391151
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": 0.9543902129305948
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": -1.0205662235519888
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": 0.5888641728640582
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.0183205822119008
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.020235230492075
+    },
+    {
+     "sym": "1000BONKUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.018553326507411
+    },
+    {
+     "sym": "DATAUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": 0.8282595791423185
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": 0.5846821921306312
+    },
+    {
+     "sym": "DASHUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": -1.0298398855676534
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.0141415163468694
+    },
+    {
+     "sym": "SUIUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.0189632551140506
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.01575154987279
+    },
+    {
+     "sym": "ZENUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 0.6064689884109522
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 0.9516338878124802
+    },
+    {
+     "sym": "ENSOUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 1.3831089588067274
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": -1.020318642425192
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": 1.9597586094568369
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": 0.62622855880454
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": 1.6275794873906309
+    },
+    {
+     "sym": "ENSOUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": -1.0302762068220432
+    },
+    {
+     "sym": "XMRUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": -1.0201493280050318
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": 1.6980603537650478
+    },
+    {
+     "sym": "AXSUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": -1.0153938691338822
+    },
+    {
+     "sym": "BERAUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": -1.0167874051123789
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": -0.059781618261422434
+    },
+    {
+     "sym": "VVVUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": -1.017809669405968
+    },
+    {
+     "sym": "PENGUUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": 0.22944343709848836
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": 0.8503236482295252
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": -1.0204260367022187
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": -1.0298497729916254
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": 0.24667337517516186
+    },
+    {
+     "sym": "SPKUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": 0.7509350639968755
+    },
+    {
+     "sym": "DOGEUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": -1.042495176201092
+    },
+    {
+     "sym": "ALLOUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": -1.0193962034740403
+    },
+    {
+     "sym": "RENDERUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": 1.1085335270725036
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": -1.0174329816340373
+    },
+    {
+     "sym": "LABUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": 1.281079857733911
+    },
+    {
+     "sym": "BEATUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": -1.0152375384523658
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": 1.4359776962319373
+    },
+    {
+     "sym": "JTOUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.022799299628509
+    },
+    {
+     "sym": "UBUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.0160023107047722
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.0227806076254928
+    },
+    {
+     "sym": "ACEUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": -1.0177280440707612
+    },
+    {
+     "sym": "TUTUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": -1.0275039594979753
+    },
+    {
+     "sym": "GIGGLEUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": 0.4698423001887884
+    },
+    {
+     "sym": "PROMUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": 0.7700622108552048
+    },
+    {
+     "sym": "GPSUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": -1.0612697620834715
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": 0.9272648725337704
+    },
+    {
+     "sym": "ONEUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 0.2571251067456661
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 0.9543352992801146
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 1.0173659865959317
+    },
+    {
+     "sym": "QNTUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0185544435786014
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0180364861575921
+    },
+    {
+     "sym": "ONEUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0405725404952497
+    },
+    {
+     "sym": "MUBARAKUSDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0486367130898326
+    },
+    {
+     "sym": "\u725b\u6765USDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0230316381754352
+    },
+    {
+     "sym": "LSKUSDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0202239811627203
+    },
+    {
+     "sym": "USUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": 1.0864581445528145
+    },
+    {
+     "sym": "MAGICUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": -1.0243503986489
+    },
+    {
+     "sym": "MUBARAKUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": -1.053014427416858
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -0.2836263315749311
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": 0.7810383185943234
+    },
+    {
+     "sym": "JCTUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": 0.7246751012111051
+    },
+    {
+     "sym": "AKEUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": -1.1096118170502167
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": -1.032332787950459
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": 0.767206850208008
+    },
+    {
+     "sym": "BTWUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": -1.0310591523290435
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": 0.7768517570999546
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": 0.7244649692554281
+    },
+    {
+     "sym": "IRYSUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": -1.0215888400424322
+    },
+    {
+     "sym": "ICNTUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": 0.8066213580316758
+    },
+    {
+     "sym": "MMTUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": -1.0300200127698118
+    }
+   ]
+  },
+  "crash-TP2R": {
+   "n": 240,
+   "win": 35.8,
+   "exp": -0.043,
+   "total": -10.4,
+   "PF": 0.93,
+   "maxDD": 31.3,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 7,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.286,
+   "ktrl_n": 1200,
+   "ktrl_exp": -0.015,
+   "selisih": -0.028,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "pemicu": 80,
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 39,
+     "exp": -0.389,
+     "total": -15.2
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 15,
+     "exp": 0.217,
+     "total": 3.2
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 15,
+     "exp": -0.245,
+     "total": -3.7
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 18,
+     "exp": -0.413,
+     "total": -7.4
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 12,
+     "exp": 0.753,
+     "total": 9.0
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 3,
+     "exp": 0.988,
+     "total": 3.0
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 9,
+     "exp": -0.153,
+     "total": -1.4
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 6,
+     "exp": -0.407,
+     "total": -2.4
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 12,
+     "exp": -0.331,
+     "total": -4.0
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 24,
+     "exp": 0.361,
+     "total": 8.7
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 18,
+     "exp": 0.287,
+     "total": 5.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 12,
+     "exp": 0.109,
+     "total": 1.3
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 9,
+     "exp": 0.317,
+     "total": 2.9
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 3,
+     "exp": -0.283,
+     "total": -0.8
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 3,
+     "exp": -0.019,
+     "total": -0.1
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 3,
+     "exp": -0.612,
+     "total": -1.8
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 9,
+     "exp": -0.015,
+     "total": -0.1
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 3,
+     "exp": -0.021,
+     "total": -0.1
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 6,
+     "exp": 0.505,
+     "total": 3.0
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 12,
+     "exp": -0.714,
+     "total": -8.6
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 9,
+     "exp": -0.123,
+     "total": -1.1
+    }
+   ],
+   "trade": [
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 1.9929880791067722
+    },
+    {
+     "sym": "PENGUUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 1.9877339053609229
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 1.9275048254185256
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": -1.0222172405971264
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": -1.0328009561031912
+    },
+    {
+     "sym": "JUPUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": 1.9883919736479074
+    },
+    {
+     "sym": "AIXBTUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.0156601317384277
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.0219015673181338
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.013767152484538
+    },
+    {
+     "sym": "PNUTUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": 1.9899128012802565
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": -1.0274399221505741
+    },
+    {
+     "sym": "ADAUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": -1.0334145881952446
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.028871640775004
+    },
+    {
+     "sym": "SPELLUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.028405573513126
+    },
+    {
+     "sym": "RUNEUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.0532967826060202
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 1.993085600816019
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 1.9919516774276431
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": -1.0264988553408365
+    },
+    {
+     "sym": "1000BONKUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": -1.019490865698109
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": -1.0162059211557584
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": 0.3224019376519538
+    },
+    {
+     "sym": "MOCAUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0435117099459925
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0639550182400492
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0202249981321612
+    },
+    {
+     "sym": "LISTAUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0178875270349546
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0218406468067693
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0254024006588562
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0146412011778858
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0244674807046
+    },
+    {
+     "sym": "SUIUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0339072392332482
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.020022170426337
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.0212307045247255
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.0199395797987727
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.0205513563989452
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.021317835646779
+    },
+    {
+     "sym": "HBARUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.0300633076599817
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.40753992284111573
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.1524613111819014
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.05731697603952646
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 1.991035182990724
+    },
+    {
+     "sym": "ENAUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 1.990862687533657
+    },
+    {
+     "sym": "XLMUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 1.98996053230424
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -1.0172430607693177
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -0.4808072380269315
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -1.018588762450157
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": -1.0185588542893582
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": 1.9928489962634317
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": -1.0142840211560806
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": 1.9837681756714325
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": -1.0225607404033232
+    },
+    {
+     "sym": "REZUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": -1.0220509802686195
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": -1.0497776660889684
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": 1.9884642258761136
+    },
+    {
+     "sym": "LAYERUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": -1.0445883880513787
+    },
+    {
+     "sym": "ZROUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": -1.0155288482664102
+    },
+    {
+     "sym": "ENAUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": 0.7482535459374444
+    },
+    {
+     "sym": "REZUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": -1.0227073593612552
+    },
+    {
+     "sym": "PIUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": -1.0174999436609253
+    },
+    {
+     "sym": "AUCTIONUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": 1.987552994475187
+    },
+    {
+     "sym": "BROCCOLIUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": 1.99326397384224
+    },
+    {
+     "sym": "PNUTUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": 1.9861739726415244
+    },
+    {
+     "sym": "HBARUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": -1.0247900726306225
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": -1.022440862294339
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -1.0149101109468244
+    },
+    {
+     "sym": "API3USDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -0.18423902250107063
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -1.0145976563888768
+    },
+    {
+     "sym": "BIGTIMEUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.0156403841898918
+    },
+    {
+     "sym": "MAGICUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.037575494074374
+    },
+    {
+     "sym": "RENDERUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.0135989003939783
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 1.9819370269838266
+    },
+    {
+     "sym": "LAYERUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 1.9813900523560235
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": -1.0303992931633683
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.0428376919468052
+    },
+    {
+     "sym": "IOUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.01446104648661
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.014120048985983
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.0269044438141388
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.029892053453229
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.0281588842376048
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": -1.014975640863603
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": -1.0165138952281156
+    },
+    {
+     "sym": "CHILLGUYUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": 1.6464222136350664
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": -1.0240031303213881
+    },
+    {
+     "sym": "TRBUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": -1.0192702153143787
+    },
+    {
+     "sym": "DOGEUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": 0.7242269430552007
+    },
+    {
+     "sym": "WCTUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -1.0421633299484527
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -1.034136586707502
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -0.42723240976961274
+    },
+    {
+     "sym": "MASKUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": -1.0264351023249967
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": -1.0135453619159491
+    },
+    {
+     "sym": "LPTUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": 0.6043526190388836
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": -1.02515336609586
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 1.9930808351788933
+    },
+    {
+     "sym": "WLDUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 0.6166956452881328
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 1.9879516449484675
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 1.9793265601393053
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 1.9848490356173196
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 1.9895464390521496
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 1.983439048957685
+    },
+    {
+     "sym": "RVNUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": -1.0435945242499385
+    },
+    {
+     "sym": "FLOKIUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": 1.9846817389349798
+    },
+    {
+     "sym": "CFXUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": -1.0146874315244716
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": 1.9942653236949588
+    },
+    {
+     "sym": "BNBUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": 0.07570596219517214
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": -1.026808355311669
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": -1.01880674756232
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": 0.8823199722786167
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": 1.4568727608553118
+    },
+    {
+     "sym": "LINKUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": -1.022676668048981
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": 1.3241591113074325
+    },
+    {
+     "sym": "SOONUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": -1.0355889396364817
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": -1.0140244416145525
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.0177364706254182
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.021834988502032
+    },
+    {
+     "sym": "MUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.0535050065698572
+    },
+    {
+     "sym": "SEIUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": -0.2927237402913008
+    },
+    {
+     "sym": "BNBUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": 1.9690784921700153
+    },
+    {
+     "sym": "DATAUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": -1.0241073108310141
+    },
+    {
+     "sym": "QUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": -1.1237624240483943
+    },
+    {
+     "sym": "NAORISUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": -1.1647988867624988
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": 1.9854826486905075
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": -1.0138079358284346
+    },
+    {
+     "sym": "SQDUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": 0.13931228008397203
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": -1.0150468145550875
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": 0.9651899718520173
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": -1.0225966005798517
+    },
+    {
+     "sym": "WLFIUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": -1.0265421612173098
+    },
+    {
+     "sym": "ORDERUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": 0.0007339939230625453
+    },
+    {
+     "sym": "INUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": -1.0217863907634022
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": 0.33039967174706614
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 1.9931149093250855
+    },
+    {
+     "sym": "HUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": -1.024320094079865
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 1.9889951704289326
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": -1.0349362784915945
+    },
+    {
+     "sym": "ETHUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": 1.9898551619354694
+    },
+    {
+     "sym": "INUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": -1.0208169516485832
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": 1.9857866027155968
+    },
+    {
+     "sym": "WLFIUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": -1.027044589988039
+    },
+    {
+     "sym": "SAPIENUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": 1.9945646713709804
+    },
+    {
+     "sym": "HUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": 1.9874286031144277
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": -1.0272494770956038
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": 1.992181602198966
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 0.30395662347072583
+    },
+    {
+     "sym": "APTUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": -1.0239696916119716
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 0.8817606442096224
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": 1.9935207142927702
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": -1.0400002806683029
+    },
+    {
+     "sym": "ARUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": -1.0447518078621247
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": -1.0470127007582029
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": -1.045244478745776
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": 1.9225658881056469
+    },
+    {
+     "sym": "ZENUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": 1.9866521018507712
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": -1.0173868846196654
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": -1.0150338055481372
+    },
+    {
+     "sym": "GIGGLEUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": 1.9944582451121242
+    },
+    {
+     "sym": "RESOLVUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": -1.0271953115867218
+    },
+    {
+     "sym": "LSKUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": -1.023368489398568
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": -1.0219620304368238
+    },
+    {
+     "sym": "PARTIUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": -1.0261161954338414
+    },
+    {
+     "sym": "DYMUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": 1.9833774202252663
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": 0.9211389714236105
+    },
+    {
+     "sym": "GRASSUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": -1.0290150764812867
+    },
+    {
+     "sym": "RESOLVUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": -1.0344512432012274
+    },
+    {
+     "sym": "MONUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 1.9654839403375997
+    },
+    {
+     "sym": "SAPIENUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 1.9867764113737991
+    },
+    {
+     "sym": "FOLKSUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 1.9924617834893728
+    },
+    {
+     "sym": "LUNAUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": 1.9695382856745913
+    },
+    {
+     "sym": "DYMUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": -0.38301058747204303
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": -1.0384871203322066
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": 1.9922987534092487
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": -1.0205662235519888
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": -1.0286326487255093
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.0183205822119008
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.020235230492075
+    },
+    {
+     "sym": "1000BONKUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.018553326507411
+    },
+    {
+     "sym": "DATAUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": 1.9902472306977386
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": 1.9910904670274021
+    },
+    {
+     "sym": "DASHUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": -1.0298398855676534
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.0141415163468694
+    },
+    {
+     "sym": "SUIUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.0189632551140506
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.01575154987279
+    },
+    {
+     "sym": "ZENUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 0.48392615928720806
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 1.9946440276943016
+    },
+    {
+     "sym": "ENSOUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 1.9882386065926
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": -1.020318642425192
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": 1.9851617161467439
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": 1.9935141200180062
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": 1.9913955042649802
+    },
+    {
+     "sym": "ENSOUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": -1.0302762068220432
+    },
+    {
+     "sym": "XMRUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": -1.0201493280050318
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": 1.98461696338067
+    },
+    {
+     "sym": "AXSUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": -1.0153938691338822
+    },
+    {
+     "sym": "BERAUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": -1.0167874051123789
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": -0.059781618261422434
+    },
+    {
+     "sym": "VVVUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": -1.017809669405968
+    },
+    {
+     "sym": "PENGUUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": 0.22944343709848836
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": 1.9927747712149704
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": -1.0204260367022187
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": -1.0298497729916254
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": 0.24667337517516186
+    },
+    {
+     "sym": "SPKUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": -1.0416461319098351
+    },
+    {
+     "sym": "DOGEUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": -1.042495176201092
+    },
+    {
+     "sym": "ALLOUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": -1.0193962034740403
+    },
+    {
+     "sym": "RENDERUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": 1.9939964408662612
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": -1.0174329816340373
+    },
+    {
+     "sym": "LABUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": 1.9925093692957514
+    },
+    {
+     "sym": "BEATUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": -1.0152375384523658
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": 1.987968235679987
+    },
+    {
+     "sym": "JTOUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.022799299628509
+    },
+    {
+     "sym": "UBUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.0160023107047722
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.0227806076254928
+    },
+    {
+     "sym": "ACEUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": -1.0177280440707612
+    },
+    {
+     "sym": "TUTUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": -1.0275039594979753
+    },
+    {
+     "sym": "GIGGLEUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": 1.981225848646539
+    },
+    {
+     "sym": "PROMUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": 1.990646454964967
+    },
+    {
+     "sym": "GPSUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": -1.0612697620834715
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": 0.8378152200102645
+    },
+    {
+     "sym": "ONEUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 1.9940461716165268
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 0.29153058473980986
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": -1.0205456764959164
+    },
+    {
+     "sym": "QNTUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0185544435786014
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0180364861575921
+    },
+    {
+     "sym": "ONEUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0405725404952497
+    },
+    {
+     "sym": "MUBARAKUSDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0486367130898326
+    },
+    {
+     "sym": "\u725b\u6765USDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0230316381754352
+    },
+    {
+     "sym": "LSKUSDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0202239811627203
+    },
+    {
+     "sym": "USUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": 1.9942478525174279
+    },
+    {
+     "sym": "MAGICUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": -1.0243503986489
+    },
+    {
+     "sym": "MUBARAKUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": -1.053014427416858
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -0.2836263315749311
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -1.0144623760284803
+    },
+    {
+     "sym": "JCTUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -1.0205797472449507
+    },
+    {
+     "sym": "AKEUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": -1.1096118170502167
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": -1.032332787950459
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": 1.9802954154941108
+    },
+    {
+     "sym": "BTWUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": -1.0310591523290435
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": -0.43084719896630885
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": 0.5745249615729132
+    },
+    {
+     "sym": "IRYSUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": -1.0215888400424322
+    },
+    {
+     "sym": "ICNTUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": 1.9914259148580618
+    },
+    {
+     "sym": "MMTUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": -1.0300200127698118
+    }
+   ]
+  },
+  "crash-LOCK": {
+   "n": 240,
+   "win": 35.8,
+   "exp": -0.126,
+   "total": -30.2,
+   "PF": 0.8,
+   "maxDD": 39.6,
+   "hari_maks": null,
+   "bulan_maks": null,
+   "kuartal_dihitung": 7,
+   "kuartal_positif": 2,
+   "porsi_kuartal_positif": 0.286,
+   "ktrl_n": 1200,
+   "ktrl_exp": 0.065,
+   "selisih": -0.191,
+   "cek": {
+    "n>=100": true,
+    "exp>=+0.15": false,
+    "PF>=1.3": false,
+    "kontrol>=+0.15": false,
+    "maxDD<=25": false,
+    "kuartal>=60%": false,
+    "hari<=15%": false,
+    "bulan<=40%": false
+   },
+   "LOLOS": false,
+   "pemicu": 80,
+   "bulanan": [
+    {
+     "bulan": "2025-02",
+     "trade": 39,
+     "exp": -0.448,
+     "total": -17.5
+    },
+    {
+     "bulan": "2025-03",
+     "trade": 15,
+     "exp": 0.089,
+     "total": 1.3
+    },
+    {
+     "bulan": "2025-04",
+     "trade": 15,
+     "exp": -0.445,
+     "total": -6.7
+    },
+    {
+     "bulan": "2025-05",
+     "trade": 18,
+     "exp": -0.524,
+     "total": -9.4
+    },
+    {
+     "bulan": "2025-06",
+     "trade": 12,
+     "exp": 0.439,
+     "total": 5.3
+    },
+    {
+     "bulan": "2025-07",
+     "trade": 3,
+     "exp": 0.655,
+     "total": 2.0
+    },
+    {
+     "bulan": "2025-08",
+     "trade": 9,
+     "exp": -0.153,
+     "total": -1.4
+    },
+    {
+     "bulan": "2025-09",
+     "trade": 6,
+     "exp": -0.407,
+     "total": -2.4
+    },
+    {
+     "bulan": "2025-10",
+     "trade": 12,
+     "exp": -0.08,
+     "total": -1.0
+    },
+    {
+     "bulan": "2025-11",
+     "trade": 24,
+     "exp": 0.341,
+     "total": 8.2
+    },
+    {
+     "bulan": "2025-12",
+     "trade": 18,
+     "exp": 0.065,
+     "total": 1.2
+    },
+    {
+     "bulan": "2026-01",
+     "trade": 12,
+     "exp": 0.126,
+     "total": 1.5
+    },
+    {
+     "bulan": "2026-02",
+     "trade": 9,
+     "exp": 0.145,
+     "total": 1.3
+    },
+    {
+     "bulan": "2026-03",
+     "trade": 3,
+     "exp": -0.283,
+     "total": -0.8
+    },
+    {
+     "bulan": "2026-04",
+     "trade": 3,
+     "exp": -0.019,
+     "total": -0.1
+    },
+    {
+     "bulan": "2026-05",
+     "trade": 3,
+     "exp": -0.612,
+     "total": -1.8
+    },
+    {
+     "bulan": "2026-06",
+     "trade": 9,
+     "exp": -0.166,
+     "total": -1.5
+    },
+    {
+     "bulan": "2026-08",
+     "trade": 3,
+     "exp": -0.355,
+     "total": -1.1
+    },
+    {
+     "bulan": "2026-09",
+     "trade": 6,
+     "exp": 0.357,
+     "total": 2.1
+    },
+    {
+     "bulan": "2026-10",
+     "trade": 12,
+     "exp": -0.798,
+     "total": -9.6
+    },
+    {
+     "bulan": "2026-11",
+     "trade": 9,
+     "exp": 0.013,
+     "total": 0.1
+    }
+   ],
+   "trade": [
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 1.9929880791067722
+    },
+    {
+     "sym": "PENGUUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 0.9872339053609215
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-02-02 03:00:00",
+     "R": 0.927004825418538
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": -1.0222172405971264
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": -1.0328009561031912
+    },
+    {
+     "sym": "JUPUSDT",
+     "ts": "2025-02-03 03:00:00",
+     "R": 2.9888919736479083
+    },
+    {
+     "sym": "AIXBTUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.0156601317384277
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.0219015673181338
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-04 13:00:00",
+     "R": -1.013767152484538
+    },
+    {
+     "sym": "PNUTUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": 2.682021233013761
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": -1.0274399221505741
+    },
+    {
+     "sym": "ADAUSDT",
+     "ts": "2025-02-06 01:00:00",
+     "R": -1.0334145881952446
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.028871640775004
+    },
+    {
+     "sym": "SPELLUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.028405573513126
+    },
+    {
+     "sym": "RUNEUSDT",
+     "ts": "2025-02-07 01:00:00",
+     "R": -1.0532967826060202
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 0.9925856008160195
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": 0.9914516774276411
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-02-08 01:00:00",
+     "R": -1.0264988553408365
+    },
+    {
+     "sym": "1000BONKUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": -1.019490865698109
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": -1.0162059211557584
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-11 21:00:00",
+     "R": 0.3224019376519538
+    },
+    {
+     "sym": "MOCAUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0435117099459925
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0639550182400492
+    },
+    {
+     "sym": "BRETTUSDT",
+     "ts": "2025-02-18 02:00:00",
+     "R": -1.0202249981321612
+    },
+    {
+     "sym": "LISTAUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0178875270349546
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0218406468067693
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-02-22 01:00:00",
+     "R": -1.0254024006588562
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0146412011778858
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0244674807046
+    },
+    {
+     "sym": "SUIUSDT",
+     "ts": "2025-02-24 12:00:00",
+     "R": -1.0339072392332482
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.020022170426337
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.0212307045247255
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-02-25 17:00:00",
+     "R": -1.0199395797987727
+    },
+    {
+     "sym": "GRIFFAINUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.0205513563989452
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.021317835646779
+    },
+    {
+     "sym": "HBARUSDT",
+     "ts": "2025-02-27 02:00:00",
+     "R": -1.0300633076599817
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.40753992284111573
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.1524613111819014
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-02-28 09:00:00",
+     "R": -0.05731697603952646
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 0.9905351829907219
+    },
+    {
+     "sym": "ENAUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 2.991362687533659
+    },
+    {
+     "sym": "XLMUSDT",
+     "ts": "2025-03-03 16:00:00",
+     "R": 1.98996053230424
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -1.0172430607693177
+    },
+    {
+     "sym": "BGBUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -0.4808072380269315
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-03-07 08:00:00",
+     "R": -1.018588762450157
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": -1.0185588542893582
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": 0.9923489962634333
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2025-03-10 00:00:00",
+     "R": -1.0142840211560806
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": 0.9832681756714371
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": -1.0225607404033232
+    },
+    {
+     "sym": "REZUSDT",
+     "ts": "2025-03-11 00:00:00",
+     "R": -1.0220509802686195
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": -1.0497776660889684
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": 2.0818772665115683
+    },
+    {
+     "sym": "LAYERUSDT",
+     "ts": "2025-03-28 13:00:00",
+     "R": -1.0445883880513787
+    },
+    {
+     "sym": "ZROUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": -1.0155288482664102
+    },
+    {
+     "sym": "ENAUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": 0.7482535459374444
+    },
+    {
+     "sym": "REZUSDT",
+     "ts": "2025-04-03 06:00:00",
+     "R": -1.0227073593612552
+    },
+    {
+     "sym": "PIUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": -1.0174999436609253
+    },
+    {
+     "sym": "AUCTIONUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": 0.987052994475192
+    },
+    {
+     "sym": "BROCCOLIUSDT",
+     "ts": "2025-04-07 02:00:00",
+     "R": 0.9927639738422365
+    },
+    {
+     "sym": "PNUTUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": 0.9856739726415263
+    },
+    {
+     "sym": "HBARUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": -1.0247900726306225
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-04-09 01:00:00",
+     "R": -1.022440862294339
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -1.0149101109468244
+    },
+    {
+     "sym": "API3USDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -0.18423902250107063
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-04-14 05:00:00",
+     "R": -1.0145976563888768
+    },
+    {
+     "sym": "BIGTIMEUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.0156403841898918
+    },
+    {
+     "sym": "MAGICUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.037575494074374
+    },
+    {
+     "sym": "RENDERUSDT",
+     "ts": "2025-04-30 21:00:00",
+     "R": -1.0135989003939783
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 0.9814370269838266
+    },
+    {
+     "sym": "LAYERUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": 0.9808900523560188
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-05-12 22:00:00",
+     "R": -1.0303992931633683
+    },
+    {
+     "sym": "ALCHUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.0428376919468052
+    },
+    {
+     "sym": "IOUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.01446104648661
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-05-15 15:00:00",
+     "R": -1.014120048985983
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.0269044438141388
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.029892053453229
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-05-19 03:00:00",
+     "R": -1.0281588842376048
+    },
+    {
+     "sym": "WIFUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": -1.014975640863603
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": -1.0165138952281156
+    },
+    {
+     "sym": "CHILLGUYUSDT",
+     "ts": "2025-05-23 20:00:00",
+     "R": 1.6464222136350664
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": -1.0240031303213881
+    },
+    {
+     "sym": "TRBUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": -1.0192702153143787
+    },
+    {
+     "sym": "DOGEUSDT",
+     "ts": "2025-05-30 08:00:00",
+     "R": 0.7242269430552007
+    },
+    {
+     "sym": "WCTUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -1.0421633299484527
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -1.034136586707502
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-05-31 08:00:00",
+     "R": -0.42723240976961274
+    },
+    {
+     "sym": "MASKUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": -1.0264351023249967
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": -1.0135453619159491
+    },
+    {
+     "sym": "LPTUSDT",
+     "ts": "2025-06-06 04:00:00",
+     "R": 0.6043526190388836
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": -1.02515336609586
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 0.9925808351788884
+    },
+    {
+     "sym": "WLDUSDT",
+     "ts": "2025-06-13 05:00:00",
+     "R": 0.6166956452881328
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 0.987451644948472
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 1.2172290374621497
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-06-17 07:00:00",
+     "R": 0.9843490356173198
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 1.9895464390521496
+    },
+    {
+     "sym": "KAITOUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": 1.983439048957685
+    },
+    {
+     "sym": "RVNUSDT",
+     "ts": "2025-06-21 01:00:00",
+     "R": -1.0435945242499385
+    },
+    {
+     "sym": "FLOKIUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": 1.9846817389349798
+    },
+    {
+     "sym": "CFXUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": -1.0146874315244716
+    },
+    {
+     "sym": "MOODENGUSDT",
+     "ts": "2025-07-23 21:00:00",
+     "R": 0.9937653236949577
+    },
+    {
+     "sym": "BNBUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": 0.07570596219517214
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": -1.026808355311669
+    },
+    {
+     "sym": "HYPEUSDT",
+     "ts": "2025-08-14 20:00:00",
+     "R": -1.01880674756232
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": 0.8823199722786167
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": 1.4568727608553118
+    },
+    {
+     "sym": "LINKUSDT",
+     "ts": "2025-08-18 10:00:00",
+     "R": -1.022676668048981
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": 1.3241591113074325
+    },
+    {
+     "sym": "SOONUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": -1.0355889396364817
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-08-26 04:00:00",
+     "R": -1.0140244416145525
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.0177364706254182
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.021834988502032
+    },
+    {
+     "sym": "MUSDT",
+     "ts": "2025-09-15 16:00:00",
+     "R": -1.0535050065698572
+    },
+    {
+     "sym": "SEIUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": -0.2927237402913008
+    },
+    {
+     "sym": "BNBUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": 1.9690784921700153
+    },
+    {
+     "sym": "DATAUSDT",
+     "ts": "2025-09-22 15:00:00",
+     "R": -1.0241073108310141
+    },
+    {
+     "sym": "QUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": -1.1237624240483943
+    },
+    {
+     "sym": "NAORISUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": -1.1647988867624988
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2025-10-10 23:00:00",
+     "R": 4.986982648690508
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": -1.0138079358284346
+    },
+    {
+     "sym": "SQDUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": 0.13931228008397203
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2025-10-12 04:00:00",
+     "R": -1.0150468145550875
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": 0.9651899718520173
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": -1.0225966005798517
+    },
+    {
+     "sym": "WLFIUSDT",
+     "ts": "2025-10-14 13:00:00",
+     "R": -1.0265421612173098
+    },
+    {
+     "sym": "ORDERUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": 0.0007339939230625453
+    },
+    {
+     "sym": "INUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": -1.0217863907634022
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2025-10-17 04:00:00",
+     "R": 0.33039967174706614
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 1.9931149093250855
+    },
+    {
+     "sym": "HUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": -1.024320094079865
+    },
+    {
+     "sym": "AAVEUSDT",
+     "ts": "2025-11-03 11:00:00",
+     "R": 2.9894951704289316
+    },
+    {
+     "sym": "ZORAUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": -1.0349362784915945
+    },
+    {
+     "sym": "ETHUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": 0.9893551619354646
+    },
+    {
+     "sym": "INUSDT",
+     "ts": "2025-11-04 13:00:00",
+     "R": -1.0208169516485832
+    },
+    {
+     "sym": "TAOUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": 1.5366158325578734
+    },
+    {
+     "sym": "WLFIUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": -1.027044589988039
+    },
+    {
+     "sym": "SAPIENUSDT",
+     "ts": "2025-11-11 15:00:00",
+     "R": 2.2393738230541405
+    },
+    {
+     "sym": "HUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": 0.9869286031144306
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": -1.0272494770956038
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2025-11-13 00:00:00",
+     "R": 2.033520971286963
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 0.30395662347072583
+    },
+    {
+     "sym": "APTUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": -1.0239696916119716
+    },
+    {
+     "sym": "XRPUSDT",
+     "ts": "2025-11-14 01:00:00",
+     "R": 0.8817606442096224
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": 0.9930207142927697
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": -1.0400002806683029
+    },
+    {
+     "sym": "ARUSDT",
+     "ts": "2025-11-18 04:00:00",
+     "R": -1.0447518078621247
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": -1.0470127007582029
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": -1.045244478745776
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-20 02:00:00",
+     "R": 3.629775980623295
+    },
+    {
+     "sym": "ZENUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": 1.9866521018507712
+    },
+    {
+     "sym": "STRKUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": -1.0173868846196654
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2025-11-21 02:00:00",
+     "R": -1.0150338055481372
+    },
+    {
+     "sym": "GIGGLEUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": 0.9939582451121259
+    },
+    {
+     "sym": "RESOLVUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": -1.0271953115867218
+    },
+    {
+     "sym": "LSKUSDT",
+     "ts": "2025-12-01 08:00:00",
+     "R": -1.023368489398568
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": -1.0219620304368238
+    },
+    {
+     "sym": "PARTIUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": -1.0261161954338414
+    },
+    {
+     "sym": "DYMUSDT",
+     "ts": "2025-12-11 10:00:00",
+     "R": 0.9828774202252719
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": 0.9211389714236105
+    },
+    {
+     "sym": "GRASSUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": -1.0290150764812867
+    },
+    {
+     "sym": "RESOLVUSDT",
+     "ts": "2025-12-13 00:00:00",
+     "R": -1.0344512432012274
+    },
+    {
+     "sym": "MONUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 1.9654839403375997
+    },
+    {
+     "sym": "SAPIENUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 0.9862764113737974
+    },
+    {
+     "sym": "FOLKSUSDT",
+     "ts": "2025-12-15 23:00:00",
+     "R": 0.9919617834893741
+    },
+    {
+     "sym": "LUNAUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": 2.9700382856745935
+    },
+    {
+     "sym": "DYMUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": -0.38301058747204303
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2025-12-18 02:00:00",
+     "R": -1.0384871203322066
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": 0.9917987534092514
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": -1.0205662235519888
+    },
+    {
+     "sym": "LUNCUSDT",
+     "ts": "2025-12-19 03:00:00",
+     "R": -1.0286326487255093
+    },
+    {
+     "sym": "FARTCOINUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.0183205822119008
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.020235230492075
+    },
+    {
+     "sym": "1000BONKUSDT",
+     "ts": "2026-01-07 01:00:00",
+     "R": -1.018553326507411
+    },
+    {
+     "sym": "DATAUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": 1.9902472306977386
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": 2.991590467027405
+    },
+    {
+     "sym": "DASHUSDT",
+     "ts": "2026-01-19 08:00:00",
+     "R": -1.0298398855676534
+    },
+    {
+     "sym": "PUMPUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.0141415163468694
+    },
+    {
+     "sym": "SUIUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.0189632551140506
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2026-01-26 03:00:00",
+     "R": -1.01575154987279
+    },
+    {
+     "sym": "ZENUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 0.48392615928720806
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 2.191084073303332
+    },
+    {
+     "sym": "ENSOUSDT",
+     "ts": "2026-01-31 22:00:00",
+     "R": 0.9877386065925958
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": -1.020318642425192
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": 0.9846617161467418
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2026-02-05 23:00:00",
+     "R": 0.9930141200180039
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": 1.4455077951394428
+    },
+    {
+     "sym": "ENSOUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": -1.0302762068220432
+    },
+    {
+     "sym": "XMRUSDT",
+     "ts": "2026-02-23 09:00:00",
+     "R": -1.0201493280050318
+    },
+    {
+     "sym": "ARCUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": 2.985116963380676
+    },
+    {
+     "sym": "AXSUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": -1.0153938691338822
+    },
+    {
+     "sym": "BERAUSDT",
+     "ts": "2026-02-28 14:00:00",
+     "R": -1.0167874051123789
+    },
+    {
+     "sym": "ASTERUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": -0.059781618261422434
+    },
+    {
+     "sym": "VVVUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": -1.017809669405968
+    },
+    {
+     "sym": "PENGUUSDT",
+     "ts": "2026-03-18 22:00:00",
+     "R": 0.22944343709848836
+    },
+    {
+     "sym": "RIVERUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": 1.9927747712149704
+    },
+    {
+     "sym": "PIPPINUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": -1.0204260367022187
+    },
+    {
+     "sym": "FETUSDT",
+     "ts": "2026-04-02 12:00:00",
+     "R": -1.0298497729916254
+    },
+    {
+     "sym": "VIRTUALUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": 0.24667337517516186
+    },
+    {
+     "sym": "SPKUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": -1.0416461319098351
+    },
+    {
+     "sym": "DOGEUSDT",
+     "ts": "2026-05-13 23:00:00",
+     "R": -1.042495176201092
+    },
+    {
+     "sym": "ALLOUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": -1.0193962034740403
+    },
+    {
+     "sym": "RENDERUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": 2.639445156326156
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2026-06-04 09:00:00",
+     "R": -1.0174329816340373
+    },
+    {
+     "sym": "LABUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": 0.9920093692957511
+    },
+    {
+     "sym": "BEATUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": -1.0152375384523658
+    },
+    {
+     "sym": "ONDOUSDT",
+     "ts": "2026-06-05 16:00:00",
+     "R": 0.9874682356799883
+    },
+    {
+     "sym": "JTOUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.022799299628509
+    },
+    {
+     "sym": "UBUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.0160023107047722
+    },
+    {
+     "sym": "XPLUSDT",
+     "ts": "2026-06-25 00:00:00",
+     "R": -1.0227806076254928
+    },
+    {
+     "sym": "ACEUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": -1.0177280440707612
+    },
+    {
+     "sym": "TUTUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": -1.0275039594979753
+    },
+    {
+     "sym": "GIGGLEUSDT",
+     "ts": "2026-08-22 14:00:00",
+     "R": 0.9807258486465416
+    },
+    {
+     "sym": "PROMUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": 2.0983870772233186
+    },
+    {
+     "sym": "GPSUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": -1.0612697620834715
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2026-09-10 06:00:00",
+     "R": 0.8378152200102645
+    },
+    {
+     "sym": "ONEUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 0.9935461716165301
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": 0.29153058473980986
+    },
+    {
+     "sym": "UNIUSDT",
+     "ts": "2026-09-23 22:00:00",
+     "R": -1.0205456764959164
+    },
+    {
+     "sym": "QNTUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0185544435786014
+    },
+    {
+     "sym": "ARBUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0180364861575921
+    },
+    {
+     "sym": "ONEUSDT",
+     "ts": "2026-10-03 03:00:00",
+     "R": -1.0405725404952497
+    },
+    {
+     "sym": "MUBARAKUSDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0486367130898326
+    },
+    {
+     "sym": "\u725b\u6765USDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0230316381754352
+    },
+    {
+     "sym": "LSKUSDT",
+     "ts": "2026-10-08 23:00:00",
+     "R": -1.0202239811627203
+    },
+    {
+     "sym": "USUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": 0.9937478525174279
+    },
+    {
+     "sym": "MAGICUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": -1.0243503986489
+    },
+    {
+     "sym": "MUBARAKUSDT",
+     "ts": "2026-10-13 08:00:00",
+     "R": -1.053014427416858
+    },
+    {
+     "sym": "ZECUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -0.2836263315749311
+    },
+    {
+     "sym": "PEPEUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -1.0144623760284803
+    },
+    {
+     "sym": "JCTUSDT",
+     "ts": "2026-10-30 04:00:00",
+     "R": -1.0205797472449507
+    },
+    {
+     "sym": "AKEUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": -1.1096118170502167
+    },
+    {
+     "sym": "INJUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": -1.032332787950459
+    },
+    {
+     "sym": "BCHUSDT",
+     "ts": "2026-11-05 23:00:00",
+     "R": 3.2106990342825883
+    },
+    {
+     "sym": "BTWUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": -1.0310591523290435
+    },
+    {
+     "sym": "NEARUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": -0.43084719896630885
+    },
+    {
+     "sym": "AVAXUSDT",
+     "ts": "2026-11-15 00:00:00",
+     "R": 0.5745249615729132
+    },
+    {
+     "sym": "IRYSUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": -1.0215888400424322
+    },
+    {
+     "sym": "ICNTUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": 1.9914259148580618
+    },
+    {
+     "sym": "MMTUSDT",
+     "ts": "2026-11-20 23:00:00",
+     "R": -1.0300200127698118
+    }
+   ]
+  }
+ },
+ "pemicu_crash": [
+  {
+   "waktu_wib": "2025-02-02 03:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-02-03 03:00:00",
+   "porsi_turun": 0.68
+  },
+  {
+   "waktu_wib": "2025-02-04 13:00:00",
+   "porsi_turun": 0.94
+  },
+  {
+   "waktu_wib": "2025-02-06 01:00:00",
+   "porsi_turun": 0.46
+  },
+  {
+   "waktu_wib": "2025-02-07 01:00:00",
+   "porsi_turun": 0.5
+  },
+  {
+   "waktu_wib": "2025-02-08 01:00:00",
+   "porsi_turun": 0.38
+  },
+  {
+   "waktu_wib": "2025-02-11 21:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2025-02-18 02:00:00",
+   "porsi_turun": 0.56
+  },
+  {
+   "waktu_wib": "2025-02-22 01:00:00",
+   "porsi_turun": 0.64
+  },
+  {
+   "waktu_wib": "2025-02-24 12:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-02-25 17:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2025-02-27 02:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-02-28 09:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-03-03 16:00:00",
+   "porsi_turun": 0.42
+  },
+  {
+   "waktu_wib": "2025-03-07 08:00:00",
+   "porsi_turun": 0.4
+  },
+  {
+   "waktu_wib": "2025-03-10 00:00:00",
+   "porsi_turun": 0.42
+  },
+  {
+   "waktu_wib": "2025-03-11 00:00:00",
+   "porsi_turun": 0.82
+  },
+  {
+   "waktu_wib": "2025-03-28 13:00:00",
+   "porsi_turun": 0.38
+  },
+  {
+   "waktu_wib": "2025-04-03 06:00:00",
+   "porsi_turun": 0.76
+  },
+  {
+   "waktu_wib": "2025-04-07 02:00:00",
+   "porsi_turun": 0.78
+  },
+  {
+   "waktu_wib": "2025-04-09 01:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-04-14 05:00:00",
+   "porsi_turun": 0.4
+  },
+  {
+   "waktu_wib": "2025-04-30 21:00:00",
+   "porsi_turun": 0.64
+  },
+  {
+   "waktu_wib": "2025-05-12 22:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-05-15 15:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-05-19 03:00:00",
+   "porsi_turun": 0.76
+  },
+  {
+   "waktu_wib": "2025-05-23 20:00:00",
+   "porsi_turun": 0.58
+  },
+  {
+   "waktu_wib": "2025-05-30 08:00:00",
+   "porsi_turun": 0.64
+  },
+  {
+   "waktu_wib": "2025-05-31 08:00:00",
+   "porsi_turun": 0.58
+  },
+  {
+   "waktu_wib": "2025-06-06 04:00:00",
+   "porsi_turun": 0.66
+  },
+  {
+   "waktu_wib": "2025-06-13 05:00:00",
+   "porsi_turun": 0.44
+  },
+  {
+   "waktu_wib": "2025-06-17 07:00:00",
+   "porsi_turun": 0.36
+  },
+  {
+   "waktu_wib": "2025-06-21 01:00:00",
+   "porsi_turun": 0.36
+  },
+  {
+   "waktu_wib": "2025-07-23 21:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-08-14 20:00:00",
+   "porsi_turun": 0.46
+  },
+  {
+   "waktu_wib": "2025-08-18 10:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2025-08-26 04:00:00",
+   "porsi_turun": 0.42
+  },
+  {
+   "waktu_wib": "2025-09-15 16:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-09-22 15:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-10-10 23:00:00",
+   "porsi_turun": 0.38
+  },
+  {
+   "waktu_wib": "2025-10-12 04:00:00",
+   "porsi_turun": 0.68
+  },
+  {
+   "waktu_wib": "2025-10-14 13:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-10-17 04:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-11-03 11:00:00",
+   "porsi_turun": 0.72
+  },
+  {
+   "waktu_wib": "2025-11-04 13:00:00",
+   "porsi_turun": 0.4
+  },
+  {
+   "waktu_wib": "2025-11-11 15:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-11-13 00:00:00",
+   "porsi_turun": 0.58
+  },
+  {
+   "waktu_wib": "2025-11-14 01:00:00",
+   "porsi_turun": 0.48
+  },
+  {
+   "waktu_wib": "2025-11-18 04:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2025-11-20 02:00:00",
+   "porsi_turun": 0.4
+  },
+  {
+   "waktu_wib": "2025-11-21 02:00:00",
+   "porsi_turun": 0.82
+  },
+  {
+   "waktu_wib": "2025-12-01 08:00:00",
+   "porsi_turun": 0.86
+  },
+  {
+   "waktu_wib": "2025-12-11 10:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2025-12-13 00:00:00",
+   "porsi_turun": 0.46
+  },
+  {
+   "waktu_wib": "2025-12-15 23:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2025-12-18 02:00:00",
+   "porsi_turun": 0.74
+  },
+  {
+   "waktu_wib": "2025-12-19 03:00:00",
+   "porsi_turun": 0.84
+  },
+  {
+   "waktu_wib": "2026-01-07 01:00:00",
+   "porsi_turun": 0.42
+  },
+  {
+   "waktu_wib": "2026-01-19 08:00:00",
+   "porsi_turun": 0.78
+  },
+  {
+   "waktu_wib": "2026-01-26 03:00:00",
+   "porsi_turun": 0.5
+  },
+  {
+   "waktu_wib": "2026-01-31 22:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2026-02-05 23:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2026-02-23 09:00:00",
+   "porsi_turun": 0.36
+  },
+  {
+   "waktu_wib": "2026-02-28 14:00:00",
+   "porsi_turun": 0.54
+  },
+  {
+   "waktu_wib": "2026-03-18 22:00:00",
+   "porsi_turun": 0.5
+  },
+  {
+   "waktu_wib": "2026-04-02 12:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2026-05-13 23:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2026-06-04 09:00:00",
+   "porsi_turun": 0.66
+  },
+  {
+   "waktu_wib": "2026-06-05 16:00:00",
+   "porsi_turun": 0.44
+  },
+  {
+   "waktu_wib": "2026-06-25 00:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2026-08-22 14:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2026-09-10 06:00:00",
+   "porsi_turun": 0.32
+  },
+  {
+   "waktu_wib": "2026-09-23 22:00:00",
+   "porsi_turun": 0.3
+  },
+  {
+   "waktu_wib": "2026-10-03 03:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2026-10-08 23:00:00",
+   "porsi_turun": 0.46
+  },
+  {
+   "waktu_wib": "2026-10-13 08:00:00",
+   "porsi_turun": 0.68
+  },
+  {
+   "waktu_wib": "2026-10-30 04:00:00",
+   "porsi_turun": 0.74
+  },
+  {
+   "waktu_wib": "2026-11-05 23:00:00",
+   "porsi_turun": 0.74
+  },
+  {
+   "waktu_wib": "2026-11-15 00:00:00",
+   "porsi_turun": 0.34
+  },
+  {
+   "waktu_wib": "2026-11-20 23:00:00",
+   "porsi_turun": 0.42
+  }
+ ]
+}
